@@ -1,0 +1,1531 @@
+Order ID,Customer ID,Product Name,Category,Quantity,Unit Price,Total Amount,Order Date,Payment Mode,Delivery Status,City
+ORD10060,C0083,Water Bottle,Home & Kitchen,1.0,349.0,349.0,2025-04-26,Credit Card,Delivered,Mumbai
+ORD11030,C0262,Sneakers,Fashion,1.0,2499.0,2499.0,2025-07-26,UPI,Delivered,Delhi
+ORD10264,C0055,Smartwatch,Electronics,1.0,3499.0,3499.0,2025-12-28,Cash on Delivery,Delivered,Bengaluru
+ORD10597,C0128,Water Bottle,Home & Kitchen,1.0,349.0,349.0,2025-12-15,UPI,Delivered,Chennai
+ORD11267,C0191,Power Bank,Electronics,1.0,1299.0,1299.0,2025-03-03,UPI,Cancelled,Mumbai
+ORD10996,C0294,Bedsheet,Home & Kitchen,4.0,899.0,3596.0,2025-08-19,Cash on Delivery,Delivered,Pune
+ORD10810,C0380,Football,Sports,2.0,699.0,1398.0,2025-05-22,UPI,Delivered,Delhi
+ORD11114,C0195,Water Bottle,Home & Kitchen,,349.0,349.0,2025-10-09,UPI,Delivered,Mumbai
+ORD11004,C0214,Smartwatch,Electronics,1.0,3499.0,3499.0,2025-02-09,Cash on Delivery,Delivered,Hyderabad
+ORD10607,C0437,T-Shirt,Fashion,1.0,499.0,499.0,2025-06-17,Debit Card,Delivered,Hyderabad
+ORD11489,C0018,Water Bottle,Home & Kitchen,1.0,349.0,349.0,2025-05-14,Cash on Delivery,Delivered,Delhi
+ORD11198,C0070,Power Bank,Electronics,4.0,1299.0,5196.0,2025-12-05,UPI,Delivered,Delhi
+ORD11167,C0003,Badminton Racket,Sports,1.0,1199.0,1199.0,2025-04-21,UPI,Returned,Pune
+ORD11298,C0087,Water Bottle,Home & Kitchen,1.0,349.0,349.0,2025-05-17,UPI,Delivered,Chennai
+ORD10208,C0433,Football,Sports,1.0,699.0,699.0,2025-11-01,Debit Card,Delivered,Bengaluru
+ORD10102,C0111,T-Shirt,Fashion,1.0,499.0,499.0,2025-01-15,,Delivered,Delhi
+ORD10852,C0414,Smartwatch,Electronics,1.0,3499.0,3499.0,2025-02-10,UPI,Delivered,Bengaluru
+ORD11477,C0191,Water Bottle,Home & Kitchen,1.0,0.0,349.0,2025-12-15,UPI,Delivered,Pune
+ORD10462,C0220,Jeans,Fashion,2.0,1499.0,2998.0,2025-11-20,Credit Card,Cancelled,Pune
+ORD10325,C0032,Power Bank,Electronics,1.0,1299.0,1299.0,2025-08-07,UPI,Delivered,Mumbai
+ORD10403,C0001,Jeans,Fashion,2.0,1499.0,2998.0,2025-10-15,Cash on Delivery,Delivered,Chennai
+ORD10075,C0095,Badminton Racket,Sports,1.0,1199.0,1199.0,2025-09-06,Debit Card,Pending,Hyderabad
+ORD10409,C0049,Mixer Grinder,Home & Kitchen,1.0,2999.0,2999.0,2025-12-07,Credit Card,Delivered,Delhi
+ORD11244,C0069,Jeans,Fashion,4.0,1499.0,5996.0,2025-06-06,Debit Card,Cancelled,Delhi
+ORD10620,C0037,Power Bank,Electronics,1.0,1299.0,1299.0,2025-04-18,UPI,Delivered,Hyderabad
+ORD10631,C0037,Badminton Racket,Sports,1.0,1199.0,1199.0,2025-06-20,UPI,Cancelled,Pune
+ORD11445,C0020,Yoga Mat,Sports,1.0,799.0,799.0,2025-08-01,UPI,Delivered,Hyderabad
+ORD10833,C0366,Water Bottle,Home & Kitchen,2.0,349.0,,2025-08-05,UPI,Delivered,Bengaluru
+ORD11373,C0030,Power Bank,Electronics,1.0,1299.0,1299.0,2025-03-15,UPI,Delivered,Pune
+ORD11329,C0100,Headphones,Electronics,1.0,1999.0,1999.0,2025-02-09,Cash on Delivery,Delivered,Mumbai
+ORD10581,C0006,Yoga Mat,Sports,1.0,799.0,799.0,2025-04-22,UPI,Delivered,Bengaluru
+ORD11344,C0247,Power Bank,Electronics,1.0,1299.0,1299.0,2025-05-11,Credit Card,Delivered,Bengaluru
+ORD10101,C0003,Water Bottle,Home & Kitchen,1.0,349.0,349.0,2025-11-07,UPI,Delivered,Delhi
+ORD10950,C0039,Jeans,Fashion,1.0,1499.0,1499.0,2025-11-06,UPI,Delivered,Mumbai
+ORD10111,C0171,Yoga Mat,Sports,1.0,799.0,799.0,2025-04-11,UPI,Cancelled,Pune
+ORD11371,C0061,Mixer Grinder,Home & Kitchen,3.0,2999.0,8997.0,2025-08-20,UPI,Delivered,Delhi
+ORD10267,C0021,Power Bank,Electronics,1.0,1299.0,1299.0,2025-10-15,,Delivered,Mumbai
+ORD10625,C0003,Smartwatch,Electronics,1.0,3499.0,3499.0,2025-09-09,UPI,DELIVERED,Delhi
+ORD11424,C0004,Mixer Grinder,Home & Kitchen,1.0,2999.0,2999.0,2025-05-10,UPI,Pending,Bengaluru
+ORD10190,C0001,Headphones,Electronics,2.0,1999.0,3998.0,2025-11-27,Debit Card,Delivered,Mumbai
+ORD10048,C0059,Sneakers,Fashion,2.0,2499.0,4998.0,2025-12-04,Debit Card,Delivered,Delhi
+ORD11264,C0007,Badminton Racket,Sports,1.0,1199.0,1199.0,2025-12-19,Cash on Delivery,Pending,Delhi
+ORD10181,C0046,Mixer Grinder,Home & Kitchen,2.0,2999.0,5998.0,2025-11-01,Cash on Delivery,Delivered,Pune
+ORD11036,C0023,Headphones,Electronics,1.0,1999.0,1999.0,2025-10-08,Cash on Delivery,Delivered,Bengaluru
+ORD11453,C0152,Headphones,Electronics,1.0,1999.0,1999.0,2025-11-23,Debit Card,Delivered,Bengaluru
+ORD10679,C0003,Badminton Racket,Sports,1.0,1199.0,1199.0,2025-04-27,Debit Card,Delivered,Pune
+ORD11498,C0412,Jeans,Fashion,1.0,1499.0,1499.0,2025-10-11,Cash on Delivery,Delivered,Mumbai
+ORD10748,C0002,Football,Sports,2.0,699.0,1398.0,2025-07-21,Cash on Delivery,Delivered,Mumbai
+ORD10107,C0116,Mixer Grinder,Home & Kitchen,1.0,2999.0,2999.0,not available,Debit Card,Delivered,Pune
+ORD10223,C0017,Mixer Grinder,Home & Kitchen,1.0,2999.0,2999.0,2025-05-05,Cash on Delivery,Delivered,Mumbai
+ORD10037,C0360,Smartwatch,Electronics,3.0,3499.0,10497.0,2025-02-05,UPI,Delivered,Mumbai
+ORD10880,C0178,Football,Sports,1.0,699.0,699.0,2025-04-06,Cash on Delivery,Delivered,Bengaluru
+ORD10957,C0143,Football,Sports,1.0,699.0,699.0,2025-11-22,Cash on Delivery,Delivered,Mumbai
+ORD10525,C0446,Mixer Grinder,Home & Kitchen,2.0,2999.0,5998.0,2025-10-06,UPI,Delivered,Mumbai
+ORD11486,C0158,Football,Sports,2.0,699.0,1398.0,2025-10-17,UPI,Cancelled,Mumbai
+ORD11115,C0392,Badminton Racket,Sports,1.0,1199.0,1199.0,2025-03-20,Cash on Delivery,Delivered,Mumbai
+ORD11369,C0001,Power Bank,Electronics,3.0,1299.0,3897.0,2025-05-02,Credit Card,Cancelled,Chennai
+ORD10970,C0421,Power Bank,Electronics,2.0,1299.0,2598.0,2025-11-14,UPI,Delivered,Mumbai
+ORD11141,C0035,Water Bottle,Home & Kitchen,2.0,349.0,698.0,2025-11-02,Cash on Delivery,Delivered,Mumbai
+ORD10953,C0291,Power Bank,Electronics,1.0,1299.0,1299.0,2025-04-28,UPI,Delivered,Hyderabad
+ORD10701,C0163,Bedsheet,Home & Kitchen,1.0,899.0,899.0,2025-02-01,Credit Card,Delivered,Pune
+ORD10259,C0089,Headphones,Electronics,2.0,1999.0,3998.0,2025-12-03,UPI,Delivered,Mumbai
+ORD11221,C0443,Headphones,Electronics,1.0,1999.0,1999.0,2025-11-27,Cash on Delivery,Delivered,Pune
+ORD10204,C0054,Jeans,Fashion,1.0,1499.0,1499.0,2025-11-09,UPI,Delivered,Mumbai
+ORD10065,C0038,Power Bank,Electronics,1.0,1299.0,1299.0,2025-08-05,Debit Card,Delivered,Bengaluru
+ORD10793,C0381,Water Bottle,Home & Kitchen,2.0,349.0,698.0,2025-11-21,UPI,Returned,Delhi
+ORD11219,C0003,Smartwatch,Electronics,2.0,3499.0,6998.0,2025-09-16,Debit Card,Delivered,Hyderabad
+ORD10408,C0086,Smartwatch,Electronics,1.0,3499.0,3499.0,2025-08-01,Cash on Delivery,Returned,Bengaluru
+ORD10314,C0077,Sneakers,Fashion,1.0,2499.0,2499.0,2025-07-22,UPI,Delivered,Chennai
+ORD10575,C0059,Headphones,electronics,2.0,1999.0,3998.0,2025-06-12,UPI,Delivered,Pune
+ORD10091,C0178,Yoga Mat,Sports,1.0,799.0,799.0,2025-01-17,UPI,Delivered,Bengaluru
+ORD10521,C0019,Mixer Grinder,Home & Kitchen,1.0,2999.0,2999.0,2025-09-21,UPI,Delivered,Mumbai
+ORD10577,C0057,Bedsheet,Home & Kitchen,1.0,899.0,899.0,2025-09-18,Debit Card,RETURNED,Mumbai
+ORD10929,C0047,Yoga Mat,Sports,1.0,799.0,799.0,2025-07-07,UPI,Delivered,Pune
+ORD10556,C0316,Badminton Racket,Sports,1.0,1199.0,1199.0,2025-12-19,Debit Card,DELIVERED,Bengaluru
+ORD10718,C0073,Mixer Grinder,Home & Kitchen,1.0,2999.0,2999.0,2025-11-19,Cash on Delivery,Delivered,Bengaluru
+ORD10910,C0026,Mixer Grinder,Home & Kitchen,1.0,2999.0,2999.0,2025-12-16,Cash on Delivery,Delivered,Mumbai
+ORD10201,C0159,Water Bottle,Home & Kitchen,2.0,349.0,698.0,2025-11-05,UPI,Delivered,Delhi
+ORD10602,C0003,Sneakers,Fashion,2.0,2499.0,4998.0,2025-11-13,UPI,Delivered,Delhi
+ORD10361,C0214,Jeans,Fashion,1.0,1499.0,1499.0,2025-07-05,Cash on Delivery,Delivered,Mumbai
+ORD10636,C0030,Jeans,Fashion,,1499.0,1499.0,2025-11-06,Credit Card,Cancelled,Delhi
+ORD11201,C0349,Water Bottle,Home & Kitchen,1.0,349.0,349.0,2025-01-25,Debit Card,Delivered,Mumbai
+ORD11194,C0014,Headphones,Electronics,1.0,1999.0,1999.0,2025-10-19,Credit Card,Delivered,Pune
+ORD10080,C0290,Power Bank,Electronics,1.0,1299.0,1299.0,2025-03-19,Credit Card,Delivered,Hyderabad
+ORD10053,C0092,Sneakers,Fashion,2.0,2499.0,4998.0,2025-05-18,UPI,Delivered,Chennai
+ORD10494,C0047,Water Bottle,Home & Kitchen,1.0,349.0,349.0,2025-03-23,Credit Card,Delivered,Hyderabad
+ORD10616,C0244,Headphones,Electronics,3.0,1999.0,5997.0,2025-01-10,Debit Card,Delivered,Hyderabad
+ORD11269,C0004,Sneakers,Fashion,1.0,2499.0,2499.0,2025-04-23,UPI,Delivered,Chennai
+ORD11094,C0086,Jeans,Fashion,1.0,1499.0,1499.0,2025-09-20,UPI,Delivered,Bengaluru
+ORD10301,C0009,Power Bank,Electronics,1.0,1299.0,1299.0,2025-09-21,Credit Card,Delivered,Mumbai
+ORD10786,C0207,Football,Sports,3.0,699.0,2097.0,2025-07-20,UPI,Delivered,Mumbai
+ORD10422,C0039,Smartwatch,Electronics,1.0,3499.0,3499.0,2025-01-12,UPI,Delivered,Bengaluru
+ORD11009,C0216,Bedsheet,Home & Kitchen,1.0,899.0,899.0,2025-05-17,Credit Card,Returned,Delhi
+ORD10452,C0087,Water Bottle,Home & Kitchen,4.0,349.0,1396.0,2025-10-14,Credit Card,Cancelled,Bengaluru
+ORD11398,C0003,Power Bank,Electronics,1.0,1299.0,1299.0,2025-02-03,Credit Card,Delivered,Chennai
+ORD10987,C0001,Jeans,Fashion,1.0,1499.0,1499.0,2025-07-09,Cash on Delivery,Delivered,Delhi
+ORD11366,C0010,Headphones,Electronics,3.0,1999.0,5997.0,2025-11-28,UPI,Delivered,Bengaluru
+ORD11112,C0364,Headphones,Electronics,2.0,1999.0,3998.0,2025-11-06,UPI,Delivered,Hyderabad
+ORD10902,C0044,Yoga Mat,Sports,3.0,799.0,2397.0,2025-04-05,Cash on Delivery,DELIVERED,Hyderabad
+ORD11051,C0001,Sneakers,Fashion,2.0,2499.0,4998.0,2025-09-27,Credit Card,Delivered,Bengaluru
+ORD10292,C0008,Water Bottle,Home & Kitchen,1.0,349.0,349.0,2025-08-05,UPI,Delivered,Pune
+ORD10855,C0188,Smartwatch,Electronics,1.0,3499.0,3499.0,2025-10-16,Credit Card,Delivered,Hyderabad
+ORD10993,C0015,Yoga Mat,Sports,1.0,799.0,799.0,2025-11-10,UPI,Cancelled,Delhi
+ORD10258,C0194,Sneakers,Fashion,2.0,2499.0,4998.0,2025-01-25,Credit Card,Delivered,Mumbai
+ORD11243,C0151,Smartwatch,Electronics,2.0,3499.0,6998.0,2025-02-25,Debit Card,Returned,Bengaluru
+ORD11379,C0182,Water Bottle,Home & Kitchen,1.0,349.0,349.0,2025-12-26,Cash on Delivery,Delivered,
+ORD11383,C0031,Bedsheet,Home & Kitchen,1.0,899.0,899.0,2025-10-26,Cash on Delivery,Delivered,Pune
+ORD10851,C0087,Headphones,Electronics,2.0,1999.0,3998.0,2025-01-23,UPI,Delivered,Mumbai
+ORD10909,C0007,Headphones,Electronics,2.0,1999.0,3998.0,2025-06-07,UPI,Delivered,Delhi
+ORD10737,C0001,Bedsheet,home & kitchen,,899.0,1798.0,2025-09-21,UPI,Cancelled,
+ORD11186,C0010,Power Bank,Electronics,1.0,1299.0,1299.0,2025-10-06,Credit Card,Delivered,Delhi
+ORD11158,C0011,Water Bottle,Home & Kitchen,4.0,0.0,1396.0,2025-12-06,Cash on Delivery,Delivered,Delhi
+ORD10396,C0188,Mixer Grinder,Home & Kitchen,1.0,2999.0,2999.0,2025-07-04,UPI,Returned,Delhi
+ORD11428,C0265,Power Bank,Electronics,2.0,1299.0,2598.0,2025-10-07,UPI,Delivered,Mumbai
+ORD10952,C0365,Bedsheet,Home & Kitchen,2.0,899.0,1798.0,2025-10-28,UPI,Delivered,Hyderabad
+ORD11297,C0287,Bedsheet,Home & Kitchen,3.0,899.0,,2025-08-13,Cash on Delivery,Cancelled,Bengaluru
+ORD11010,C0229,Football,sports,,699.0,699.0,2025-03-03,Credit Card,Returned,Hyderabad
+ORD11361,C0066,Smartwatch,Electronics,1.0,3499.0,3499.0,2025-05-03,Credit Card,Delivered,Hyderabad
+ORD10527,C0026,Football,Sports,1.0,699.0,699.0,2025-05-19,,Delivered,Mumbai
+ORD11315,C0420,Bedsheet,home & kitchen,3.0,899.0,2697.0,2025-05-09,Credit Card,Returned,Pune
+ORD10563,C0095,Headphones,Electronics,1.0,1999.0,1999.0,2025-04-16,Credit Card,Delivered,Mumbai
+ORD11126,C0042,Yoga Mat,Sports,2.0,799.0,1598.0,2025-06-02,UPI,Cancelled,Delhi
+ORD11287,C0005,Mixer Grinder,Home & Kitchen,1.0,2999.0,2999.0,2025-05-02,UPI,Delivered,Hyderabad
+ORD11274,C0339,Mixer Grinder,Home & Kitchen,2.0,2999.0,5998.0,2025-12-04,UPI,Delivered,Bengaluru
+ORD10640,C0006,Headphones,Electronics,1.0,1999.0,1999.0,2025-05-25,UPI,Delivered,Bengaluru
+ORD10927,C0053,Sneakers,Fashion,1.0,2499.0,2499.0,2025-04-16,UPI,Delivered,Mumbai
+ORD10735,C0020,Jeans,Fashion,1.0,1499.0,1499.0,2025-04-06,Debit Card,Delivered,Mumbai
+ORD10119,C0070,Mixer Grinder,Home & Kitchen,2.0,2999.0,5998.0,2025-11-24,Cash on Delivery,Delivered,Bengaluru
+ORD10694,C0379,Smartwatch,Electronics,2.0,3499.0,6998.0,2025-08-27,Credit Card,Delivered,Bengaluru
+ORD10766,C0117,Smartwatch,Electronics,3.0,3499.0,10497.0,2025-06-24,Cash on Delivery,Delivered,
+ORD10593,C0019,Mixer Grinder,Home & Kitchen,1.0,2999.0,2999.0,2025-09-04,Debit Card,Delivered,Bengaluru
+ORD10598,C0024,Mixer Grinder,Home & Kitchen,2.0,2999.0,5998.0,2025-12-25,Credit Card,Delivered,Mumbai
+ORD10231,C0364,Mixer Grinder,Home & Kitchen,3.0,2999.0,8997.0,2025-04-10,Debit Card,Delivered,Pune
+ORD10286,C0248,Headphones,Electronics,2.0,1999.0,3998.0,2025-09-13,UPI,Cancelled,Hyderabad
+ORD10654,C0139,T-Shirt,Fashion,2.0,499.0,998.0,2025-06-18,Debit Card,Delivered,Delhi
+ORD10480,C0154,Power Bank,Electronics,1.0,1299.0,1299.0,2025-01-04,Cash on Delivery,Delivered,Pune
+ORD10924,C0080,Jeans,Fashion,2.0,1499.0,2998.0,2025-11-21,Cash on Delivery,Delivered,Chennai
+ORD11185,C0034,Bedsheet,Home & Kitchen,1.0,899.0,899.0,2025-10-20,UPI,Delivered,Mumbai
+ORD11241,C0002,Smartwatch,Electronics,1.0,3499.0,3499.0,2025-03-12,Credit Card,Pending,Mumbai
+ORD11294,C0095,Smartwatch,Electronics,2.0,3499.0,6998.0,2025-11-16,Credit Card,Delivered,Chennai
+ORD10538,C0346,Bedsheet,Home & Kitchen,2.0,899.0,1798.0,2025-08-08,UPI,Delivered,Hyderabad
+ORD10535,C0034,Smartwatch,Electronics,1.0,3499.0,3499.0,2025-10-12,Cash on Delivery,Delivered,Delhi
+ORD10771,C0025,Football,Sports,1.0,699.0,699.0,2025-05-08,Credit Card,Delivered,Mumbai
+ORD10558,C0040,Headphones,Electronics,1.0,1999.0,1999.0,2025-08-27,Cash on Delivery,Delivered,Delhi
+ORD10982,C0037,Football,Sports,2.0,699.0,1398.0,2025-06-02,UPI,Delivered,Hyderabad
+ORD11123,C0400,Sneakers,Fashion,1.0,2499.0,2499.0,2025-09-06,Credit Card,Delivered,Bengaluru
+ORD10777,C0193,Water Bottle,Home & Kitchen,1.0,349.0,349.0,not available,UPI,Delivered,Hyderabad
+ORD10942,C0124,Yoga Mat,Sports,1.0,799.0,799.0,2025-11-22,Credit Card,Delivered,Mumbai
+ORD10299,C0153,Jeans,Fashion,1.0,1499.0,1499.0,2025-04-28,Credit Card,Delivered,Bengaluru
+ORD10495,C0061,Power Bank,Electronics,2.0,1299.0,2598.0,2025-11-24,UPI,Delivered,Mumbai
+ORD11313,C0088,Water Bottle,Home & Kitchen,1.0,349.0,349.0,2025-03-28,UPI,Delivered,Bengaluru
+ORD10559,C0088,Power Bank,Electronics,1.0,1299.0,1299.0,2025-06-11,UPI,Delivered,Bengaluru
+ORD10754,C0340,Headphones,Electronics,1.0,1999.0,,2025-12-05,Cash on Delivery,Delivered,Delhi
+ORD10791,C0077,Smartwatch,Electronics,2.0,3499.0,6998.0,2025-11-28,UPI,Delivered,Bengaluru
+ORD10019,C0011,Yoga Mat,Sports,1.0,799.0,799.0,2025-10-20,Credit Card,Delivered,Pune
+ORD10169,C0121,Football,Sports,2.0,699.0,1398.0,2025-12-20,UPI,Delivered,Pune
+ORD10446,C0303,Mixer Grinder,Home & Kitchen,2.0,2999.0,5998.0,2025-02-22,Cash on Delivery,Delivered,Bengaluru
+ORD10288,C0002,Water Bottle,Home & Kitchen,1.0,349.0,349.0,2025-10-08,UPI,Pending,Bengaluru
+ORD11118,C0027,Yoga Mat,sports,1.0,799.0,799.0,2025-12-12,Credit Card,Delivered,Bengaluru
+ORD10331,C0198,Sneakers,Fashion,2.0,2499.0,4998.0,2025-09-27,UPI,Delivered,Pune
+ORD10236,C0009,Bedsheet,Home & Kitchen,1.0,899.0,899.0,2025-12-15,UPI,Delivered,Mumbai
+ORD10194,C0171,Smartwatch,Electronics,1.0,3499.0,3499.0,2025-10-22,Credit Card,Delivered,Mumbai
+ORD10003,C0319,Power Bank,Electronics,1.0,1299.0,1299.0,2025-11-17,Debit Card,Returned,Bengaluru
+ORD11017,C0074,Sneakers,Fashion,1.0,2499.0,2499.0,2025-06-05,UPI,Delivered,Pune
+ORD10115,C0027,Water Bottle,Home & Kitchen,1.0,349.0,349.0,2025-07-16,UPI,Delivered,
+ORD10140,C0024,Bedsheet,Home & Kitchen,1.0,899.0,899.0,2025-05-10,UPI,Delivered,Delhi
+ORD10268,C0320,Jeans,Fashion,1.0,1499.0,1499.0,2025-04-10,UPI,Delivered,Bengaluru
+ORD10816,C0241,Sneakers,Fashion,2.0,2499.0,4998.0,2025-02-19,Cash on Delivery,Delivered,Delhi
+ORD10167,C0129,Mixer Grinder,Home & Kitchen,3.0,2999.0,8997.0,2025-04-06,Credit Card,Delivered,Mumbai
+ORD11055,C0186,T-Shirt,Fashion,2.0,499.0,998.0,2025-12-13,UPI,Delivered,Delhi
+ORD11268,C0058,Jeans,Fashion,1.0,1499.0,1499.0,2025-05-21,Debit Card,Delivered,Pune
+ORD11192,C0030,Yoga Mat,Sports,3.0,799.0,2397.0,2025-12-25,UPI,Delivered,Chennai
+ORD11027,C0018,Jeans,Fashion,1.0,1499.0,1499.0,2025-08-04,UPI,Returned,Mumbai
+ORD10049,C0242,Badminton Racket,Sports,1.0,1199.0,1199.0,2025-05-20,Cash on Delivery,Delivered,Hyderabad
+ORD11119,C0002,Sneakers,Fashion,2.0,2499.0,4998.0,2025-10-25,Cash on Delivery,Delivered,Bengaluru
+ORD10302,C0001,Bedsheet,Home & Kitchen,2.0,899.0,1798.0,2025-11-01,Cash on Delivery,Delivered,Chennai
+ORD10592,C0328,Football,Sports,2.0,699.0,1398.0,2025-09-21,Credit Card,Returned,Pune
+ORD10900,C0002,Smartwatch,Electronics,1.0,3499.0,3499.0,2025-07-07,Cash on Delivery,Delivered,Pune
+ORD10104,C0002,Football,sports,4.0,699.0,2796.0,2025-06-12,Cash on Delivery,Delivered,Delhi
+ORD11283,C0169,Headphones,Electronics,2.0,1999.0,3998.0,2025-05-08,Debit Card,Delivered,Pune
+ORD10730,C0013,Headphones,Electronics,1.0,1999.0,1999.0,2025-10-27,UPI,Delivered,Hyderabad
+ORD11309,C0031,Bedsheet,Home & Kitchen,1.0,899.0,899.0,2025-04-25,UPI,Delivered,Chennai
+ORD11220,C0155,Water Bottle,Home & Kitchen,1.0,349.0,349.0,2025-06-04,UPI,Delivered,Mumbai
+ORD11323,C0008,T-Shirt,Fashion,2.0,499.0,998.0,2025-12-08,Cash on Delivery,Cancelled,Delhi
+ORD11237,C0152,Jeans,Fashion,2.0,1499.0,2998.0,2025-08-17,UPI,Delivered,Bengaluru
+ORD10321,C0385,Headphones,Electronics,1.0,1999.0,1999.0,2025-11-09,Credit Card,Returned,Hyderabad
+ORD10650,C0029,Mixer Grinder,home & kitchen,1.0,2999.0,2999.0,2025-06-07,Credit Card,Delivered,Delhi
+ORD11332,C0186,Jeans,Fashion,1.0,1499.0,1499.0,2025-12-28,Cash on Delivery,Delivered,Bengaluru
+ORD11399,C0296,Headphones,Electronics,3.0,1999.0,5997.0,2025-11-08,UPI,Returned,Delhi
+ORD11225,C0034,Jeans,Fashion,2.0,1499.0,2998.0,2025-11-20,UPI,Delivered,Hyderabad
+ORD10309,C0017,Football,Sports,2.0,699.0,1398.0,2025-04-14,Credit Card,Delivered,Delhi
+ORD11266,C0153,Mixer Grinder,Home & Kitchen,1.0,2999.0,2999.0,2025-12-04,Cash on Delivery,Delivered,Delhi
+ORD11388,C0082,Bedsheet,Home & Kitchen,1.0,899.0,899.0,2025-12-21,UPI,Delivered,Bengaluru
+ORD11172,C0061,Headphones,Electronics,1.0,1999.0,1999.0,2025-10-13,UPI,Delivered,Mumbai
+ORD10051,C0333,T-Shirt,Fashion,1.0,499.0,499.0,2025-01-07,Cash on Delivery,Delivered,Mumbai
+ORD10729,C0145,Jeans,Fashion,1.0,1499.0,1499.0,2025-10-04,Credit Card,Delivered,Bengaluru
+ORD10638,C0006,Sneakers,Fashion,1.0,2499.0,2499.0,2025-04-21,UPI,Delivered,Pune
+ORD11228,C0013,Yoga Mat,Sports,2.0,799.0,,2025-09-24,UPI,Delivered,Pune
+ORD10108,C0006,Sneakers,Fashion,2.0,2499.0,4998.0,2025-01-16,UPI,Delivered,Mumbai
+ORD10421,C0277,Bedsheet,home & kitchen,2.0,899.0,1798.0,2025-04-27,UPI,DELIVERED,Bengaluru
+ORD10304,C0001,Bedsheet,Home & Kitchen,1.0,899.0,899.0,2025-12-07,Credit Card,Cancelled,
+ORD11292,C0155,Mixer Grinder,Home & Kitchen,3.0,2999.0,8997.0,2025-05-23,UPI,Delivered,Delhi
+ORD10464,C0071,Football,Sports,2.0,699.0,1398.0,2025-07-02,UPI,Delivered,Mumbai
+ORD10460,C0113,Jeans,Fashion,2.0,1499.0,2998.0,2025-04-28,UPI,Delivered,Mumbai
+ORD10030,C0338,Jeans,Fashion,2.0,1499.0,2998.0,2025-04-11,UPI,Delivered,Hyderabad
+ORD11302,C0164,Smartwatch,Electronics,1.0,3499.0,3499.0,2025-07-23,Cash on Delivery,Delivered,Mumbai
+ORD10817,C0049,Jeans,Fashion,2.0,1499.0,2998.0,2025-10-13,Cash on Delivery,Delivered,Chennai
+ORD10925,C0011,Headphones,Electronics,1.0,1999.0,1999.0,2025-04-19,Debit Card,Cancelled,Pune
+ORD10846,C0319,Jeans,Fashion,1.0,1499.0,1499.0,2025-05-05,Debit Card,Delivered,Pune
+ORD11403,C0287,Mixer Grinder,Home & Kitchen,1.0,2999.0,,2025-05-26,UPI,DELIVERED,Pune
+ORD10248,C0048,Badminton Racket,Sports,1.0,1199.0,1199.0,2025-09-11,Credit Card,Delivered,Delhi
+ORD11370,C0334,Yoga Mat,Sports,1.0,799.0,799.0,2025-12-26,UPI,Delivered,Bengaluru
+ORD10968,C0003,Headphones,Electronics,2.0,1999.0,3998.0,2025-03-26,Credit Card,Delivered,Pune
+ORD10424,C0024,Headphones,Electronics,1.0,1999.0,1999.0,2025-07-10,UPI,Delivered,Mumbai
+ORD11433,C0003,Football,Sports,1.0,699.0,699.0,2025-02-22,UPI,Cancelled,Hyderabad
+ORD10959,C0406,Power Bank,Electronics,1.0,1299.0,1299.0,2025-11-13,Credit Card,Delivered,Delhi
+ORD11256,C0118,Sneakers,Fashion,1.0,2499.0,2499.0,2025-11-17,UPI,Delivered,Chennai
+ORD10211,C0353,T-Shirt,Fashion,1.0,499.0,499.0,2025-03-17,UPI,Returned,Mumbai
+ORD10177,C0059,Mixer Grinder,Home & Kitchen,3.0,2999.0,8997.0,2025-04-12,,Delivered,Hyderabad
+ORD10270,C0005,Bedsheet,Home & Kitchen,1.0,899.0,899.0,2025-04-11,UPI,Delivered,Mumbai
+ORD10281,C0116,T-Shirt,Fashion,1.0,499.0,499.0,2025-09-18,UPI,Cancelled,Pune
+ORD10978,C0044,Power Bank,Electronics,3.0,1299.0,3897.0,2025-08-23,UPI,Delivered,Bengaluru
+ORD10088,C0167,Sneakers,Fashion,2.0,2499.0,4998.0,2025-03-20,UPI,Cancelled,Hyderabad
+ORD10669,C0393,Jeans,Fashion,1.0,1499.0,1499.0,2025-08-22,UPI,Returned,Pune
+ORD11003,C0012,Sneakers,Fashion,3.0,2499.0,7497.0,2025-07-17,Cash on Delivery,Delivered,Mumbai
+ORD11426,C0381,Smartwatch,Electronics,1.0,3499.0,3499.0,2025-08-19,UPI,Delivered,Chennai
+ORD10613,C0002,T-Shirt,Fashion,2.0,499.0,998.0,2025-06-07,Credit Card,Delivered,Hyderabad
+ORD10406,C0012,Sneakers,Fashion,1.0,2499.0,2499.0,2025-05-18,Cash on Delivery,Delivered,Pune
+ORD10647,C0053,Jeans,Fashion,2.0,1499.0,2998.0,2025-08-23,UPI,Delivered,Delhi
+ORD10892,C0226,Jeans,Fashion,1.0,,1499.0,2025-10-24,UPI,Returned,Bengaluru
+ORD10503,C0419,Jeans,Fashion,1.0,1499.0,1499.0,2025-05-09,Cash on Delivery,Delivered,Bengaluru
+ORD10255,C0380,T-Shirt,Fashion,1.0,499.0,499.0,2025-11-11,UPI,Delivered,Pune
+ORD11328,C0359,Mixer Grinder,Home & Kitchen,1.0,2999.0,2999.0,2025-10-28,Credit Card,Delivered,Chennai
+ORD11494,C0212,Sneakers,Fashion,3.0,2499.0,7497.0,2025-07-07,Cash on Delivery,Delivered,Bengaluru
+ORD10579,C0006,Power Bank,Electronics,1.0,1299.0,1299.0,2025-08-16,Cash on Delivery,DELIVERED,Hyderabad
+ORD10418,C0193,Bedsheet,Home & Kitchen,1.0,899.0,899.0,2025-09-07,Debit Card,Delivered,Mumbai
+ORD11124,C0001,Yoga Mat,Sports,2.0,799.0,1598.0,2025-06-17,UPI,Returned,Mumbai
+ORD11355,C0002,Football,Sports,1.0,,699.0,2025-03-28,Debit Card,Delivered,Chennai
+ORD11259,C0085,Badminton Racket,Sports,2.0,1199.0,2398.0,2025-02-20,UPI,Delivered,Mumbai
+ORD10228,C0005,Badminton Racket,Sports,1.0,1199.0,1199.0,2025-11-17,UPI,Delivered,Chennai
+ORD10571,C0019,Smartwatch,Electronics,2.0,3499.0,6998.0,2025-11-04,UPI,Delivered,Mumbai
+ORD10158,C0085,Smartwatch,Electronics,1.0,3499.0,3499.0,2025-11-11,Cash on Delivery,Delivered,Mumbai
+ORD11132,C0181,Jeans,Fashion,,1499.0,4497.0,2025-12-13,UPI,Delivered,Delhi
+ORD11007,C0003,Power Bank,Electronics,2.0,1299.0,2598.0,2025-07-05,Cash on Delivery,Delivered,Hyderabad
+ORD10487,C0360,Jeans,Fashion,3.0,1499.0,4497.0,2025-07-17,,Delivered,Delhi
+ORD10813,C0303,Sneakers,Fashion,1.0,2499.0,2499.0,2025-04-27,,Pending,Hyderabad
+ORD11318,C0007,Water Bottle,Home & Kitchen,1.0,349.0,349.0,2025-09-08,UPI,Delivered,Mumbai
+ORD10629,C0009,Smartwatch,Electronics,1.0,3499.0,3499.0,2025-11-21,UPI,Delivered,Pune
+ORD11177,C0076,Badminton Racket,Sports,-1.0,1199.0,1199.0,2025-12-17,,Returned,Pune
+ORD10561,C0300,Smartwatch,Electronics,2.0,3499.0,6998.0,2025-04-10,UPI,Delivered,Delhi
+ORD11233,C0159,Football,Sports,2.0,699.0,1398.0,2025-09-18,UPI,DELIVERED,Delhi
+ORD10094,C0008,Sneakers,Fashion,1.0,2499.0,2499.0,2025-10-22,Credit Card,Delivered,Mumbai
+ORD11270,C0373,Mixer Grinder,Home & Kitchen,-1.0,2999.0,5998.0,2025-12-28,Cash on Delivery,Delivered,Delhi
+ORD11415,C0003,Sneakers,Fashion,2.0,2499.0,4998.0,2025-08-26,Cash on Delivery,Delivered,Pune
+ORD10731,C0111,Sneakers,Fashion,2.0,2499.0,4998.0,2025-05-15,Credit Card,Delivered,Hyderabad
+ORD10772,C0223,Sneakers,Fashion,1.0,2499.0,2499.0,2025-11-24,Cash on Delivery,Delivered,Pune
+ORD10622,C0007,Football,Sports,2.0,699.0,1398.0,2025-08-03,Debit Card,DELIVERED,Mumbai
+ORD10283,C0007,Sneakers,Fashion,2.0,2499.0,4998.0,2025-01-05,UPI,DELIVERED,Hyderabad
+ORD10628,C0346,T-Shirt,Fashion,1.0,499.0,499.0,2025-05-21,UPI,Delivered,Delhi
+ORD11350,C0170,Badminton Racket,Sports,2.0,1199.0,,2025-06-14,Credit Card,Delivered,Mumbai
+ORD10285,C0008,Headphones,electronics,2.0,1999.0,3998.0,2025-11-25,Credit Card,Delivered,Pune
+ORD11156,C0390,Water Bottle,Home & Kitchen,2.0,349.0,698.0,2025-03-14,UPI,Delivered,
+ORD11145,C0195,T-Shirt,Fashion,-1.0,499.0,499.0,not available,,Delivered,Delhi
+ORD10664,C0012,Sneakers,Fashion,1.0,2499.0,2499.0,2025-01-10,Debit Card,Delivered,Mumbai
+ORD10056,C0030,Bedsheet,Home & Kitchen,2.0,899.0,1798.0,not available,Credit Card,Delivered,Mumbai
+ORD10142,C0001,Sneakers,Fashion,1.0,2499.0,2499.0,2025-06-26,UPI,Returned,Pune
+ORD10776,C0035,T-Shirt,Fashion,1.0,499.0,499.0,2025-06-10,Cash on Delivery,Delivered,Hyderabad
+ORD10885,C0045,Power Bank,electronics,3.0,1299.0,3897.0,2025-10-04,UPI,Delivered,Delhi
+ORD10512,C0304,Power Bank,Electronics,3.0,1299.0,3897.0,2025-10-21,UPI,Pending,Mumbai
+ORD10414,C0002,Sneakers,Fashion,2.0,2499.0,4998.0,2025-05-09,UPI,Delivered,Delhi
+ORD11130,C0016,Headphones,Electronics,1.0,1999.0,1999.0,2025-11-07,Credit Card,Delivered,Bengaluru
+ORD10198,C0035,Yoga Mat,Sports,1.0,799.0,799.0,2025-11-09,UPI,Delivered,Delhi
+ORD10159,C0342,Power Bank,Electronics,1.0,1299.0,1299.0,2025-11-16,UPI,Returned,Delhi
+ORD10227,C0216,Bedsheet,Home & Kitchen,3.0,899.0,2697.0,2025-06-09,UPI,Delivered,Bengaluru
+ORD11248,C0052,Power Bank,Electronics,1.0,1299.0,,2025-11-20,UPI,Delivered,Hyderabad
+ORD10733,C0306,Power Bank,Electronics,1.0,1299.0,1299.0,2025-12-09,UPI,Delivered,Pune
+ORD11460,C0313,Power Bank,Electronics,1.0,1299.0,1299.0,2025-12-11,Cash on Delivery,Delivered,Mumbai
+ORD10428,C0021,Mixer Grinder,Home & Kitchen,3.0,2999.0,8997.0,2025-11-03,Debit Card,Delivered,Bengaluru
+ORD11144,C0201,Headphones,Electronics,1.0,1999.0,1999.0,2025-08-15,Cash on Delivery,Delivered,Hyderabad
+ORD11314,C0193,Sneakers,Fashion,,2499.0,4998.0,2025-11-04,Credit Card,Delivered,Hyderabad
+ORD10335,C0031,Headphones,Electronics,1.0,1999.0,1999.0,2025-11-14,Cash on Delivery,Delivered,Chennai
+ORD10966,C0103,Sneakers,Fashion,1.0,2499.0,2499.0,2025-12-04,UPI,Cancelled,Bengaluru
+ORD10674,C0001,Sneakers,Fashion,1.0,2499.0,2499.0,2025-09-01,UPI,Delivered,Pune
+ORD10087,C0047,T-Shirt,Fashion,1.0,499.0,,2025-10-24,UPI,Cancelled,Mumbai
+ORD10980,C0004,Sneakers,Fashion,1.0,2499.0,2499.0,2025-01-12,UPI,Delivered,Delhi
+ORD10435,C0192,Smartwatch,Electronics,1.0,3499.0,3499.0,2025-12-26,Debit Card,Delivered,Mumbai
+ORD11487,C0137,Water Bottle,Home & Kitchen,1.0,349.0,349.0,2025-02-05,UPI,Delivered,Delhi
+ORD11440,C0202,T-Shirt,Fashion,2.0,499.0,998.0,2025-11-24,UPI,DELIVERED,Mumbai
+ORD11484,C0106,Headphones,Electronics,1.0,1999.0,1999.0,2025-07-10,Debit Card,Delivered,Mumbai
+ORD10680,C0340,Smartwatch,Electronics,1.0,3499.0,3499.0,2025-01-28,Credit Card,Cancelled,Mumbai
+ORD10827,C0060,Smartwatch,Electronics,1.0,3499.0,3499.0,2025-02-03,UPI,Delivered,Bengaluru
+ORD10443,C0071,Yoga Mat,Sports,1.0,799.0,799.0,2025-05-27,Cash on Delivery,Delivered,Delhi
+ORD10375,C0094,Football,Sports,1.0,699.0,699.0,2025-07-17,UPI,Delivered,Bengaluru
+ORD11457,C0002,Jeans,Fashion,2.0,1499.0,2998.0,2025-01-20,UPI,Delivered,Hyderabad
+ORD11286,C0269,T-Shirt,Fashion,2.0,499.0,998.0,2025-02-07,Cash on Delivery,Delivered,Bengaluru
+ORD10120,C0289,Headphones,electronics,2.0,1999.0,,2025-01-09,Credit Card,Delivered,Pune
+ORD10692,C0014,T-Shirt,Fashion,2.0,499.0,998.0,2025-01-07,Credit Card,Delivered,Bengaluru
+ORD10779,C0338,Smartwatch,Electronics,1.0,3499.0,3499.0,2025-07-08,UPI,Cancelled,Pune
+ORD10083,C0042,Headphones,Electronics,4.0,1999.0,7996.0,2025-12-22,UPI,Delivered,Mumbai
+ORD11059,C0367,Mixer Grinder,home & kitchen,3.0,2999.0,8997.0,2025-07-01,UPI,Delivered,Bengaluru
+ORD10186,C0014,Headphones,Electronics,2.0,1999.0,3998.0,2025-06-25,UPI,Delivered,Bengaluru
+ORD10876,C0020,Mixer Grinder,home & kitchen,1.0,2999.0,2999.0,2025-11-14,UPI,Delivered,Bengaluru
+ORD10372,C0012,Badminton Racket,Sports,1.0,1199.0,1199.0,2025-04-03,Debit Card,Delivered,Pune
+ORD10614,C0368,Smartwatch,Electronics,1.0,3499.0,3499.0,2025-11-07,Cash on Delivery,Delivered,Mumbai
+ORD10703,C0113,Water Bottle,Home & Kitchen,3.0,349.0,1047.0,2025-08-28,Debit Card,Delivered,Mumbai
+ORD10133,C0314,Smartwatch,Electronics,1.0,3499.0,3499.0,2025-06-18,Credit Card,Delivered,Mumbai
+ORD11261,C0124,Sneakers,Fashion,3.0,2499.0,7497.0,2025-04-08,UPI,Delivered,Pune
+ORD11317,C0318,Power Bank,Electronics,1.0,1299.0,1299.0,2025-02-09,Cash on Delivery,Pending,Pune
+ORD10081,C0022,Yoga Mat,Sports,1.0,799.0,799.0,2025-12-18,Cash on Delivery,Delivered,Hyderabad
+ORD10725,C0101,Smartwatch,Electronics,1.0,3499.0,3499.0,2025-08-03,UPI,Delivered,Delhi
+ORD11181,C0417,Smartwatch,Electronics,1.0,3499.0,3499.0,2025-12-23,UPI,Delivered,Delhi
+ORD10983,C0434,Headphones,Electronics,1.0,1999.0,1999.0,2025-03-14,Cash on Delivery,DELIVERED,Hyderabad
+ORD11427,C0045,Jeans,Fashion,1.0,1499.0,1499.0,2025-07-26,Debit Card,Delivered,Chennai
+ORD10481,C0352,Smartwatch,Electronics,1.0,3499.0,3499.0,2025-11-23,Cash on Delivery,Delivered,Chennai
+ORD10478,C0055,Jeans,Fashion,3.0,1499.0,4497.0,2025-07-27,Debit Card,DELIVERED,Bengaluru
+ORD10671,C0086,Headphones,electronics,1.0,1999.0,1999.0,2025-11-08,UPI,Delivered,Bengaluru
+ORD10634,C0288,Mixer Grinder,Home & Kitchen,2.0,2999.0,5998.0,2025-11-06,Cash on Delivery,Delivered,Pune
+ORD10760,C0045,Sneakers,Fashion,1.0,2499.0,2499.0,2025-09-16,Debit Card,Delivered,Mumbai
+ORD10707,C0193,T-Shirt,Fashion,1.0,499.0,499.0,2025-02-17,Credit Card,Pending,Delhi
+ORD10834,C0255,Power Bank,Electronics,1.0,1299.0,1299.0,2025-07-03,UPI,Delivered,Mumbai
+ORD10330,C0002,Sneakers,Fashion,1.0,2499.0,2499.0,2025-07-11,Cash on Delivery,Delivered,Mumbai
+ORD10599,C0065,T-Shirt,Fashion,2.0,499.0,998.0,2025-11-02,UPI,Delivered,Delhi
+ORD10661,C0044,Headphones,Electronics,1.0,1999.0,1999.0,2025-06-04,Cash on Delivery,DELIVERED,Mumbai
+ORD10941,C0069,Sneakers,Fashion,2.0,2499.0,4998.0,2025-12-07,Credit Card,DELIVERED,Bengaluru
+ORD11227,C0422,Power Bank,Electronics,1.0,1299.0,1299.0,2025-03-13,UPI,Delivered,Pune
+ORD10012,C0025,Power Bank,Electronics,2.0,1299.0,2598.0,2025-06-16,Cash on Delivery,Delivered,Delhi
+ORD10536,C0060,Headphones,Electronics,2.0,1999.0,3998.0,2025-05-22,Credit Card,Delivered,Mumbai
+ORD11354,C0012,Headphones,Electronics,1.0,1999.0,1999.0,2025-11-18,UPI,Cancelled,Pune
+ORD10073,C0181,Bedsheet,Home & Kitchen,2.0,899.0,1798.0,2025-01-27,Debit Card,Delivered,Delhi
+ORD10368,C0031,Badminton Racket,Sports,1.0,1199.0,1199.0,2025-12-22,Debit Card,Delivered,Pune
+ORD11113,C0011,T-Shirt,Fashion,2.0,499.0,998.0,2025-07-26,UPI,Delivered,Hyderabad
+ORD10767,C0166,Jeans,Fashion,3.0,1499.0,4497.0,2025-12-22,UPI,Delivered,Mumbai
+ORD10305,C0023,T-Shirt,Fashion,1.0,499.0,499.0,2025-11-03,Credit Card,Delivered,Delhi
+ORD11053,C0245,T-Shirt,Fashion,2.0,499.0,998.0,2025-07-14,Debit Card,Delivered,Delhi
+ORD11196,C0397,Jeans,Fashion,4.0,1499.0,,2025-01-17,UPI,Delivered,Bengaluru
+ORD11249,C0064,Headphones,Electronics,1.0,1999.0,1999.0,2025-04-12,Credit Card,Delivered,Delhi
+ORD11127,C0050,Headphones,Electronics,2.0,1999.0,3998.0,2025-12-01,UPI,Delivered,Mumbai
+ORD11207,C0021,Smartwatch,Electronics,2.0,3499.0,6998.0,2025-03-20,Cash on Delivery,Delivered,Bengaluru
+ORD10163,C0392,Power Bank,Electronics,2.0,1299.0,2598.0,2025-11-21,Credit Card,Delivered,Delhi
+ORD10047,C0130,Sneakers,Fashion,,2499.0,2499.0,2025-06-05,,Delivered,Delhi
+ORD10919,C0001,Football,Sports,1.0,699.0,699.0,2025-11-15,UPI,Returned,Mumbai
+ORD10098,C0113,Headphones,Electronics,1.0,1999.0,1999.0,2025-11-09,Debit Card,Delivered,Hyderabad
+ORD11032,C0009,Bedsheet,Home & Kitchen,2.0,899.0,1798.0,2025-12-08,Cash on Delivery,Delivered,Mumbai
+ORD10382,C0071,Jeans,Fashion,1.0,1499.0,1499.0,2025-07-06,Debit Card,Delivered,Bengaluru
+ORD10573,C0100,Yoga Mat,Sports,1.0,799.0,799.0,2025-10-23,UPI,Delivered,Hyderabad
+ORD10632,C0166,Headphones,Electronics,1.0,1999.0,1999.0,2025-03-22,UPI,Delivered,Mumbai
+ORD10280,C0332,Water Bottle,Home & Kitchen,1.0,349.0,349.0,2025-12-12,UPI,Delivered,Pune
+ORD11470,C0001,Power Bank,Electronics,2.0,1299.0,2598.0,2025-05-14,Credit Card,Delivered,Chennai
+ORD10311,C0010,T-Shirt,Fashion,1.0,499.0,499.0,2025-04-07,Cash on Delivery,Delivered,Mumbai
+ORD10131,C0111,Jeans,Fashion,1.0,1499.0,1499.0,2025-10-07,Credit Card,Pending,Mumbai
+ORD11000,C0041,Football,Sports,1.0,699.0,699.0,2025-12-19,UPI,DELIVERED,Pune
+ORD10780,C0030,Water Bottle,Home & Kitchen,2.0,349.0,698.0,2025-07-15,Cash on Delivery,Cancelled,Chennai
+ORD10825,C0052,Bedsheet,Home & Kitchen,2.0,899.0,1798.0,2025-09-06,UPI,Delivered,Hyderabad
+ORD11006,C0032,Smartwatch,Electronics,1.0,3499.0,3499.0,2025-10-01,Credit Card,Delivered,Bengaluru
+ORD11125,C0026,Mixer Grinder,Home & Kitchen,1.0,2999.0,2999.0,2025-11-07,Cash on Delivery,Delivered,Mumbai
+ORD10215,C0165,Sneakers,Fashion,2.0,2499.0,4998.0,2025-10-03,Debit Card,Pending,Chennai
+ORD10135,C0173,Jeans,Fashion,4.0,1499.0,5996.0,2025-12-22,Credit Card,Delivered,Delhi
+ORD10705,C0003,Smartwatch,Electronics,,3499.0,6998.0,2025-10-16,Credit Card,Delivered,Delhi
+ORD10520,C0032,T-Shirt,Fashion,1.0,499.0,499.0,2025-10-19,UPI,Delivered,Mumbai
+ORD11253,C0033,Headphones,Electronics,1.0,1999.0,1999.0,2025-12-12,UPI,Cancelled,Delhi
+ORD10298,C0116,Bedsheet,Home & Kitchen,1.0,899.0,899.0,2025-02-17,Cash on Delivery,Cancelled,Delhi
+ORD11401,C0067,Smartwatch,Electronics,1.0,,3499.0,2025-07-10,Credit Card,Delivered,Pune
+ORD11282,C0108,Jeans,Fashion,1.0,1499.0,1499.0,2025-09-24,UPI,Pending,Mumbai
+ORD11066,C0360,Water Bottle,Home & Kitchen,1.0,349.0,349.0,2025-04-11,UPI,Delivered,Delhi
+ORD10359,C0001,Bedsheet,Home & Kitchen,1.0,899.0,899.0,2025-06-28,Cash on Delivery,Delivered,Pune
+ORD10537,C0007,Jeans,Fashion,1.0,1499.0,1499.0,2025-11-16,UPI,Delivered,Mumbai
+ORD10589,C0036,Mixer Grinder,Home & Kitchen,1.0,2999.0,2999.0,2025-06-06,Cash on Delivery,Delivered,Bengaluru
+ORD10553,C0090,Power Bank,Electronics,2.0,1299.0,2598.0,2025-01-16,Cash on Delivery,RETURNED,Pune
+ORD10195,C0203,Bedsheet,Home & Kitchen,2.0,899.0,1798.0,2025-03-09,UPI,Delivered,Mumbai
+ORD11439,C0292,Power Bank,electronics,3.0,1299.0,3897.0,2025-12-16,UPI,Delivered,Hyderabad
+ORD10386,C0201,Badminton Racket,Sports,1.0,1199.0,1199.0,2025-04-20,UPI,Cancelled,Delhi
+ORD11496,C0015,Headphones,Electronics,2.0,1999.0,3998.0,2025-10-15,Cash on Delivery,Cancelled,Delhi
+ORD11131,C0024,Sneakers,Fashion,1.0,2499.0,2499.0,2025-12-03,Debit Card,Delivered,Mumbai
+ORD11455,C0036,Sneakers,Fashion,1.0,2499.0,2499.0,2025-09-23,UPI,Delivered,Bengaluru
+ORD10529,C0056,T-Shirt,Fashion,2.0,499.0,998.0,2025-06-04,Cash on Delivery,Cancelled,Delhi
+ORD10399,C0053,Jeans,Fashion,3.0,1499.0,4497.0,2025-01-13,UPI,Returned,Mumbai
+ORD10341,C0133,Sneakers,Fashion,3.0,2499.0,7497.0,2025-02-07,Credit Card,Delivered,Bengaluru
+ORD11279,C0005,Smartwatch,Electronics,2.0,3499.0,6998.0,2025-06-27,UPI,Delivered,Hyderabad
+ORD11229,C0212,Badminton Racket,Sports,4.0,1199.0,4796.0,2025-11-07,Debit Card,Delivered,Mumbai
+ORD10491,C0021,Smartwatch,Electronics,3.0,3499.0,10497.0,2025-05-09,Debit Card,Delivered,Pune
+ORD10812,C0003,Badminton Racket,Sports,2.0,1199.0,2398.0,2025-06-10,UPI,Delivered,Mumbai
+ORD10058,C0047,Football,Sports,1.0,699.0,699.0,2025-02-18,Credit Card,Delivered,Bengaluru
+ORD10400,C0080,Jeans,Fashion,1.0,1499.0,1499.0,2025-04-20,UPI,Delivered,Mumbai
+ORD10898,C0027,Water Bottle,Home & Kitchen,1.0,349.0,349.0,2025-09-10,UPI,Delivered,
+ORD10239,C0098,Badminton Racket,Sports,1.0,1199.0,1199.0,2025-07-15,UPI,Delivered,Mumbai
+ORD11117,C0247,T-Shirt,Fashion,2.0,499.0,998.0,2025-10-10,UPI,Cancelled,Mumbai
+ORD10442,C0105,Power Bank,electronics,1.0,1299.0,1299.0,2025-02-14,Cash on Delivery,Delivered,Pune
+ORD10890,C0033,Headphones,Electronics,1.0,1999.0,1999.0,2025-01-01,Debit Card,Delivered,Delhi
+ORD11105,C0001,Yoga Mat,Sports,3.0,799.0,2397.0,2025-11-20,Cash on Delivery,Delivered,Delhi
+ORD11086,C0298,Power Bank,Electronics,2.0,1299.0,2598.0,2025-10-09,UPI,Delivered,Delhi
+ORD10961,C0285,Bedsheet,Home & Kitchen,2.0,899.0,1798.0,2025-07-20,UPI,Delivered,Delhi
+ORD11185,C0034,Bedsheet,Home & Kitchen,1.0,899.0,899.0,2025-10-20,UPI,Delivered,Mumbai
+ORD10027,C0391,Football,Sports,2.0,,1398.0,2025-02-20,UPI,Delivered,Bengaluru
+ORD11343,C0029,Jeans,Fashion,2.0,1499.0,2998.0,2025-01-05,Credit Card,Delivered,Delhi
+ORD11325,C0104,Badminton Racket,Sports,1.0,1199.0,1199.0,2025-12-15,Cash on Delivery,Delivered,Bengaluru
+ORD11195,C0113,Jeans,Fashion,2.0,1499.0,2998.0,2025-03-21,UPI,Delivered,Chennai
+ORD10126,C0001,Headphones,Electronics,1.0,1999.0,1999.0,2025-01-03,UPI,Delivered,Delhi
+ORD10401,C0024,Yoga Mat,Sports,1.0,799.0,799.0,2025-12-22,Debit Card,Delivered,Delhi
+ORD10584,C0171,Smartwatch,Electronics,2.0,3499.0,6998.0,2025-12-27,Credit Card,Delivered,Mumbai
+ORD10453,C0115,Mixer Grinder,Home & Kitchen,2.0,2999.0,5998.0,2025-08-06,Credit Card,Delivered,Bengaluru
+ORD11488,C0015,Yoga Mat,Sports,1.0,0.0,799.0,2025-06-17,UPI,Delivered,Bengaluru
+ORD11240,C0007,Headphones,Electronics,2.0,1999.0,3998.0,2025-05-22,UPI,Delivered,
+ORD11352,C0031,Headphones,Electronics,,1999.0,5997.0,2025-11-19,Cash on Delivery,Delivered,Bengaluru
+ORD10348,C0029,Headphones,Electronics,2.0,1999.0,3998.0,2025-02-01,UPI,Delivered,Delhi
+ORD11108,C0122,Water Bottle,Home & Kitchen,4.0,349.0,1396.0,2025-05-05,UPI,DELIVERED,Pune
+ORD10801,C0296,Headphones,Electronics,3.0,1999.0,5997.0,2025-10-25,,Returned,Pune
+ORD10090,C0021,Smartwatch,Electronics,2.0,3499.0,6998.0,2025-01-06,Credit Card,Delivered,Bengaluru
+ORD11035,C0142,Badminton Racket,Sports,1.0,1199.0,1199.0,2025-05-03,Cash on Delivery,Delivered,Bengaluru
+ORD10899,C0016,Smartwatch,Electronics,1.0,3499.0,,2025-09-05,UPI,Delivered,Bengaluru
+ORD10262,C0009,Power Bank,Electronics,2.0,1299.0,2598.0,2025-11-11,UPI,Delivered,Bengaluru
+ORD10828,C0203,Headphones,Electronics,1.0,1999.0,1999.0,2025-11-13,Debit Card,Delivered,Pune
+ORD11441,C0021,Jeans,Fashion,2.0,1499.0,2998.0,2025-02-02,Debit Card,Delivered,Pune
+ORD10755,C0207,Smartwatch,Electronics,1.0,3499.0,3499.0,2025-04-16,UPI,Delivered,Delhi
+ORD10148,C0106,T-Shirt,Fashion,2.0,499.0,998.0,2025-10-18,Debit Card,Delivered,Pune
+ORD10336,C0008,Water Bottle,Home & Kitchen,1.0,349.0,349.0,2025-11-06,Credit Card,Delivered,Pune
+ORD10432,C0002,T-Shirt,Fashion,1.0,499.0,499.0,2025-09-07,Cash on Delivery,Delivered,Delhi
+ORD10390,C0177,Bedsheet,Home & Kitchen,3.0,899.0,2697.0,2025-08-05,UPI,Delivered,Hyderabad
+ORD10702,C0052,T-Shirt,Fashion,1.0,499.0,499.0,2025-10-01,Debit Card,DELIVERED,Chennai
+ORD10078,C0086,T-Shirt,Fashion,3.0,499.0,1497.0,2025-11-11,UPI,Cancelled,Hyderabad
+ORD10700,C0018,T-Shirt,Fashion,1.0,499.0,,2025-10-05,Cash on Delivery,Delivered,Pune
+ORD10612,C0012,Badminton Racket,Sports,1.0,1199.0,1199.0,2025-05-18,Debit Card,Delivered,Mumbai
+ORD10888,C0252,Mixer Grinder,home & kitchen,1.0,2999.0,2999.0,2025-01-15,Debit Card,Pending,Pune
+ORD10035,C0187,Power Bank,Electronics,1.0,1299.0,1299.0,2025-06-06,Credit Card,Delivered,Mumbai
+ORD11319,C0175,Sneakers,Fashion,3.0,2499.0,7497.0,2025-12-20,UPI,Delivered,Delhi
+ORD10649,C0275,Badminton Racket,Sports,2.0,1199.0,2398.0,2025-07-15,Debit Card,Pending,Delhi
+ORD10635,C0305,Bedsheet,Home & Kitchen,2.0,899.0,1798.0,2025-01-11,UPI,Delivered,Mumbai
+ORD11490,C0428,Sneakers,Fashion,1.0,2499.0,2499.0,2025-07-28,UPI,Delivered,Hyderabad
+ORD10323,C0433,Football,Sports,1.0,699.0,699.0,2025-10-05,Cash on Delivery,Delivered,Mumbai
+ORD11065,C0014,T-Shirt,Fashion,1.0,499.0,499.0,2025-08-28,UPI,Delivered,Chennai
+ORD10006,C0250,Headphones,Electronics,2.0,1999.0,3998.0,2025-02-27,Cash on Delivery,Delivered,Pune
+ORD10874,C0001,Sneakers,Fashion,4.0,2499.0,9996.0,2025-05-17,UPI,Delivered,Bengaluru
+ORD10808,C0090,Sneakers,Fashion,3.0,2499.0,7497.0,2025-12-17,Cash on Delivery,DELIVERED,Mumbai
+ORD11084,C0003,Headphones,Electronics,1.0,1999.0,,2025-12-16,UPI,Delivered,Pune
+ORD11103,C0196,Water Bottle,Home & Kitchen,3.0,349.0,1047.0,2025-09-20,UPI,Delivered,Pune
+ORD10534,C0276,Mixer Grinder,Home & Kitchen,1.0,2999.0,2999.0,2025-10-24,UPI,Returned,Delhi
+ORD10303,C0294,Water Bottle,Home & Kitchen,1.0,349.0,349.0,2025-11-25,UPI,Delivered,Bengaluru
+ORD11322,C0138,Smartwatch,Electronics,1.0,3499.0,3499.0,2025-07-02,UPI,Returned,Chennai
+ORD10216,C0014,Badminton Racket,Sports,1.0,1199.0,1199.0,2025-10-15,UPI,Delivered,Delhi
+ORD11238,C0112,Mixer Grinder,Home & Kitchen,1.0,2999.0,2999.0,2025-02-16,UPI,Delivered,Mumbai
+ORD10426,C0015,Jeans,Fashion,2.0,1499.0,2998.0,2025-11-13,Credit Card,Delivered,Delhi
+ORD10395,C0006,Smartwatch,Electronics,1.0,3499.0,3499.0,2025-07-04,Cash on Delivery,Delivered,Mumbai
+ORD11176,C0002,Headphones,Electronics,4.0,1999.0,7996.0,2025-11-02,Credit Card,Delivered,Mumbai
+ORD10350,C0001,Power Bank,Electronics,,1299.0,1299.0,2025-10-14,UPI,Delivered,Pune
+ORD11416,C0376,Sneakers,Fashion,1.0,2499.0,2499.0,2025-09-03,UPI,Delivered,Chennai
+ORD11203,C0030,Badminton Racket,sports,1.0,1199.0,1199.0,2025-10-20,UPI,Delivered,Bengaluru
+ORD10202,C0392,Bedsheet,Home & Kitchen,3.0,899.0,2697.0,2025-09-27,Cash on Delivery,Cancelled,Bengaluru
+ORD11394,C0231,Jeans,Fashion,1.0,1499.0,1499.0,2025-09-04,Cash on Delivery,Delivered,Mumbai
+ORD10383,C0060,Headphones,Electronics,3.0,1999.0,5997.0,2025-09-15,UPI,Delivered,Pune
+ORD10574,C0265,Bedsheet,Home & Kitchen,2.0,899.0,1798.0,2025-11-08,UPI,Delivered,Bengaluru
+ORD10310,C0006,Jeans,Fashion,1.0,1499.0,1499.0,2025-09-16,UPI,Delivered,Pune
+ORD11014,C0001,Smartwatch,Electronics,1.0,3499.0,3499.0,2025-03-25,Cash on Delivery,Delivered,Mumbai
+ORD11421,C0041,T-Shirt,Fashion,3.0,499.0,1497.0,2025-05-28,Cash on Delivery,Delivered,Hyderabad
+ORD10404,C0037,Power Bank,Electronics,1.0,1299.0,1299.0,2025-07-23,Cash on Delivery,Delivered,Pune
+ORD10547,C0105,Sneakers,Fashion,1.0,2499.0,2499.0,2025-06-27,Credit Card,Delivered,Bengaluru
+ORD10008,C0010,Mixer Grinder,Home & Kitchen,4.0,2999.0,11996.0,2025-02-01,UPI,Delivered,Delhi
+ORD10596,C0068,Headphones,Electronics,1.0,1999.0,1999.0,2025-12-07,UPI,Delivered,Mumbai
+ORD10241,C0404,Power Bank,Electronics,1.0,1299.0,1299.0,2025-08-09,UPI,Delivered,Pune
+ORD10490,C0093,Jeans,Fashion,,1499.0,4497.0,2025-05-10,UPI,Delivered,Delhi
+ORD11481,C0001,Sneakers,Fashion,1.0,2499.0,2499.0,2025-01-17,Debit Card,Pending,Mumbai
+ORD11246,C0421,Bedsheet,Home & Kitchen,2.0,899.0,1798.0,2025-06-25,UPI,Delivered,Mumbai
+ORD11215,C0061,Water Bottle,Home & Kitchen,1.0,349.0,349.0,2025-01-14,UPI,Pending,Mumbai
+ORD10205,C0044,Headphones,Electronics,3.0,1999.0,5997.0,2025-06-22,UPI,DELIVERED,Delhi
+ORD11024,C0231,Football,Sports,1.0,699.0,699.0,2025-12-20,Credit Card,Delivered,Pune
+ORD11162,C0001,Football,Sports,1.0,699.0,699.0,2025-10-06,Credit Card,Delivered,Mumbai
+ORD10863,C0431,T-Shirt,Fashion,1.0,499.0,499.0,2025-09-01,UPI,Delivered,Bengaluru
+ORD10937,C0029,Sneakers,Fashion,2.0,2499.0,4998.0,2025-12-19,UPI,Delivered,Mumbai
+ORD10275,C0296,Water Bottle,Home & Kitchen,2.0,,698.0,2025-09-01,UPI,Returned,Pune
+ORD11134,C0213,Football,Sports,2.0,699.0,1398.0,2025-06-06,UPI,Pending,Pune
+ORD11157,C0042,Football,sports,1.0,699.0,699.0,2025-12-26,,Delivered,Pune
+ORD10496,C0001,Badminton Racket,Sports,1.0,1199.0,1199.0,2025-12-21,Cash on Delivery,Delivered,Pune
+ORD11081,C0222,Headphones,Electronics,1.0,1999.0,1999.0,2025-11-04,Credit Card,Delivered,Hyderabad
+ORD10531,C0187,Power Bank,Electronics,1.0,1299.0,1299.0,2025-12-06,Cash on Delivery,Delivered,Pune
+ORD10685,C0006,Headphones,Electronics,1.0,1999.0,1999.0,2025-11-15,Debit Card,Delivered,Bengaluru
+ORD10799,C0194,Bedsheet,Home & Kitchen,2.0,899.0,1798.0,2025-10-23,Credit Card,Returned,Bengaluru
+ORD10062,C0325,Mixer Grinder,home & kitchen,1.0,2999.0,2999.0,2025-05-04,UPI,Delivered,Chennai
+ORD10528,C0006,Smartwatch,Electronics,3.0,3499.0,10497.0,2025-11-01,UPI,Delivered,
+ORD10976,C0059,Headphones,Electronics,1.0,1999.0,1999.0,2025-10-01,Debit Card,Delivered,Mumbai
+ORD10315,C0191,Football,Sports,1.0,699.0,699.0,2025-04-16,UPI,Delivered,Bengaluru
+ORD11041,C0217,Power Bank,Electronics,1.0,1299.0,1299.0,2025-11-05,Debit Card,Cancelled,Bengaluru
+ORD10693,C0065,Power Bank,Electronics,2.0,1299.0,2598.0,2025-01-03,Cash on Delivery,Delivered,Bengaluru
+ORD11338,C0011,Sneakers,Fashion,1.0,2499.0,2499.0,2025-06-25,UPI,Delivered,Bengaluru
+ORD11465,C0002,T-Shirt,Fashion,1.0,499.0,499.0,2025-02-25,UPI,Delivered,Mumbai
+ORD10546,C0011,Headphones,Electronics,1.0,1999.0,1999.0,2025-09-18,Credit Card,Delivered,Pune
+ORD11435,C0058,Mixer Grinder,Home & Kitchen,1.0,2999.0,2999.0,2025-07-06,UPI,Delivered,Pune
+ORD11169,C0449,T-Shirt,Fashion,2.0,499.0,998.0,2025-02-21,UPI,Delivered,Delhi
+ORD11390,C0262,Mixer Grinder,Home & Kitchen,3.0,2999.0,8997.0,2025-02-28,Credit Card,Pending,Delhi
+ORD10659,C0007,Smartwatch,Electronics,3.0,3499.0,10497.0,2025-07-10,Cash on Delivery,Delivered,Pune
+ORD11080,C0005,Football,Sports,2.0,699.0,1398.0,2025-10-07,UPI,Delivered,Pune
+ORD10768,C0003,Bedsheet,Home & Kitchen,1.0,899.0,899.0,2025-09-19,UPI,Delivered,Bengaluru
+ORD11226,C0426,Football,Sports,1.0,699.0,699.0,2025-04-18,UPI,Delivered,Bengaluru
+ORD10154,C0035,Water Bottle,Home & Kitchen,1.0,349.0,349.0,2025-07-11,Debit Card,Delivered,Chennai
+ORD11147,C0021,Sneakers,Fashion,1.0,2499.0,2499.0,2025-01-04,Cash on Delivery,Returned,Delhi
+ORD11284,C0122,Badminton Racket,Sports,4.0,1199.0,4796.0,2025-01-25,Debit Card,Pending,Chennai
+ORD10858,C0308,Badminton Racket,Sports,3.0,1199.0,3597.0,2025-10-21,UPI,Delivered,Pune
+ORD11204,C0055,Yoga Mat,Sports,-1.0,799.0,799.0,2025-06-04,Credit Card,Delivered,Bengaluru
+ORD10188,C0148,Headphones,Electronics,1.0,1999.0,1999.0,2025-08-08,UPI,Delivered,Hyderabad
+ORD10189,C0005,Power Bank,Electronics,1.0,1299.0,1299.0,2025-11-04,Credit Card,Delivered,Delhi
+ORD11087,C0064,Sneakers,Fashion,1.0,2499.0,2499.0,2025-05-15,UPI,Returned,Delhi
+ORD10587,C0443,Yoga Mat,Sports,1.0,799.0,799.0,2025-08-08,Cash on Delivery,Delivered,Pune
+ORD11250,C0114,Yoga Mat,Sports,1.0,799.0,799.0,2025-07-21,Debit Card,Delivered,Pune
+ORD11331,C0003,T-Shirt,Fashion,2.0,499.0,998.0,2025-01-24,Cash on Delivery,Delivered,Bengaluru
+ORD10242,C0010,Sneakers,Fashion,1.0,2499.0,2499.0,2025-04-01,UPI,Delivered,Chennai
+ORD11357,C0011,Jeans,Fashion,1.0,1499.0,1499.0,2025-07-02,Cash on Delivery,Delivered,Hyderabad
+ORD10572,C0004,Yoga Mat,Sports,1.0,799.0,799.0,2025-06-24,UPI,Delivered,Mumbai
+ORD11395,C0103,Headphones,Electronics,4.0,1999.0,7996.0,2025-04-28,UPI,Delivered,Bengaluru
+ORD11456,C0374,Football,sports,2.0,699.0,1398.0,2025-02-11,Debit Card,DELIVERED,Pune
+ORD10351,C0166,Headphones,Electronics,2.0,1999.0,3998.0,2025-05-01,Debit Card,Delivered,Pune
+ORD10498,C0348,Sneakers,Fashion,,2499.0,7497.0,2025-01-06,Cash on Delivery,Delivered,Pune
+ORD10041,C0002,Yoga Mat,Sports,2.0,799.0,1598.0,2025-08-07,UPI,Returned,Delhi
+ORD10683,C0193,Water Bottle,Home & Kitchen,3.0,349.0,1047.0,2025-08-18,Cash on Delivery,Delivered,Mumbai
+ORD11040,C0167,Headphones,Electronics,1.0,1999.0,1999.0,2025-01-19,UPI,Delivered,Delhi
+ORD10922,C0023,Sneakers,Fashion,2.0,2499.0,4998.0,2025-04-11,Cash on Delivery,Delivered,
+ORD10815,C0419,Water Bottle,Home & Kitchen,2.0,349.0,698.0,2025-06-16,Credit Card,Delivered,Bengaluru
+ORD10099,C0412,Headphones,Electronics,1.0,1999.0,1999.0,2025-10-11,UPI,Delivered,Mumbai
+ORD10859,C0267,Headphones,Electronics,1.0,1999.0,1999.0,2025-07-02,Debit Card,Delivered,Bengaluru
+ORD10790,C0381,Yoga Mat,Sports,2.0,799.0,1598.0,2025-06-02,Credit Card,Returned,Delhi
+ORD10484,C0001,T-Shirt,Fashion,1.0,499.0,499.0,2025-06-20,Credit Card,DELIVERED,Pune
+ORD10250,C0281,Jeans,Fashion,1.0,1499.0,1499.0,2025-09-02,Credit Card,Delivered,Chennai
+ORD10969,C0002,Water Bottle,Home & Kitchen,1.0,349.0,,2025-11-20,Cash on Delivery,Delivered,Delhi
+ORD10076,C0034,Football,Sports,1.0,699.0,699.0,2025-07-25,Credit Card,Delivered,Delhi
+ORD10643,C0014,Mixer Grinder,Home & Kitchen,2.0,2999.0,5998.0,2025-07-01,UPI,Delivered,Delhi
+ORD10516,C0092,Headphones,Electronics,1.0,1999.0,1999.0,2025-07-11,UPI,Delivered,Chennai
+ORD11218,C0089,T-Shirt,Fashion,1.0,499.0,499.0,2025-08-05,UPI,DELIVERED,Pune
+ORD10943,C0011,Badminton Racket,Sports,1.0,1199.0,1199.0,2025-10-10,UPI,Delivered,Delhi
+ORD10977,C0037,Mixer Grinder,home & kitchen,2.0,2999.0,,2025-04-19,,Delivered,Delhi
+ORD10439,C0087,Headphones,Electronics,4.0,1999.0,7996.0,2025-08-09,Debit Card,Delivered,Delhi
+ORD10419,C0212,Smartwatch,Electronics,3.0,3499.0,10497.0,2025-03-20,Debit Card,Delivered,Bengaluru
+ORD11063,C0050,Mixer Grinder,Home & Kitchen,1.0,2999.0,2999.0,2025-03-02,UPI,Delivered,Bengaluru
+ORD11197,C0237,Badminton Racket,Sports,1.0,1199.0,1199.0,2025-12-22,Cash on Delivery,Delivered,Bengaluru
+ORD11363,C0004,Badminton Racket,Sports,3.0,1199.0,3597.0,2025-03-16,Credit Card,Delivered,Delhi
+ORD10774,C0332,Power Bank,Electronics,1.0,1299.0,1299.0,2025-12-18,UPI,Returned,Bengaluru
+ORD10708,C0408,Headphones,Electronics,3.0,1999.0,5997.0,2025-12-16,Cash on Delivery,Returned,Pune
+ORD10200,C0015,Water Bottle,Home & Kitchen,1.0,349.0,349.0,2025-04-22,Cash on Delivery,Delivered,Pune
+ORD10349,C0331,Jeans,Fashion,1.0,,1499.0,2025-01-15,UPI,Delivered,Bengaluru
+ORD10891,C0006,Yoga Mat,Sports,2.0,799.0,1598.0,2025-02-01,Cash on Delivery,Delivered,Hyderabad
+ORD10742,C0022,Water Bottle,Home & Kitchen,2.0,349.0,698.0,2025-10-07,Cash on Delivery,Cancelled,Bengaluru
+ORD10639,C0023,Yoga Mat,Sports,1.0,799.0,799.0,2025-12-27,Cash on Delivery,Delivered,Chennai
+ORD11073,C0288,T-Shirt,Fashion,3.0,499.0,1497.0,2025-03-18,Cash on Delivery,Delivered,Delhi
+ORD10894,C0027,Power Bank,Electronics,1.0,1299.0,1299.0,2025-02-25,Credit Card,Cancelled,Mumbai
+ORD10653,C0001,Power Bank,Electronics,2.0,1299.0,2598.0,2025-06-19,UPI,Delivered,Pune
+ORD10355,C0022,Smartwatch,Electronics,,3499.0,3499.0,2025-11-02,Cash on Delivery,Delivered,Pune
+ORD11291,C0001,T-Shirt,Fashion,1.0,499.0,,2025-08-01,Debit Card,Delivered,Hyderabad
+ORD10493,C0003,T-Shirt,Fashion,1.0,499.0,499.0,2025-07-16,Cash on Delivery,Delivered,Pune
+ORD10180,C0025,Football,Sports,3.0,699.0,2097.0,2025-02-04,Cash on Delivery,Delivered,Pune
+ORD10244,C0182,Power Bank,Electronics,2.0,1299.0,2598.0,2025-08-03,UPI,Delivered,Bengaluru
+ORD11102,C0180,Headphones,Electronics,,1999.0,1999.0,2025-01-03,Debit Card,Delivered,Hyderabad
+ORD10274,C0118,T-Shirt,Fashion,1.0,499.0,499.0,2025-12-02,Credit Card,Delivered,Pune
+ORD10392,C0009,Mixer Grinder,Home & Kitchen,3.0,2999.0,8997.0,2025-01-27,Cash on Delivery,Delivered,Mumbai
+ORD10220,C0276,Football,Sports,,699.0,699.0,2025-04-25,UPI,Delivered,Chennai
+ORD10234,C0029,Power Bank,Electronics,1.0,1299.0,1299.0,2025-12-12,Cash on Delivery,Cancelled,Bengaluru
+ORD10034,C0022,Bedsheet,Home & Kitchen,3.0,899.0,2697.0,2025-10-13,UPI,Delivered,Bengaluru
+ORD10085,C0307,Mixer Grinder,Home & Kitchen,4.0,2999.0,11996.0,2025-08-09,Credit Card,Delivered,Pune
+ORD10156,C0437,Sneakers,Fashion,1.0,2499.0,2499.0,2025-09-12,Cash on Delivery,Delivered,Pune
+ORD10986,C0016,Jeans,Fashion,3.0,1499.0,4497.0,2025-12-10,UPI,Returned,Mumbai
+ORD10761,C0003,T-Shirt,Fashion,2.0,499.0,998.0,2025-09-10,,Delivered,Bengaluru
+ORD10785,C0300,Smartwatch,Electronics,3.0,3499.0,10497.0,2025-02-09,UPI,Delivered,Delhi
+ORD10363,C0099,Jeans,Fashion,2.0,1499.0,2998.0,2025-03-02,Cash on Delivery,Delivered,Bengaluru
+ORD10708,C0408,Headphones,Electronics,3.0,1999.0,5997.0,2025-12-16,Cash on Delivery,Returned,Pune
+ORD10845,C0353,Mixer Grinder,Home & Kitchen,1.0,2999.0,2999.0,2025-12-10,Debit Card,Delivered,Mumbai
+ORD10380,C0002,Headphones,Electronics,1.0,1999.0,1999.0,2025-09-08,Cash on Delivery,Delivered,Mumbai
+ORD11466,C0160,Headphones,Electronics,1.0,1999.0,1999.0,2025-07-09,Credit Card,Delivered,Bengaluru
+ORD10990,C0007,Mixer Grinder,Home & Kitchen,1.0,2999.0,2999.0,2025-10-03,UPI,Delivered,Bengaluru
+ORD10509,C0016,T-Shirt,fashion,3.0,499.0,1497.0,2025-09-20,Credit Card,Delivered,Bengaluru
+ORD10067,C0009,Smartwatch,Electronics,2.0,3499.0,6998.0,2025-10-04,Debit Card,Cancelled,Mumbai
+ORD11406,C0043,Mixer Grinder,Home & Kitchen,2.0,2999.0,5998.0,2025-09-05,UPI,Delivered,Pune
+ORD10823,C0397,Sneakers,Fashion,1.0,2499.0,2499.0,2025-04-16,Cash on Delivery,Pending,Mumbai
+ORD10724,C0003,Smartwatch,Electronics,2.0,3499.0,,2025-02-23,Credit Card,Delivered,Mumbai
+ORD10906,C0308,Headphones,Electronics,1.0,1999.0,,2025-06-05,UPI,Delivered,Chennai
+ORD10644,C0261,T-Shirt,Fashion,1.0,499.0,499.0,2025-08-12,UPI,Delivered,Mumbai
+ORD10471,C0001,Sneakers,Fashion,1.0,2499.0,2499.0,2025-12-19,Cash on Delivery,Returned,Mumbai
+ORD10746,C0003,Mixer Grinder,Home & Kitchen,1.0,2999.0,2999.0,2025-08-07,Debit Card,Pending,Delhi
+ORD10393,C0003,Bedsheet,Home & Kitchen,1.0,899.0,899.0,2025-04-26,Credit Card,Delivered,Chennai
+ORD11392,C0271,Water Bottle,Home & Kitchen,3.0,349.0,1047.0,2025-11-17,Cash on Delivery,Delivered,Pune
+ORD10663,C0022,Headphones,Electronics,2.0,1999.0,3998.0,2025-07-12,Credit Card,Delivered,Bengaluru
+ORD10931,C0050,Headphones,Electronics,3.0,1999.0,5997.0,2025-09-09,Credit Card,Delivered,Delhi
+ORD10347,C0051,Badminton Racket,Sports,3.0,1199.0,3597.0,2025-03-08,UPI,Delivered,Mumbai
+ORD10839,C0040,Water Bottle,Home & Kitchen,2.0,349.0,698.0,2025-10-11,UPI,Delivered,Mumbai
+ORD10329,C0074,Headphones,Electronics,1.0,1999.0,1999.0,2025-08-11,UPI,Delivered,Bengaluru
+ORD10134,C0004,Badminton Racket,sports,1.0,1199.0,1199.0,2025-11-10,Debit Card,Delivered,Delhi
+ORD11491,C0402,Sneakers,Fashion,1.0,2499.0,2499.0,2025-10-18,Cash on Delivery,Delivered,
+ORD10009,C0448,T-Shirt,Fashion,1.0,499.0,499.0,2025-03-06,Cash on Delivery,Cancelled,Pune
+ORD10991,C0282,Smartwatch,Electronics,3.0,3499.0,10497.0,2025-10-11,UPI,Pending,Mumbai
+ORD10877,C0250,Power Bank,Electronics,2.0,1299.0,2598.0,2025-08-27,Cash on Delivery,Delivered,Chennai
+ORD10010,C0001,Jeans,Fashion,2.0,1499.0,2998.0,2025-11-03,Debit Card,Delivered,Pune
+ORD11189,C0249,Yoga Mat,Sports,1.0,799.0,799.0,2025-11-07,Cash on Delivery,Delivered,Delhi
+ORD10675,C0003,Mixer Grinder,Home & Kitchen,1.0,2999.0,2999.0,2025-09-14,Credit Card,Delivered,Delhi
+ORD10945,C0029,Power Bank,Electronics,1.0,1299.0,1299.0,2025-06-24,Debit Card,Cancelled,Mumbai
+ORD10713,C0038,Bedsheet,Home & Kitchen,2.0,899.0,1798.0,2025-11-07,UPI,Delivered,Pune
+ORD10284,C0038,Bedsheet,Home & Kitchen,1.0,899.0,899.0,2025-11-28,Cash on Delivery,Returned,Chennai
+ORD11464,C0050,Football,Sports,1.0,699.0,699.0,2025-02-10,Credit Card,Delivered,Hyderabad
+ORD10370,C0032,Headphones,Electronics,2.0,1999.0,3998.0,2025-12-05,Cash on Delivery,Delivered,Mumbai
+ORD10623,C0061,Power Bank,Electronics,2.0,1299.0,2598.0,2025-04-01,UPI,Delivered,Pune
+ORD11098,C0033,Football,Sports,1.0,699.0,699.0,2025-12-05,Cash on Delivery,Delivered,Mumbai
+ORD10125,C0132,Smartwatch,electronics,1.0,3499.0,3499.0,2025-03-19,Debit Card,Delivered,Delhi
+ORD10407,C0313,Water Bottle,Home & Kitchen,4.0,349.0,1396.0,2025-06-14,Credit Card,Delivered,Pune
+ORD10608,C0258,Football,Sports,1.0,699.0,699.0,2025-02-07,UPI,Returned,Mumbai
+ORD11293,C0007,Badminton Racket,Sports,2.0,1199.0,2398.0,2025-04-02,UPI,Delivered,Mumbai
+ORD11262,C0127,Power Bank,Electronics,1.0,1299.0,1299.0,2025-04-17,Cash on Delivery,Returned,Delhi
+ORD10541,C0001,Mixer Grinder,Home & Kitchen,1.0,2999.0,2999.0,2025-04-15,Cash on Delivery,Cancelled,Hyderabad
+ORD10139,C0039,Yoga Mat,Sports,2.0,799.0,1598.0,2025-12-05,Credit Card,Delivered,Delhi
+ORD10260,C0215,Smartwatch,Electronics,1.0,3499.0,3499.0,2025-11-13,Cash on Delivery,Delivered,Pune
+ORD10473,C0016,T-Shirt,Fashion,3.0,0.0,1497.0,2025-11-14,UPI,Cancelled,Chennai
+ORD10165,C0001,Jeans,Fashion,1.0,1499.0,1499.0,2025-06-10,UPI,Delivered,Delhi
+ORD10226,C0395,Mixer Grinder,Home & Kitchen,1.0,2999.0,2999.0,2025-09-26,Debit Card,Delivered,Bengaluru
+ORD11199,C0010,Headphones,Electronics,2.0,1999.0,3998.0,2025-05-13,UPI,Delivered,Hyderabad
+ORD10191,C0338,Jeans,Fashion,1.0,1499.0,1499.0,2025-02-05,UPI,Returned,Mumbai
+ORD10306,C0133,T-Shirt,fashion,4.0,499.0,1996.0,2025-07-06,UPI,Delivered,Pune
+ORD10660,C0003,Headphones,Electronics,3.0,1999.0,5997.0,2025-10-25,UPI,Delivered,Hyderabad
+ORD11483,C0235,Headphones,Electronics,2.0,1999.0,3998.0,2025-12-03,Cash on Delivery,Delivered,Bengaluru
+ORD11336,C0289,Water Bottle,Home & Kitchen,3.0,,1047.0,2025-02-25,Credit Card,Delivered,
+ORD10482,C0005,Jeans,Fashion,1.0,1499.0,1499.0,2025-10-19,UPI,Delivered,Delhi
+ORD11230,C0147,T-Shirt,Fashion,1.0,499.0,499.0,2025-05-26,Credit Card,Delivered,Bengaluru
+ORD10789,C0040,T-Shirt,Fashion,1.0,499.0,499.0,2025-02-28,Credit Card,Delivered,Mumbai
+ORD11142,C0017,Water Bottle,Home & Kitchen,2.0,349.0,698.0,2025-11-05,UPI,Delivered,Bengaluru
+ORD10320,C0359,Yoga Mat,Sports,1.0,799.0,799.0,2025-03-08,UPI,Delivered,Delhi
+ORD11444,C0106,Smartwatch,Electronics,2.0,3499.0,6998.0,2025-02-17,Cash on Delivery,Delivered,Mumbai
+ORD11334,C0110,T-Shirt,Fashion,1.0,499.0,,2025-09-01,Debit Card,Delivered,Bengaluru
+ORD10017,C0207,Water Bottle,Home & Kitchen,3.0,349.0,1047.0,2025-11-15,UPI,Delivered,Bengaluru
+ORD10711,C0007,Smartwatch,Electronics,2.0,3499.0,6998.0,2025-06-17,Debit Card,Delivered,Bengaluru
+ORD10430,C0181,Bedsheet,Home & Kitchen,1.0,899.0,899.0,2025-03-13,UPI,Delivered,Mumbai
+ORD11492,C0070,Sneakers,Fashion,,2499.0,2499.0,2025-02-27,UPI,Cancelled,Bengaluru
+ORD11285,C0331,Badminton Racket,Sports,,1199.0,3597.0,2025-12-20,Cash on Delivery,Delivered,Bengaluru
+ORD11347,C0262,Sneakers,Fashion,3.0,2499.0,7497.0,2025-09-15,Debit Card,Delivered,Delhi
+ORD10948,C0442,Mixer Grinder,Home & Kitchen,1.0,2999.0,2999.0,2025-11-08,Cash on Delivery,Returned,Bengaluru
+ORD11060,C0077,Mixer Grinder,home & kitchen,1.0,2999.0,2999.0,2025-11-28,Cash on Delivery,Cancelled,Bengaluru
+ORD10207,C0138,Yoga Mat,Sports,4.0,799.0,3196.0,2025-11-22,UPI,Delivered,Pune
+ORD10237,C0042,Smartwatch,Electronics,1.0,3499.0,3499.0,2025-10-24,UPI,Delivered,Mumbai
+ORD10921,C0148,Sneakers,Fashion,3.0,2499.0,7497.0,2025-04-01,Cash on Delivery,Delivered,Mumbai
+ORD10345,C0003,Yoga Mat,Sports,1.0,799.0,799.0,2025-07-09,UPI,Delivered,Chennai
+ORD11037,C0039,Sneakers,Fashion,2.0,2499.0,4998.0,2025-03-17,UPI,Delivered,Delhi
+ORD10765,C0003,Mixer Grinder,Home & Kitchen,1.0,2999.0,2999.0,2025-06-05,Credit Card,Delivered,Bengaluru
+ORD10340,C0002,T-Shirt,Fashion,2.0,499.0,998.0,2025-08-20,UPI,Delivered,Delhi
+ORD11341,C0001,Bedsheet,Home & Kitchen,2.0,899.0,1798.0,2025-10-20,Cash on Delivery,Delivered,Pune
+ORD10457,C0084,Sneakers,Fashion,1.0,2499.0,2499.0,2025-10-19,UPI,Delivered,Delhi
+ORD10175,C0045,T-Shirt,Fashion,2.0,499.0,998.0,2025-04-12,UPI,Delivered,Hyderabad
+ORD10549,C0010,Smartwatch,Electronics,,3499.0,6998.0,2025-11-20,Debit Card,Pending,Mumbai
+ORD10300,C0015,Bedsheet,Home & Kitchen,1.0,899.0,899.0,2025-08-28,Cash on Delivery,Delivered,Chennai
+ORD10459,C0008,Sneakers,Fashion,1.0,2499.0,2499.0,2025-08-03,Credit Card,Delivered,Pune
+ORD10736,C0123,Sneakers,Fashion,1.0,2499.0,2499.0,2025-05-03,Debit Card,Delivered,Mumbai
+ORD11008,C0167,Smartwatch,Electronics,1.0,3499.0,3499.0,2025-07-07,Debit Card,Delivered,Mumbai
+ORD11339,C0317,Water Bottle,Home & Kitchen,4.0,349.0,1396.0,2025-03-07,UPI,Delivered,Mumbai
+ORD11179,C0113,Power Bank,Electronics,-1.0,1299.0,1299.0,2025-06-04,UPI,Delivered,Delhi
+ORD11085,C0011,Jeans,Fashion,3.0,1499.0,4497.0,2025-09-09,UPI,Cancelled,Mumbai
+ORD10936,C0067,Badminton Racket,Sports,2.0,1199.0,2398.0,2025-03-13,UPI,Delivered,Delhi
+ORD10920,C0103,Sneakers,Fashion,1.0,2499.0,2499.0,2025-11-13,UPI,Delivered,Bengaluru
+ORD10826,C0162,Headphones,Electronics,1.0,1999.0,1999.0,2025-05-19,Debit Card,Delivered,Chennai
+ORD10463,C0018,Jeans,Fashion,1.0,1499.0,1499.0,2025-10-25,Debit Card,Delivered,Delhi
+ORD11015,C0071,Smartwatch,Electronics,1.0,3499.0,3499.0,2025-12-18,UPI,Delivered,Pune
+ORD10326,C0074,Power Bank,Electronics,1.0,1299.0,1299.0,2025-03-14,Credit Card,Delivered,Bengaluru
+ORD10764,C0111,Sneakers,Fashion,3.0,2499.0,7497.0,2025-04-13,Debit Card,Returned,Bengaluru
+ORD10757,C0029,Smartwatch,Electronics,1.0,3499.0,3499.0,2025-06-26,UPI,Cancelled,Mumbai
+ORD10698,C0132,Water Bottle,Home & Kitchen,1.0,349.0,349.0,2025-01-27,Cash on Delivery,Delivered,Bengaluru
+ORD11263,C0223,Mixer Grinder,Home & Kitchen,4.0,2999.0,11996.0,2025-03-15,Cash on Delivery,Delivered,
+ORD10059,C0012,T-Shirt,Fashion,1.0,499.0,499.0,2025-10-22,UPI,DELIVERED,Mumbai
+ORD10013,C0023,Jeans,Fashion,1.0,1499.0,1499.0,2025-03-25,UPI,Delivered,
+ORD11023,C0019,Jeans,Fashion,1.0,1499.0,1499.0,2025-04-15,Cash on Delivery,Delivered,Bengaluru
+ORD10872,C0006,Headphones,Electronics,3.0,1999.0,5997.0,2025-06-04,Cash on Delivery,Delivered,Chennai
+ORD11020,C0320,Bedsheet,Home & Kitchen,1.0,899.0,899.0,2025-07-08,UPI,Delivered,Delhi
+ORD10821,C0339,Smartwatch,Electronics,1.0,3499.0,3499.0,2025-12-12,Credit Card,Delivered,Hyderabad
+ORD11251,C0361,Headphones,Electronics,1.0,1999.0,1999.0,2025-12-05,UPI,Delivered,Mumbai
+ORD11043,C0043,Sneakers,Fashion,1.0,2499.0,2499.0,2025-06-20,Cash on Delivery,Delivered,Pune
+ORD10603,C0255,Smartwatch,Electronics,1.0,3499.0,3499.0,2025-05-10,UPI,Returned,Mumbai
+ORD10322,C0126,Bedsheet,Home & Kitchen,1.0,,899.0,2025-11-19,Credit Card,Delivered,Bengaluru
+ORD11013,C0012,Power Bank,Electronics,1.0,1299.0,1299.0,2025-11-02,Credit Card,Delivered,Delhi
+ORD10441,C0033,Headphones,Electronics,1.0,1999.0,1999.0,2025-02-09,UPI,Delivered,Hyderabad
+ORD11480,C0001,Headphones,Electronics,2.0,1999.0,3998.0,2025-01-19,Debit Card,Delivered,Mumbai
+ORD10918,C0031,Power Bank,Electronics,2.0,1299.0,2598.0,2025-12-14,UPI,Delivered,Bengaluru
+ORD10554,C0077,Power Bank,Electronics,2.0,1299.0,2598.0,2025-03-11,UPI,Delivered,Pune
+ORD10256,C0039,Smartwatch,Electronics,1.0,3499.0,3499.0,2025-12-27,Credit Card,Delivered,
+ORD10560,C0182,T-Shirt,Fashion,2.0,499.0,998.0,2025-06-11,UPI,Delivered,Bengaluru
+ORD10719,C0284,Jeans,Fashion,1.0,1499.0,1499.0,2025-01-12,Debit Card,Delivered,Delhi
+ORD10824,C0058,Bedsheet,Home & Kitchen,1.0,899.0,899.0,2025-07-26,Cash on Delivery,Returned,Mumbai
+ORD11307,C0015,Water Bottle,Home & Kitchen,2.0,349.0,698.0,2025-07-02,Debit Card,Delivered,Mumbai
+ORD10072,C0068,Football,Sports,2.0,699.0,1398.0,2025-03-27,Cash on Delivery,Cancelled,Hyderabad
+ORD10257,C0038,Mixer Grinder,Home & Kitchen,2.0,2999.0,5998.0,2025-03-08,Cash on Delivery,Delivered,Mumbai
+ORD11026,C0202,Mixer Grinder,Home & Kitchen,1.0,2999.0,2999.0,2025-01-11,UPI,Delivered,Bengaluru
+ORD10002,C0015,Mixer Grinder,Home & Kitchen,1.0,2999.0,2999.0,2025-10-22,UPI,Delivered,Chennai
+ORD11389,C0258,Jeans,Fashion,2.0,1499.0,2998.0,2025-03-05,UPI,Delivered,Delhi
+ORD11183,C0298,Mixer Grinder,Home & Kitchen,4.0,2999.0,11996.0,2025-08-22,Debit Card,Delivered,Bengaluru
+ORD10697,C0383,Sneakers,Fashion,1.0,2499.0,2499.0,2025-08-27,Credit Card,Delivered,Bengaluru
+ORD10367,C0006,Mixer Grinder,Home & Kitchen,1.0,2999.0,2999.0,2025-08-18,Cash on Delivery,Delivered,Delhi
+ORD11146,C0273,Football,Sports,1.0,699.0,699.0,2025-02-13,UPI,Delivered,Delhi
+ORD10904,C0016,Mixer Grinder,Home & Kitchen,1.0,2999.0,2999.0,2025-11-24,Debit Card,Returned,Bengaluru
+ORD10479,C0001,Headphones,Electronics,2.0,1999.0,3998.0,2025-09-01,UPI,Delivered,Delhi
+ORD11012,C0056,Smartwatch,Electronics,2.0,3499.0,6998.0,2025-04-04,UPI,Delivered,Bengaluru
+ORD11234,C0018,Headphones,Electronics,1.0,1999.0,1999.0,2025-11-02,Credit Card,Delivered,Delhi
+ORD11058,C0066,Sneakers,Fashion,1.0,2499.0,2499.0,2025-12-25,UPI,Delivered,Hyderabad
+ORD10585,C0020,Badminton Racket,Sports,2.0,1199.0,2398.0,2025-04-03,Cash on Delivery,Delivered,Bengaluru
+ORD10117,C0014,Headphones,Electronics,1.0,1999.0,1999.0,2025-04-24,Cash on Delivery,Delivered,Chennai
+ORD10979,C0001,Water Bottle,Home & Kitchen,2.0,349.0,698.0,2025-09-10,UPI,Returned,Chennai
+ORD10682,C0026,Jeans,Fashion,4.0,1499.0,5996.0,2025-11-19,Cash on Delivery,Delivered,Hyderabad
+ORD10005,C0065,Yoga Mat,Sports,1.0,799.0,799.0,2025-12-18,UPI,Cancelled,Mumbai
+ORD11420,C0295,Sneakers,Fashion,1.0,2499.0,2499.0,2025-07-19,UPI,Delivered,Mumbai
+ORD11005,C0008,Jeans,Fashion,1.0,1499.0,1499.0,2025-01-11,UPI,Delivered,Chennai
+ORD11173,C0102,Badminton Racket,Sports,2.0,1199.0,2398.0,2025-11-14,Credit Card,Delivered,Pune
+ORD10984,C0008,Water Bottle,Home & Kitchen,1.0,349.0,349.0,2025-04-12,UPI,Delivered,Delhi
+ORD11257,C0005,Jeans,Fashion,2.0,1499.0,2998.0,2025-03-06,,Cancelled,
+ORD10445,C0001,Jeans,Fashion,1.0,1499.0,1499.0,2025-10-19,Cash on Delivery,Delivered,Pune
+ORD10136,C0201,Yoga Mat,Sports,1.0,799.0,799.0,2025-07-28,UPI,Delivered,Mumbai
+ORD10011,C0148,Headphones,Electronics,1.0,1999.0,1999.0,2025-01-19,,Delivered,Delhi
+ORD11071,C0379,Football,Sports,1.0,699.0,699.0,2025-10-26,UPI,DELIVERED,Chennai
+ORD10332,C0018,Mixer Grinder,Home & Kitchen,1.0,2999.0,2999.0,2025-12-03,UPI,Delivered,Mumbai
+ORD10604,C0001,Headphones,electronics,1.0,1999.0,1999.0,2025-09-24,Credit Card,Delivered,Chennai
+ORD10568,C0339,T-Shirt,Fashion,1.0,499.0,499.0,2025-09-23,UPI,Cancelled,Bengaluru
+ORD10930,C0204,Sneakers,Fashion,3.0,2499.0,7497.0,2025-08-01,Cash on Delivery,Delivered,Chennai
+ORD10807,C0051,Smartwatch,Electronics,4.0,3499.0,13996.0,2025-09-10,UPI,Delivered,Pune
+ORD11467,C0003,Headphones,Electronics,3.0,1999.0,5997.0,2025-02-10,UPI,Cancelled,Mumbai
+ORD10054,C0046,T-Shirt,Fashion,1.0,499.0,499.0,2025-07-25,UPI,Delivered,Bengaluru
+ORD10895,C0002,Water Bottle,Home & Kitchen,3.0,349.0,1047.0,2025-11-22,Cash on Delivery,Delivered,Mumbai
+ORD10233,C0013,Badminton Racket,Sports,1.0,1199.0,1199.0,2025-11-22,UPI,Delivered,Delhi
+ORD10084,C0258,Badminton Racket,Sports,2.0,1199.0,2398.0,2025-11-07,Debit Card,DELIVERED,Delhi
+ORD10641,C0257,Water Bottle,Home & Kitchen,2.0,349.0,698.0,2025-11-02,UPI,DELIVERED,Hyderabad
+ORD10926,C0014,Bedsheet,Home & Kitchen,2.0,899.0,1798.0,2025-04-18,UPI,Delivered,Mumbai
+ORD10064,C0004,T-Shirt,Fashion,2.0,499.0,998.0,2025-12-25,Credit Card,Delivered,Chennai
+ORD11242,C0001,T-Shirt,Fashion,4.0,499.0,1996.0,2025-12-05,Credit Card,Delivered,Delhi
+ORD10187,C0323,Headphones,Electronics,1.0,1999.0,1999.0,2025-09-27,Credit Card,DELIVERED,Mumbai
+ORD10830,C0227,Water Bottle,Home & Kitchen,1.0,349.0,349.0,2025-08-16,Cash on Delivery,Delivered,Mumbai
+ORD10151,C0275,Mixer Grinder,Home & Kitchen,2.0,2999.0,5998.0,2025-04-28,UPI,Delivered,Mumbai
+ORD11170,C0249,Headphones,Electronics,1.0,1999.0,1999.0,2025-10-21,Cash on Delivery,Delivered,Delhi
+ORD11364,C0142,Jeans,Fashion,1.0,1499.0,1499.0,2025-08-14,UPI,Delivered,Pune
+ORD10388,C0172,Badminton Racket,Sports,1.0,1199.0,1199.0,2025-05-25,UPI,Delivered,Delhi
+ORD10137,C0027,Sneakers,Fashion,1.0,2499.0,2499.0,2025-11-12,Credit Card,Delivered,Mumbai
+ORD10172,C0326,Bedsheet,Home & Kitchen,1.0,899.0,899.0,2025-06-28,UPI,Delivered,Chennai
+ORD10804,C0045,Bedsheet,Home & Kitchen,1.0,899.0,899.0,2025-07-23,UPI,Delivered,Mumbai
+ORD10530,C0050,Headphones,Electronics,2.0,1999.0,3998.0,2025-11-22,UPI,Delivered,Mumbai
+ORD10841,C0056,Sneakers,Fashion,1.0,2499.0,2499.0,2025-11-28,Cash on Delivery,Delivered,Pune
+ORD10455,C0001,T-Shirt,Fashion,2.0,499.0,998.0,2025-02-14,UPI,Delivered,Pune
+ORD11454,C0010,Jeans,Fashion,2.0,1499.0,2998.0,2025-08-18,Credit Card,Cancelled,Mumbai
+ORD11153,C0019,Football,Sports,4.0,699.0,2796.0,2025-05-09,UPI,Delivered,Mumbai
+ORD10594,C0122,Jeans,Fashion,1.0,1499.0,1499.0,2025-09-03,UPI,Returned,Mumbai
+ORD11044,C0040,T-Shirt,Fashion,2.0,499.0,998.0,2025-04-25,Cash on Delivery,Delivered,Hyderabad
+ORD10916,C0317,Badminton Racket,Sports,2.0,1199.0,2398.0,2025-11-25,Debit Card,Cancelled,Bengaluru
+ORD10374,C0110,Headphones,Electronics,1.0,1999.0,1999.0,2025-08-15,UPI,Delivered,Bengaluru
+ORD11386,C0335,T-Shirt,Fashion,1.0,499.0,499.0,2025-10-07,UPI,Returned,Mumbai
+ORD10759,C0035,T-Shirt,Fashion,1.0,499.0,499.0,2025-12-18,Cash on Delivery,Delivered,Mumbai
+ORD10709,C0033,Bedsheet,Home & Kitchen,1.0,899.0,899.0,2025-07-27,UPI,Returned,Mumbai
+ORD10160,C0002,Headphones,Electronics,4.0,1999.0,7996.0,2025-07-02,Cash on Delivery,Cancelled,Pune
+ORD11276,C0116,Jeans,Fashion,1.0,1499.0,1499.0,2025-04-13,UPI,Delivered,Delhi
+ORD10050,C0081,Jeans,Fashion,1.0,1499.0,1499.0,2025-12-18,Credit Card,Delivered,Hyderabad
+ORD11171,C0006,Water Bottle,Home & Kitchen,1.0,349.0,349.0,2025-08-18,UPI,Delivered,Mumbai
+ORD11079,C0003,Badminton Racket,Sports,2.0,1199.0,2398.0,2025-05-20,UPI,Delivered,Bengaluru
+ORD10670,C0002,Jeans,Fashion,2.0,1499.0,2998.0,2025-12-27,UPI,Delivered,Mumbai
+ORD10032,C0011,Power Bank,Electronics,2.0,1299.0,2598.0,2025-08-18,Cash on Delivery,Delivered,Chennai
+ORD10238,C0022,T-Shirt,Fashion,1.0,499.0,499.0,2025-09-13,UPI,Delivered,Mumbai
+ORD10750,C0157,Sneakers,Fashion,1.0,2499.0,2499.0,2025-04-26,UPI,Delivered,Bengaluru
+ORD10354,C0094,Power Bank,Electronics,1.0,1299.0,1299.0,2025-09-16,UPI,Delivered,Hyderabad
+ORD10164,C0002,Mixer Grinder,Home & Kitchen,1.0,2999.0,2999.0,2025-11-08,UPI,Delivered,Pune
+ORD10486,C0091,T-Shirt,Fashion,2.0,499.0,998.0,2025-12-23,Credit Card,Delivered,Delhi
+ORD10820,C0207,Headphones,Electronics,2.0,1999.0,3998.0,2025-03-08,UPI,Delivered,Bengaluru
+ORD11016,C0384,Jeans,Fashion,1.0,1499.0,1499.0,2025-11-18,UPI,Cancelled,Bengaluru
+ORD11308,C0039,Bedsheet,Home & Kitchen,1.0,899.0,899.0,2025-11-21,Cash on Delivery,Delivered,Mumbai
+ORD10295,C0132,Badminton Racket,Sports,4.0,1199.0,4796.0,2025-03-15,UPI,Delivered,Hyderabad
+ORD11377,C0011,Badminton Racket,Sports,1.0,1199.0,1199.0,2025-06-19,UPI,DELIVERED,Pune
+ORD10474,C0029,Sneakers,Fashion,2.0,2499.0,4998.0,2025-08-17,UPI,Delivered,Delhi
+ORD11029,C0010,T-Shirt,Fashion,1.0,499.0,499.0,2025-07-09,UPI,Delivered,Bengaluru
+ORD10472,C0003,Football,Sports,1.0,699.0,699.0,2025-10-26,UPI,Pending,Mumbai
+ORD11038,C0020,Football,Sports,1.0,699.0,699.0,2025-06-22,Cash on Delivery,Delivered,Bengaluru
+ORD10819,C0115,Sneakers,Fashion,2.0,2499.0,4998.0,2025-12-19,UPI,Delivered,Mumbai
+ORD10763,C0024,Headphones,Electronics,1.0,1999.0,1999.0,2025-09-23,UPI,Delivered,Bengaluru
+ORD10935,C0247,Headphones,Electronics,4.0,1999.0,7996.0,2025-05-21,Credit Card,Delivered,Mumbai
+ORD10097,C0049,T-Shirt,Fashion,2.0,499.0,998.0,2025-09-28,UPI,Delivered,Pune
+ORD11089,C0255,Sneakers,Fashion,1.0,2499.0,2499.0,2025-10-08,Credit Card,Delivered,Delhi
+ORD10576,C0303,Mixer Grinder,Home & Kitchen,4.0,2999.0,11996.0,2025-07-17,UPI,Delivered,Chennai
+ORD11422,C0030,Football,Sports,1.0,699.0,699.0,2025-07-19,Credit Card,Returned,Chennai
+ORD10720,C0002,Headphones,Electronics,1.0,1999.0,1999.0,2025-11-24,,Delivered,Bengaluru
+ORD11022,C0136,Sneakers,Fashion,1.0,2499.0,2499.0,2025-11-13,UPI,Delivered,Bengaluru
+ORD10550,C0081,Sneakers,Fashion,1.0,2499.0,2499.0,2025-12-11,UPI,Delivered,Pune
+ORD10308,C0354,Smartwatch,Electronics,1.0,3499.0,3499.0,2025-12-18,UPI,Delivered,Mumbai
+ORD10853,C0335,Headphones,Electronics,3.0,1999.0,5997.0,2025-11-06,UPI,Cancelled,Bengaluru
+ORD10913,C0125,Jeans,Fashion,1.0,1499.0,1499.0,2025-11-26,UPI,Delivered,Chennai
+ORD10672,C0020,Power Bank,Electronics,2.0,1299.0,2598.0,2025-12-25,Cash on Delivery,Delivered,Chennai
+ORD10951,C0003,Smartwatch,Electronics,1.0,3499.0,3499.0,2025-10-23,,Delivered,Mumbai
+ORD10433,C0065,Sneakers,Fashion,2.0,2499.0,4998.0,2025-11-16,Cash on Delivery,Delivered,Mumbai
+ORD10582,C0225,Power Bank,Electronics,4.0,1299.0,5196.0,2025-09-01,UPI,Delivered,Pune
+ORD11493,C0265,Power Bank,Electronics,3.0,1299.0,3897.0,2025-12-28,UPI,PENDING,Delhi
+ORD11082,C0045,Badminton Racket,Sports,1.0,1199.0,1199.0,2025-03-02,UPI,Delivered,Pune
+ORD11210,C0001,Mixer Grinder,Home & Kitchen,2.0,2999.0,5998.0,2025-03-10,UPI,Delivered,Mumbai
+ORD10870,C0315,Sneakers,Fashion,2.0,0.0,4998.0,2025-08-23,Debit Card,DELIVERED,Pune
+ORD10448,C0190,Sneakers,Fashion,1.0,2499.0,2499.0,2025-10-27,Cash on Delivery,Delivered,Hyderabad
+ORD11165,C0404,Football,Sports,2.0,699.0,1398.0,2025-02-03,UPI,Returned,Bengaluru
+ORD10567,C0060,Mixer Grinder,Home & Kitchen,1.0,2999.0,2999.0,2025-10-21,Credit Card,Delivered,Pune
+ORD10619,C0284,Water Bottle,Home & Kitchen,2.0,,698.0,2025-03-27,UPI,Delivered,Bengaluru
+ORD11206,C0369,Smartwatch,Electronics,1.0,3499.0,3499.0,2025-12-12,Debit Card,Delivered,
+ORD10492,C0071,Yoga Mat,Sports,4.0,799.0,3196.0,2025-04-26,UPI,Delivered,Delhi
+ORD10385,C0154,T-Shirt,Fashion,1.0,499.0,499.0,2025-01-11,UPI,Delivered,Hyderabad
+ORD10741,C0250,Badminton Racket,Sports,1.0,1199.0,1199.0,2025-10-23,Credit Card,Delivered,Bengaluru
+ORD10281,C0116,T-Shirt,Fashion,1.0,499.0,499.0,2025-09-18,UPI,Cancelled,Pune
+ORD10745,C0001,Jeans,Fashion,1.0,1499.0,1499.0,2025-01-18,UPI,Delivered,Delhi
+ORD11247,C0006,Mixer Grinder,Home & Kitchen,1.0,2999.0,2999.0,2025-01-16,UPI,Delivered,Mumbai
+ORD10483,C0291,Football,Sports,1.0,699.0,699.0,2025-12-18,UPI,DELIVERED,Mumbai
+ORD11129,C0001,Power Bank,Electronics,3.0,1299.0,3897.0,2025-11-22,UPI,Returned,Pune
+ORD10282,C0015,Smartwatch,Electronics,,3499.0,10497.0,2025-12-14,UPI,Delivered,Pune
+ORD10437,C0119,Mixer Grinder,Home & Kitchen,1.0,,,2025-09-19,Credit Card,Delivered,Delhi
+ORD10861,C0004,Water Bottle,Home & Kitchen,1.0,349.0,349.0,2025-05-25,Debit Card,Delivered,Delhi
+ORD10780,C0030,Water Bottle,Home & Kitchen,2.0,349.0,698.0,2025-07-15,Cash on Delivery,Cancelled,Chennai
+ORD10548,C0297,T-Shirt,Fashion,1.0,499.0,499.0,2025-07-07,UPI,Delivered,Hyderabad
+ORD10866,C0004,Power Bank,Electronics,2.0,1299.0,2598.0,2025-11-07,Credit Card,Delivered,Bengaluru
+ORD11474,C0002,Jeans,Fashion,1.0,1499.0,1499.0,2025-08-17,UPI,Delivered,Pune
+ORD10782,C0061,Power Bank,Electronics,1.0,1299.0,1299.0,2025-05-22,Cash on Delivery,Delivered,
+ORD10831,C0289,Jeans,Fashion,2.0,1499.0,2998.0,2025-07-08,Debit Card,Delivered,Bengaluru
+ORD11093,C0316,Yoga Mat,sports,2.0,799.0,1598.0,2025-06-25,Cash on Delivery,Delivered,Mumbai
+ORD10992,C0021,Mixer Grinder,Home & Kitchen,1.0,2999.0,2999.0,2025-01-04,UPI,Delivered,Pune
+ORD10673,C0040,Badminton Racket,Sports,1.0,1199.0,1199.0,2025-10-15,Credit Card,Delivered,Pune
+ORD11458,C0018,Football,Sports,2.0,699.0,1398.0,2025-12-11,Cash on Delivery,Delivered,Mumbai
+ORD10686,C0120,Mixer Grinder,Home & Kitchen,1.0,2999.0,2999.0,2025-01-04,UPI,Delivered,Hyderabad
+ORD11280,C0007,Headphones,Electronics,1.0,1999.0,1999.0,2025-01-10,Credit Card,Delivered,Hyderabad
+ORD11447,C0064,Badminton Racket,Sports,3.0,1199.0,3597.0,2025-04-28,UPI,Delivered,Hyderabad
+ORD10752,C0154,T-Shirt,Fashion,2.0,499.0,998.0,2025-10-19,UPI,Pending,Hyderabad
+ORD10121,C0093,Water Bottle,Home & Kitchen,4.0,349.0,1396.0,2025-10-20,UPI,Delivered,Chennai
+ORD11208,C0064,T-Shirt,Fashion,2.0,499.0,998.0,2025-10-06,UPI,Delivered,Delhi
+ORD10699,C0125,Jeans,Fashion,1.0,1499.0,1499.0,2025-12-21,UPI,Delivered,Mumbai
+ORD10857,C0047,Badminton Racket,sports,1.0,1199.0,1199.0,2025-07-02,Credit Card,Delivered,Bengaluru
+ORD10860,C0341,Jeans,fashion,3.0,1499.0,4497.0,2025-08-25,UPI,Delivered,Pune
+ORD10016,C0070,Yoga Mat,Sports,3.0,799.0,2397.0,2025-05-23,UPI,Delivered,Bengaluru
+ORD11279,C0005,Smartwatch,Electronics,2.0,3499.0,6998.0,2025-06-27,UPI,Delivered,Hyderabad
+ORD10778,C0318,Football,Sports,1.0,699.0,699.0,2025-07-08,Debit Card,Returned,Bengaluru
+ORD10868,C0204,Headphones,Electronics,1.0,1999.0,1999.0,2025-02-05,UPI,Delivered,Mumbai
+ORD11365,C0075,Mixer Grinder,Home & Kitchen,2.0,2999.0,5998.0,2025-10-17,Credit Card,Delivered,Chennai
+ORD11048,C0062,Water Bottle,Home & Kitchen,1.0,349.0,349.0,2025-09-12,Credit Card,Delivered,Mumbai
+ORD11057,C0160,Smartwatch,Electronics,2.0,3499.0,6998.0,2025-07-16,UPI,Delivered,Bengaluru
+ORD10293,C0082,Bedsheet,Home & Kitchen,1.0,899.0,899.0,2025-04-06,,Delivered,Bengaluru
+ORD11109,C0092,Jeans,Fashion,1.0,1499.0,1499.0,2025-10-20,Cash on Delivery,Delivered,Pune
+ORD10039,C0433,Headphones,Electronics,1.0,1999.0,1999.0,2025-02-23,Debit Card,Delivered,Delhi
+ORD10106,C0001,Jeans,Fashion,2.0,1499.0,2998.0,2025-03-25,UPI,Delivered,Mumbai
+ORD10726,C0030,Yoga Mat,sports,1.0,799.0,799.0,2025-02-04,UPI,Delivered,Chennai
+ORD10023,C0035,Power Bank,Electronics,2.0,1299.0,2598.0,2025-10-13,Debit Card,Delivered,Delhi
+ORD10710,C0028,Mixer Grinder,Home & Kitchen,2.0,2999.0,5998.0,2025-04-28,Credit Card,Delivered,Mumbai
+ORD10069,C0013,Headphones,Electronics,2.0,1999.0,3998.0,2025-04-21,UPI,Delivered,Hyderabad
+ORD11367,C0260,Jeans,Fashion,3.0,1499.0,4497.0,2025-11-14,UPI,Delivered,Delhi
+ORD10425,C0015,Badminton Racket,Sports,1.0,1199.0,1199.0,2025-03-27,Debit Card,DELIVERED,Delhi
+ORD11178,C0253,Jeans,Fashion,1.0,1499.0,1499.0,2025-11-06,Cash on Delivery,Delivered,Mumbai
+ORD11342,C0032,Sneakers,Fashion,2.0,2499.0,4998.0,2025-11-11,UPI,Delivered,Bengaluru
+ORD10103,C0393,Sneakers,Fashion,4.0,2499.0,9996.0,2025-04-16,UPI,Delivered,Mumbai
+ORD10555,C0164,Smartwatch,Electronics,2.0,3499.0,6998.0,2025-09-09,Debit Card,Delivered,Chennai
+ORD11078,C0004,Sneakers,fashion,1.0,2499.0,2499.0,2025-10-21,Debit Card,Delivered,Delhi
+ORD11299,C0429,Badminton Racket,Sports,3.0,1199.0,3597.0,2025-10-01,Credit Card,Delivered,Hyderabad
+ORD11128,C0032,Mixer Grinder,Home & Kitchen,1.0,2999.0,2999.0,2025-11-13,Cash on Delivery,Delivered,Mumbai
+ORD11281,C0060,Smartwatch,Electronics,2.0,3499.0,6998.0,2025-10-14,UPI,Delivered,Mumbai
+ORD11432,C0011,Bedsheet,Home & Kitchen,1.0,899.0,899.0,2025-12-16,,Cancelled,Bengaluru
+ORD10074,C0082,Headphones,Electronics,3.0,1999.0,5997.0,2025-12-09,UPI,Pending,Pune
+ORD10507,C0336,Jeans,Fashion,1.0,1499.0,,2025-01-20,UPI,Delivered,Pune
+ORD11381,C0001,Smartwatch,Electronics,1.0,3499.0,3499.0,2025-11-13,UPI,Delivered,Pune
+ORD10218,C0005,Headphones,Electronics,1.0,1999.0,1999.0,2025-12-11,UPI,Delivered,Delhi
+ORD11348,C0386,Headphones,Electronics,1.0,1999.0,1999.0,2025-07-11,Cash on Delivery,Delivered,Mumbai
+ORD11092,C0027,Yoga Mat,Sports,1.0,799.0,799.0,2025-02-28,UPI,DELIVERED,Mumbai
+ORD10265,C0315,Smartwatch,Electronics,1.0,3499.0,3499.0,2025-04-09,,Delivered,Bengaluru
+ORD10955,C0106,Headphones,Electronics,2.0,1999.0,3998.0,2025-04-25,UPI,Delivered,Bengaluru
+ORD10881,C0303,Bedsheet,Home & Kitchen,1.0,899.0,899.0,2025-12-02,UPI,Delivered,Chennai
+ORD10434,C0015,Yoga Mat,Sports,1.0,799.0,799.0,2025-12-20,Credit Card,Delivered,Bengaluru
+ORD10110,C0047,Water Bottle,Home & Kitchen,2.0,349.0,698.0,2025-11-03,UPI,Cancelled,Bengaluru
+ORD10510,C0029,Mixer Grinder,home & kitchen,1.0,2999.0,2999.0,2025-04-13,UPI,Delivered,Pune
+ORD10040,C0002,Power Bank,Electronics,2.0,1299.0,2598.0,2025-11-12,,Cancelled,Mumbai
+ORD10504,C0083,Mixer Grinder,Home & Kitchen,2.0,2999.0,5998.0,2025-03-07,Credit Card,Cancelled,Pune
+ORD10276,C0146,Smartwatch,Electronics,2.0,3499.0,6998.0,2025-10-17,Cash on Delivery,Cancelled,Pune
+ORD10809,C0304,Badminton Racket,Sports,2.0,1199.0,2398.0,2025-09-10,Debit Card,Delivered,Chennai
+ORD10339,C0025,Headphones,Electronics,1.0,1999.0,1999.0,2025-11-07,Cash on Delivery,Delivered,Pune
+ORD11143,C0332,Headphones,Electronics,1.0,1999.0,1999.0,2025-06-02,,Delivered,Mumbai
+ORD11084,C0003,Headphones,Electronics,1.0,1999.0,,2025-12-16,UPI,Delivered,Pune
+ORD11475,C0431,Jeans,Fashion,1.0,1499.0,1499.0,2025-10-27,UPI,Delivered,Hyderabad
+ORD10185,C0434,Headphones,Electronics,1.0,1999.0,1999.0,2025-03-17,Credit Card,Delivered,Pune
+ORD10798,C0005,Mixer Grinder,Home & Kitchen,2.0,2999.0,5998.0,2025-08-12,UPI,Delivered,Bengaluru
+ORD11104,C0026,Smartwatch,Electronics,1.0,3499.0,3499.0,2025-03-01,UPI,Delivered,Bengaluru
+ORD10744,C0016,Bedsheet,Home & Kitchen,1.0,899.0,899.0,2025-05-12,UPI,Delivered,Delhi
+ORD10641,C0257,Water Bottle,Home & Kitchen,2.0,349.0,698.0,2025-11-02,UPI,DELIVERED,Hyderabad
+ORD11159,C0007,Sneakers,Fashion,1.0,2499.0,2499.0,2025-12-22,UPI,Delivered,
+ORD10723,C0002,Power Bank,Electronics,1.0,1299.0,1299.0,2025-07-11,Credit Card,Delivered,Mumbai
+ORD10061,C0006,Bedsheet,Home & Kitchen,1.0,899.0,899.0,2025-08-15,Credit Card,Delivered,Bengaluru
+ORD10940,C0025,Jeans,Fashion,3.0,1499.0,4497.0,2025-10-03,Cash on Delivery,Cancelled,Delhi
+ORD10578,C0281,Mixer Grinder,Home & Kitchen,1.0,2999.0,2999.0,2025-02-19,UPI,Delivered,Mumbai
+ORD10797,C0001,Jeans,Fashion,2.0,1499.0,2998.0,2025-11-14,Credit Card,Delivered,Bengaluru
+ORD10655,C0188,Badminton Racket,Sports,2.0,1199.0,2398.0,2025-11-23,Cash on Delivery,Delivered,Mumbai
+ORD11028,C0391,Football,Sports,3.0,699.0,2097.0,2025-05-25,UPI,Delivered,Bengaluru
+ORD10387,C0351,Water Bottle,Home & Kitchen,1.0,,349.0,2025-12-18,UPI,Delivered,Mumbai
+ORD10127,C0078,Jeans,Fashion,1.0,1499.0,1499.0,2025-05-28,Cash on Delivery,Delivered,Delhi
+ORD11375,C0002,Badminton Racket,Sports,1.0,1199.0,1199.0,2025-11-17,UPI,Delivered,Pune
+ORD10251,C0020,T-Shirt,Fashion,3.0,499.0,1497.0,2025-10-28,UPI,Delivered,Pune
+ORD11310,C0412,Sneakers,Fashion,3.0,2499.0,7497.0,2025-11-26,,Delivered,Mumbai
+ORD10543,C0018,Water Bottle,Home & Kitchen,1.0,349.0,349.0,2025-11-01,Debit Card,Delivered,Hyderabad
+ORD10307,C0094,Jeans,Fashion,1.0,1499.0,1499.0,2025-03-15,Cash on Delivery,Delivered,Bengaluru
+ORD10193,C0005,Sneakers,Fashion,2.0,2499.0,4998.0,2025-08-20,UPI,Delivered,Mumbai
+ORD10646,C0423,Water Bottle,Home & Kitchen,1.0,349.0,349.0,2025-11-23,Credit Card,Delivered,Chennai
+ORD10502,C0016,Football,Sports,2.0,699.0,1398.0,2025-10-08,Cash on Delivery,Delivered,Pune
+ORD10033,C0403,Smartwatch,electronics,1.0,3499.0,3499.0,2025-02-19,UPI,Delivered,Bengaluru
+ORD11471,C0450,Water Bottle,Home & Kitchen,1.0,349.0,349.0,2025-07-12,,Delivered,Bengaluru
+ORD10800,C0053,Badminton Racket,Sports,2.0,1199.0,2398.0,2025-12-14,UPI,Delivered,Mumbai
+ORD11436,C0024,Jeans,Fashion,1.0,,1499.0,2025-06-03,UPI,Delivered,Mumbai
+ORD10057,C0045,Sneakers,Fashion,1.0,2499.0,2499.0,2025-04-23,Debit Card,Delivered,Mumbai
+ORD11011,C0250,Smartwatch,Electronics,1.0,3499.0,3499.0,2025-07-02,Credit Card,Delivered,Pune
+ORD10358,C0358,Power Bank,Electronics,4.0,1299.0,5196.0,2025-01-25,Debit Card,Delivered,Bengaluru
+ORD11205,C0132,Yoga Mat,Sports,2.0,799.0,1598.0,2025-11-13,Cash on Delivery,Delivered,Bengaluru
+ORD10045,C0004,Water Bottle,Home & Kitchen,2.0,349.0,698.0,2025-05-25,Cash on Delivery,Pending,Delhi
+ORD11209,C0002,Badminton Racket,Sports,1.0,1199.0,1199.0,2025-06-03,UPI,Cancelled,Delhi
+ORD11154,C0045,Jeans,Fashion,1.0,1499.0,1499.0,2025-08-14,Credit Card,Delivered,Mumbai
+ORD10893,C0190,T-Shirt,Fashion,1.0,499.0,499.0,2025-07-19,UPI,Delivered,Bengaluru
+ORD10997,C0034,Headphones,Electronics,1.0,1999.0,1999.0,2025-09-19,UPI,Returned,Mumbai
+ORD10068,C0086,Yoga Mat,Sports,4.0,799.0,3196.0,2025-11-23,Credit Card,Returned,Mumbai
+ORD10318,C0001,Smartwatch,Electronics,1.0,3499.0,3499.0,2025-09-11,Cash on Delivery,Cancelled,Bengaluru
+ORD10291,C0072,Smartwatch,Electronics,1.0,3499.0,3499.0,2025-10-02,Debit Card,Cancelled,Chennai
+ORD10046,C0015,Power Bank,Electronics,1.0,1299.0,1299.0,2025-11-10,UPI,Delivered,Bengaluru
+ORD10277,C0234,Mixer Grinder,Home & Kitchen,2.0,2999.0,5998.0,2025-01-02,Cash on Delivery,Delivered,Chennai
+ORD11407,C0002,Headphones,Electronics,4.0,1999.0,7996.0,2025-05-06,Cash on Delivery,Delivered,Mumbai
+ORD10297,C0145,Yoga Mat,Sports,1.0,799.0,799.0,2025-04-27,Credit Card,Delivered,Bengaluru
+ORD10224,C0243,Water Bottle,Home & Kitchen,4.0,349.0,1396.0,2025-08-23,Cash on Delivery,Returned,Chennai
+ORD10864,C0021,T-Shirt,Fashion,1.0,499.0,499.0,2025-04-16,UPI,Cancelled,Bengaluru
+ORD10985,C0115,Sneakers,Fashion,1.0,2499.0,2499.0,2025-10-07,Debit Card,Delivered,Hyderabad
+ORD11101,C0118,Water Bottle,Home & Kitchen,1.0,349.0,349.0,2025-12-26,,Returned,Delhi
+ORD11097,C0376,Jeans,fashion,1.0,1499.0,1499.0,2025-11-02,Debit Card,Delivered,Mumbai
+ORD10364,C0031,Water Bottle,Home & Kitchen,2.0,349.0,698.0,2025-01-18,Cash on Delivery,Delivered,
+ORD10427,C0005,Sneakers,Fashion,1.0,2499.0,2499.0,2025-12-22,Debit Card,Delivered,
+ORD10840,C0329,Headphones,Electronics,1.0,1999.0,1999.0,2025-10-04,Cash on Delivery,Cancelled,Bengaluru
+ORD10366,C0268,T-Shirt,Fashion,1.0,499.0,499.0,2025-07-02,Cash on Delivery,Delivered,Pune
+ORD10000,C0085,Bedsheet,Home & Kitchen,1.0,899.0,,2025-05-26,UPI,Delivered,Mumbai
+ORD10773,C0041,Mixer Grinder,Home & Kitchen,1.0,2999.0,2999.0,2025-02-22,Cash on Delivery,Delivered,Delhi
+ORD10842,C0228,Sneakers,Fashion,2.0,2499.0,4998.0,2025-08-10,UPI,Delivered,Delhi
+ORD11069,C0146,Mixer Grinder,Home & Kitchen,1.0,2999.0,2999.0,2025-02-23,UPI,Delivered,Bengaluru
+ORD10066,C0023,Sneakers,Fashion,4.0,2499.0,9996.0,2025-10-07,UPI,Returned,Bengaluru
+ORD11045,C0242,Jeans,Fashion,1.0,1499.0,1499.0,2025-08-20,UPI,Delivered,Mumbai
+ORD10031,C0205,Smartwatch,Electronics,3.0,3499.0,10497.0,2025-01-16,Cash on Delivery,Delivered,Mumbai
+ORD10867,C0142,Sneakers,Fashion,1.0,2499.0,2499.0,2025-06-03,Debit Card,Cancelled,Delhi
+ORD10923,C0002,Smartwatch,Electronics,1.0,3499.0,3499.0,2025-10-05,UPI,Cancelled,Pune
+ORD11166,C0007,Headphones,electronics,1.0,1999.0,1999.0,2025-11-06,Credit Card,Returned,Pune
+ORD10028,C0284,Bedsheet,Home & Kitchen,2.0,899.0,1798.0,2025-11-26,Cash on Delivery,Cancelled,Delhi
+ORD10294,C0369,Water Bottle,Home & Kitchen,1.0,349.0,349.0,2025-01-24,Debit Card,Delivered,Chennai
+ORD11252,C0140,Sneakers,Fashion,1.0,2499.0,2499.0,2025-12-21,Credit Card,Delivered,Pune
+ORD10113,C0003,Badminton Racket,Sports,1.0,1199.0,1199.0,2025-12-21,UPI,Delivered,Pune
+ORD10245,C0009,Jeans,Fashion,,1499.0,1499.0,2025-01-19,Credit Card,Delivered,Mumbai
+ORD10415,C0130,Mixer Grinder,Home & Kitchen,1.0,2999.0,2999.0,2025-02-15,UPI,Delivered,Hyderabad
+ORD10769,C0425,Sneakers,Fashion,,2499.0,7497.0,2025-10-17,Credit Card,Delivered,Hyderabad
+ORD10161,C0003,Badminton Racket,Sports,3.0,,3597.0,2025-04-19,Credit Card,Pending,Hyderabad
+ORD10678,C0167,Yoga Mat,Sports,2.0,799.0,1598.0,2025-06-06,Credit Card,Delivered,Delhi
+ORD10411,C0028,Water Bottle,Home & Kitchen,1.0,349.0,349.0,2025-02-22,Debit Card,CANCELLED,Mumbai
+ORD11211,C0021,Smartwatch,Electronics,,3499.0,3499.0,2025-06-12,UPI,Delivered,Bengaluru
+ORD10038,C0178,Badminton Racket,Sports,1.0,1199.0,1199.0,2025-08-01,Debit Card,Delivered,Hyderabad
+ORD10116,C0010,Bedsheet,Home & Kitchen,1.0,899.0,899.0,2025-03-01,Credit Card,Delivered,Delhi
+ORD11418,C0357,Power Bank,Electronics,1.0,1299.0,1299.0,2025-07-15,Credit Card,Delivered,Pune
+ORD10001,C0013,Football,Sports,1.0,699.0,699.0,2025-12-04,Debit Card,Delivered,Bengaluru
+ORD11404,C0002,Badminton Racket,Sports,2.0,1199.0,2398.0,2025-03-15,Debit Card,Delivered,Hyderabad
+ORD10247,C0015,Water Bottle,Home & Kitchen,2.0,349.0,698.0,2025-05-24,Debit Card,Delivered,Mumbai
+ORD11400,C0001,Jeans,fashion,4.0,1499.0,5996.0,2025-05-23,Credit Card,Delivered,Bengaluru
+ORD10665,C0073,Smartwatch,Electronics,1.0,3499.0,3499.0,2025-02-06,Debit Card,Delivered,Mumbai
+ORD11449,C0339,Water Bottle,home & kitchen,4.0,349.0,1396.0,2025-05-19,UPI,Delivered,Pune
+ORD11133,C0051,Bedsheet,Home & Kitchen,1.0,899.0,899.0,2025-08-08,Cash on Delivery,DELIVERED,Bengaluru
+ORD11396,C0224,T-Shirt,Fashion,1.0,499.0,499.0,2025-12-10,Debit Card,Delivered,Bengaluru
+ORD10092,C0205,Sneakers,Fashion,1.0,2499.0,2499.0,2025-10-03,UPI,Cancelled,Bengaluru
+ORD10381,C0114,T-Shirt,Fashion,1.0,499.0,499.0,2025-11-24,UPI,Delivered,Bengaluru
+ORD10114,C0012,Smartwatch,Electronics,1.0,3499.0,3499.0,2025-11-23,Credit Card,DELIVERED,Mumbai
+ORD11163,C0043,Smartwatch,Electronics,2.0,3499.0,6998.0,2025-11-02,UPI,Cancelled,Delhi
+ORD11106,C0214,Headphones,Electronics,1.0,1999.0,1999.0,2025-04-08,Debit Card,Delivered,Mumbai
+ORD10254,C0039,Sneakers,Fashion,1.0,2499.0,2499.0,2025-06-06,Credit Card,Delivered,Delhi
+ORD10429,C0018,Sneakers,Fashion,2.0,,4998.0,2025-04-27,Debit Card,Delivered,Mumbai
+ORD10588,C0003,Water Bottle,Home & Kitchen,1.0,349.0,349.0,2025-07-14,UPI,Delivered,Mumbai
+ORD10178,C0001,Bedsheet,Home & Kitchen,1.0,899.0,899.0,2025-04-26,Debit Card,Delivered,Bengaluru
+ORD11223,C0447,Yoga Mat,Sports,2.0,799.0,1598.0,2025-09-06,,Delivered,Chennai
+ORD11260,C0165,Water Bottle,Home & Kitchen,3.0,349.0,1047.0,2025-10-27,Debit Card,Pending,Mumbai
+ORD10389,C0449,Mixer Grinder,Home & Kitchen,3.0,2999.0,8997.0,2025-12-15,Debit Card,Delivered,Mumbai
+ORD10132,C0009,Jeans,Fashion,1.0,1499.0,1499.0,2025-03-26,Cash on Delivery,Returned,Delhi
+ORD11090,C0020,T-Shirt,Fashion,2.0,499.0,998.0,2025-11-10,UPI,Delivered,Pune
+ORD11430,C0004,Yoga Mat,Sports,1.0,799.0,799.0,2025-10-22,UPI,Pending,Delhi
+ORD10570,C0365,Mixer Grinder,Home & Kitchen,1.0,2999.0,2999.0,2025-05-07,Credit Card,Pending,Chennai
+ORD10289,C0333,Football,Sports,2.0,699.0,1398.0,2025-04-18,Cash on Delivery,Delivered,Hyderabad
+ORD10246,C0107,Headphones,Electronics,1.0,1999.0,,2025-06-24,Debit Card,Delivered,Pune
+ORD10962,C0026,Power Bank,Electronics,2.0,1299.0,2598.0,2025-11-09,,Delivered,Mumbai
+ORD10775,C0020,Smartwatch,Electronics,2.0,3499.0,,2025-07-04,Credit Card,Delivered,Pune
+ORD10552,C0008,Power Bank,Electronics,2.0,1299.0,2598.0,2025-11-18,UPI,Delivered,
+ORD10089,C0290,Smartwatch,Electronics,3.0,3499.0,10497.0,2025-09-22,Credit Card,Delivered,Chennai
+ORD10192,C0020,Headphones,Electronics,2.0,1999.0,3998.0,2025-11-03,Cash on Delivery,Delivered,Delhi
+ORD11070,C0152,Sneakers,Fashion,3.0,2499.0,7497.0,2025-08-26,UPI,Delivered,Chennai
+ORD10821,C0339,Smartwatch,Electronics,1.0,3499.0,3499.0,2025-12-12,Credit Card,Delivered,Hyderabad
+ORD11216,C0025,Yoga Mat,sports,3.0,799.0,2397.0,2025-01-13,Credit Card,Delivered,Pune
+ORD10436,C0018,Jeans,Fashion,2.0,1499.0,2998.0,2025-06-15,UPI,Delivered,Delhi
+ORD11385,C0139,Sneakers,Fashion,3.0,2499.0,7497.0,2025-03-05,Debit Card,Delivered,Pune
+ORD10972,C0046,Badminton Racket,Sports,1.0,1199.0,1199.0,2025-09-15,UPI,Delivered,Bengaluru
+ORD10651,C0249,Power Bank,Electronics,1.0,1299.0,1299.0,2025-12-20,Cash on Delivery,Cancelled,Delhi
+ORD10995,C0014,Badminton Racket,Sports,1.0,,1199.0,2025-03-13,Cash on Delivery,Delivered,Chennai
+ORD10146,C0004,Power Bank,Electronics,1.0,1299.0,1299.0,2025-01-20,Credit Card,Delivered,Delhi
+ORD10118,C0113,Jeans,Fashion,1.0,1499.0,1499.0,2025-12-15,Debit Card,Delivered,Bengaluru
+ORD10688,C0034,Jeans,Fashion,1.0,1499.0,1499.0,2025-10-01,UPI,Delivered,Delhi
+ORD11068,C0308,Bedsheet,Home & Kitchen,1.0,899.0,899.0,2025-07-28,UPI,Delivered,Pune
+ORD11468,C0268,Bedsheet,Home & Kitchen,1.0,899.0,899.0,2025-05-05,Credit Card,Delivered,Delhi
+ORD10533,C0022,Water Bottle,Home & Kitchen,3.0,349.0,1047.0,2025-02-26,Debit Card,Cancelled,Delhi
+ORD10862,C0374,Mixer Grinder,Home & Kitchen,2.0,2999.0,5998.0,2025-01-21,Debit Card,Cancelled,Mumbai
+ORD10802,C0108,Bedsheet,Home & Kitchen,1.0,899.0,899.0,2025-08-25,UPI,Delivered,Delhi
+ORD10022,C0061,Mixer Grinder,Home & Kitchen,2.0,2999.0,5998.0,2025-10-07,UPI,CANCELLED,Delhi
+ORD11083,C0360,Water Bottle,Home & Kitchen,2.0,349.0,698.0,2025-10-22,Cash on Delivery,Delivered,Pune
+ORD11023,C0019,Jeans,Fashion,1.0,1499.0,1499.0,2025-04-15,Cash on Delivery,Delivered,Bengaluru
+ORD11135,C0072,Power Bank,Electronics,1.0,1299.0,1299.0,2025-10-21,UPI,Pending,Chennai
+ORD10897,C0022,T-Shirt,Fashion,1.0,499.0,499.0,2025-11-09,UPI,Delivered,Pune
+ORD11047,C0018,Mixer Grinder,Home & Kitchen,1.0,2999.0,2999.0,2025-11-11,Cash on Delivery,RETURNED,Bengaluru
+ORD10026,C0361,Sneakers,Fashion,2.0,2499.0,4998.0,2025-02-03,Debit Card,Delivered,Hyderabad
+ORD10676,C0001,Smartwatch,electronics,1.0,3499.0,3499.0,2025-09-28,UPI,Delivered,Pune
+ORD10014,C0092,Jeans,Fashion,1.0,1499.0,1499.0,2025-11-26,Debit Card,Returned,Mumbai
+ORD10500,C0395,Jeans,Fashion,1.0,1499.0,1499.0,2025-12-08,Debit Card,Returned,Hyderabad
+ORD11245,C0297,Bedsheet,Home & Kitchen,1.0,899.0,899.0,2025-09-03,UPI,Delivered,Mumbai
+ORD10887,C0132,Smartwatch,Electronics,1.0,3499.0,3499.0,2025-01-16,Debit Card,Delivered,Delhi
+ORD10082,C0018,Sneakers,Fashion,1.0,2499.0,2499.0,2025-12-05,Credit Card,Delivered,Hyderabad
+ORD10353,C0063,Sneakers,Fashion,1.0,2499.0,2499.0,2025-12-25,Credit Card,Delivered,Delhi
+ORD10054,C0046,T-Shirt,Fashion,1.0,499.0,499.0,2025-07-25,UPI,Delivered,Bengaluru
+ORD11437,C0040,Sneakers,Fashion,1.0,2499.0,2499.0,2025-11-28,Cash on Delivery,Pending,Pune
+ORD11410,C0004,Mixer Grinder,Home & Kitchen,4.0,2999.0,11996.0,2025-09-01,UPI,Delivered,Mumbai
+ORD10600,C0048,Badminton Racket,Sports,4.0,1199.0,,2025-02-04,UPI,Delivered,Hyderabad
+ORD10875,C0020,Headphones,Electronics,1.0,1999.0,1999.0,2025-12-12,Debit Card,DELIVERED,Mumbai
+ORD10273,C0025,Football,Sports,1.0,699.0,699.0,2025-07-05,Debit Card,Delivered,Bengaluru
+ORD10912,C0060,Mixer Grinder,Home & Kitchen,2.0,,5998.0,2025-04-27,Credit Card,Delivered,Pune
+ORD10684,C0402,Power Bank,Electronics,,1299.0,1299.0,2025-03-02,Credit Card,Delivered,Hyderabad
+ORD11197,C0237,Badminton Racket,Sports,1.0,1199.0,1199.0,2025-12-22,Cash on Delivery,Delivered,Bengaluru
+ORD10466,C0054,Badminton Racket,Sports,2.0,1199.0,2398.0,2025-11-15,UPI,Delivered,Delhi
+ORD11402,C0136,Water Bottle,Home & Kitchen,1.0,349.0,349.0,2025-03-27,UPI,DELIVERED,Bengaluru
+ORD11330,C0321,Mixer Grinder,Home & Kitchen,1.0,2999.0,2999.0,2025-04-20,UPI,Delivered,Mumbai
+ORD10662,C0115,Smartwatch,Electronics,1.0,3499.0,3499.0,2025-03-26,UPI,Pending,Bengaluru
+ORD10938,C0437,Power Bank,Electronics,2.0,1299.0,2598.0,2025-06-11,Cash on Delivery,RETURNED,Delhi
+ORD10447,C0041,Mixer Grinder,Home & Kitchen,3.0,2999.0,8997.0,2025-02-02,UPI,Delivered,Pune
+ORD10371,C0401,Smartwatch,Electronics,1.0,3499.0,3499.0,2025-06-07,Cash on Delivery,Delivered,
+ORD10557,C0203,Headphones,Electronics,2.0,1999.0,3998.0,2025-02-22,UPI,Delivered,Delhi
+ORD10854,C0035,Yoga Mat,Sports,1.0,,799.0,2025-06-02,UPI,Pending,Mumbai
+ORD10994,C0393,Football,Sports,1.0,699.0,699.0,2025-03-23,UPI,Delivered,Bengaluru
+ORD11074,C0250,Smartwatch,Electronics,1.0,3499.0,3499.0,2025-06-01,UPI,Delivered,Mumbai
+ORD10271,C0018,Headphones,Electronics,1.0,1999.0,1999.0,2025-10-02,UPI,Delivered,Mumbai
+ORD10605,C0436,Power Bank,Electronics,1.0,1299.0,1299.0,2025-01-09,Cash on Delivery,Delivered,Bengaluru
+ORD10449,C0062,Mixer Grinder,Home & Kitchen,3.0,2999.0,,2025-10-08,UPI,Cancelled,Bengaluru
+ORD10626,C0068,Mixer Grinder,Home & Kitchen,1.0,2999.0,2999.0,2025-01-10,Cash on Delivery,Returned,Pune
+ORD10523,C0222,T-Shirt,Fashion,3.0,499.0,1497.0,2025-10-28,UPI,Delivered,Bengaluru
+ORD10214,C0231,Water Bottle,Home & Kitchen,1.0,349.0,349.0,2025-03-02,Debit Card,Pending,Bengaluru
+ORD11138,C0019,Bedsheet,Home & Kitchen,1.0,899.0,899.0,2025-01-24,UPI,Delivered,Mumbai
+ORD10344,C0066,Smartwatch,Electronics,1.0,3499.0,3499.0,2025-06-14,UPI,Delivered,Bengaluru
+ORD10838,C0159,Headphones,Electronics,2.0,1999.0,3998.0,2025-04-12,Credit Card,Cancelled,Hyderabad
+ORD10147,C0272,Jeans,Fashion,1.0,1499.0,1499.0,2025-11-01,Cash on Delivery,Returned,Bengaluru
+ORD11021,C0225,Headphones,Electronics,2.0,1999.0,3998.0,2025-11-19,Debit Card,DELIVERED,Bengaluru
+ORD11148,C0219,Power Bank,Electronics,1.0,1299.0,1299.0,2025-08-07,Cash on Delivery,Delivered,Pune
+ORD10412,C0135,Yoga Mat,Sports,1.0,799.0,799.0,2025-01-24,Credit Card,Delivered,Pune
+ORD10783,C0183,Football,Sports,1.0,699.0,699.0,2025-03-18,UPI,Delivered,Mumbai
+ORD10342,C0222,Water Bottle,Home & Kitchen,4.0,349.0,1396.0,2025-05-08,UPI,Cancelled,Mumbai
+ORD10947,C0004,Football,Sports,1.0,699.0,699.0,2025-11-13,Debit Card,Returned,Delhi
+ORD10747,C0078,Headphones,Electronics,2.0,1999.0,3998.0,2025-09-08,,Returned,Hyderabad
+ORD10173,C0023,Power Bank,Electronics,1.0,1299.0,1299.0,2025-07-28,Credit Card,Delivered,Delhi
+ORD10377,C0002,Sneakers,Fashion,2.0,2499.0,4998.0,2025-01-10,UPI,Delivered,Hyderabad
+ORD10738,C0306,Sneakers,Fashion,1.0,2499.0,2499.0,2025-06-01,Debit Card,Delivered,Bengaluru
+ORD11085,C0011,Jeans,Fashion,3.0,1499.0,4497.0,2025-09-09,UPI,Cancelled,Mumbai
+ORD10052,C0238,Smartwatch,Electronics,3.0,3499.0,,2025-10-19,Credit Card,Cancelled,Hyderabad
+ORD10018,C0400,Water Bottle,Home & Kitchen,2.0,349.0,698.0,2025-10-24,UPI,Delivered,Delhi
+ORD10221,C0004,Smartwatch,Electronics,1.0,3499.0,3499.0,2025-01-07,UPI,Delivered,Delhi
+ORD11064,C0416,Sneakers,Fashion,2.0,2499.0,4998.0,2025-11-21,Cash on Delivery,Pending,Delhi
+ORD11152,C0175,Jeans,Fashion,2.0,1499.0,2998.0,2025-11-28,UPI,Delivered,Hyderabad
+ORD10095,C0144,Water Bottle,Home & Kitchen,2.0,349.0,698.0,2025-11-11,Debit Card,Delivered,Hyderabad
+ORD10261,C0009,Bedsheet,Home & Kitchen,1.0,899.0,899.0,2025-09-01,UPI,Delivered,Delhi
+ORD11224,C0005,Sneakers,Fashion,1.0,2499.0,,2025-04-05,,Delivered,Mumbai
+ORD10179,C0067,Headphones,Electronics,2.0,1999.0,3998.0,2025-08-04,Cash on Delivery,Delivered,Mumbai
+ORD10716,C0031,Sneakers,Fashion,3.0,2499.0,7497.0,2025-10-27,UPI,Delivered,Mumbai
+ORD11451,C0184,Smartwatch,Electronics,1.0,3499.0,3499.0,2025-05-11,UPI,Pending,Pune
+ORD10184,C0198,Yoga Mat,Sports,1.0,799.0,799.0,2025-10-19,UPI,Delivered,Chennai
+ORD10467,C0047,Bedsheet,Home & Kitchen,1.0,899.0,899.0,2025-10-04,UPI,Delivered,Chennai
+ORD10903,C0004,Mixer Grinder,Home & Kitchen,1.0,2999.0,,2025-04-07,Cash on Delivery,DELIVERED,Pune
+ORD10071,C0200,Jeans,Fashion,2.0,1499.0,2998.0,2025-07-02,Debit Card,Delivered,Bengaluru
+ORD11100,C0158,Yoga Mat,Sports,4.0,799.0,3196.0,2025-10-24,UPI,Delivered,Pune
+ORD10346,C0001,Badminton Racket,Sports,1.0,1199.0,1199.0,2025-06-08,Cash on Delivery,Delivered,Mumbai
+ORD10029,C0043,Sneakers,Fashion,1.0,2499.0,2499.0,2025-09-23,UPI,Delivered,Pune
+ORD10796,C0030,T-Shirt,Fashion,2.0,499.0,998.0,2025-06-12,UPI,Delivered,Hyderabad
+ORD10157,C0125,Jeans,Fashion,1.0,1499.0,1499.0,2025-12-21,Debit Card,Delivered,Mumbai
+ORD10932,C0060,Badminton Racket,Sports,4.0,1199.0,4796.0,2025-01-13,Cash on Delivery,Delivered,Pune
+ORD10658,C0139,Jeans,Fashion,1.0,1499.0,1499.0,2025-10-25,UPI,DELIVERED,Mumbai
+ORD11351,C0319,T-Shirt,Fashion,2.0,499.0,998.0,2025-05-04,Cash on Delivery,Delivered,Mumbai
+ORD10394,C0026,T-Shirt,Fashion,2.0,499.0,998.0,2025-05-25,Credit Card,Delivered,Hyderabad
+ORD10988,C0298,Headphones,electronics,1.0,1999.0,1999.0,2025-10-22,UPI,Delivered,Delhi
+ORD11213,C0183,Football,Sports,1.0,699.0,699.0,2025-11-24,Debit Card,Delivered,Mumbai
+ORD11076,C0071,Jeans,Fashion,1.0,1499.0,1499.0,2025-11-04,Credit Card,Delivered,Pune
+ORD10402,C0370,Power Bank,Electronics,1.0,1299.0,1299.0,2025-01-26,UPI,Delivered,Bengaluru
+ORD10989,C0007,Power Bank,Electronics,2.0,1299.0,2598.0,2025-11-03,Cash on Delivery,Delivered,Pune
+ORD10677,C0007,T-Shirt,Fashion,3.0,499.0,1497.0,2025-07-17,UPI,Delivered,Mumbai
+ORD10822,C0130,Mixer Grinder,home & kitchen,2.0,2999.0,5998.0,2025-11-13,Debit Card,Delivered,Pune
+ORD10963,C0168,Smartwatch,Electronics,1.0,3499.0,3499.0,2025-03-07,UPI,Delivered,Mumbai
+ORD10835,C0315,Power Bank,Electronics,3.0,1299.0,3897.0,2025-12-28,Credit Card,Delivered,Chennai
+ORD11033,C0322,Smartwatch,Electronics,1.0,3499.0,3499.0,2025-12-28,Debit Card,Delivered,Bengaluru
+ORD11265,C0233,Smartwatch,Electronics,1.0,3499.0,3499.0,2025-02-16,UPI,Delivered,Mumbai
+ORD10939,C0333,Jeans,Fashion,1.0,1499.0,1499.0,2025-03-26,Cash on Delivery,Delivered,Pune
+ORD11054,C0039,Badminton Racket,Sports,2.0,1199.0,2398.0,2025-08-12,Cash on Delivery,Cancelled,Delhi
+ORD10691,C0166,Smartwatch,Electronics,2.0,3499.0,6998.0,2025-11-19,Debit Card,Delivered,Mumbai
+ORD11231,C0057,Sneakers,Fashion,3.0,2499.0,7497.0,2025-05-02,Credit Card,Returned,Delhi
+ORD10334,C0016,Badminton Racket,Sports,1.0,1199.0,1199.0,2025-07-10,Credit Card,Delivered,Bengaluru
+ORD10873,C0282,Badminton Racket,Sports,2.0,1199.0,2398.0,2025-09-07,UPI,Delivered,Pune
+ORD10805,C0134,Badminton Racket,Sports,1.0,1199.0,1199.0,2025-01-11,Cash on Delivery,Delivered,Hyderabad
+ORD10007,C0364,Yoga Mat,Sports,1.0,799.0,799.0,2025-08-04,UPI,Delivered,Mumbai
+ORD10517,C0027,Water Bottle,Home & Kitchen,3.0,349.0,1047.0,2025-12-17,UPI,Delivered,Delhi
+ORD10197,C0094,T-Shirt,Fashion,1.0,499.0,499.0,2025-10-02,Credit Card,Delivered,Delhi
+ORD10296,C0078,Badminton Racket,Sports,2.0,1199.0,2398.0,not available,UPI,Delivered,Mumbai
+ORD11116,C0009,Headphones,Electronics,1.0,1999.0,1999.0,2025-02-11,Cash on Delivery,Delivered,Pune
+ORD11359,C0099,Power Bank,Electronics,3.0,1299.0,3897.0,2025-09-13,UPI,Delivered,Pune
+ORD10122,C0111,Water Bottle,Home & Kitchen,2.0,349.0,698.0,2025-06-22,UPI,Delivered,Pune
+ORD10378,C0114,Sneakers,Fashion,1.0,2499.0,2499.0,2025-01-24,Credit Card,Cancelled,Bengaluru
+ORD11062,C0128,Football,Sports,2.0,699.0,1398.0,2025-06-05,Credit Card,Delivered,Delhi
+ORD11335,C0153,Water Bottle,Home & Kitchen,3.0,349.0,1047.0,2025-03-22,UPI,Cancelled,Pune
+ORD11462,C0219,Power Bank,Electronics,2.0,1299.0,2598.0,2025-09-25,Credit Card,Delivered,Delhi
+ORD10162,C0261,Yoga Mat,sports,1.0,799.0,799.0,2025-11-26,Credit Card,Delivered,Pune
+ORD11091,C0423,Mixer Grinder,home & kitchen,1.0,2999.0,2999.0,2025-04-08,Cash on Delivery,Pending,Mumbai
+ORD10124,C0312,Water Bottle,Home & Kitchen,1.0,349.0,349.0,2025-05-26,UPI,Returned,Pune
+ORD10551,C0013,Water Bottle,home & kitchen,1.0,349.0,349.0,2025-12-19,Credit Card,Delivered,Bengaluru
+ORD10004,C0128,Jeans,Fashion,4.0,1499.0,5996.0,2025-05-22,Debit Card,Delivered,Mumbai
+ORD10915,C0173,Power Bank,Electronics,1.0,1299.0,1299.0,2025-05-03,UPI,Returned,Mumbai
+ORD10958,C0040,Sneakers,fashion,1.0,2499.0,2499.0,2025-11-17,Credit Card,Delivered,Delhi
+ORD11301,C0003,Water Bottle,Home & Kitchen,1.0,349.0,349.0,2025-05-08,Cash on Delivery,Returned,Bengaluru
+ORD10611,C0036,Mixer Grinder,Home & Kitchen,1.0,2999.0,,2025-11-08,Cash on Delivery,Delivered,Delhi
+ORD10287,C0119,Sneakers,Fashion,2.0,2499.0,4998.0,2025-07-28,Credit Card,Returned,Mumbai
+ORD10956,C0055,T-Shirt,Fashion,1.0,,499.0,2025-12-28,UPI,Delivered,Pune
+ORD10210,C0216,Sneakers,Fashion,,2499.0,4998.0,2025-08-22,Credit Card,Delivered,Bengaluru
+ORD11149,C0003,T-Shirt,Fashion,1.0,499.0,499.0,2025-08-27,UPI,Delivered,Mumbai
+ORD10908,C0060,Power Bank,Electronics,1.0,1299.0,1299.0,2025-05-23,UPI,Delivered,Bengaluru
+ORD10506,C0051,Jeans,Fashion,1.0,1499.0,1499.0,2025-10-25,Credit Card,Delivered,Mumbai
+ORD10356,C0023,Badminton Racket,Sports,1.0,1199.0,1199.0,2025-11-17,UPI,Delivered,Hyderabad
+ORD10352,C0221,Headphones,Electronics,2.0,1999.0,3998.0,2025-07-11,Credit Card,Cancelled,Pune
+ORD10844,C0156,Jeans,Fashion,1.0,1499.0,1499.0,2025-09-27,Debit Card,Delivered,Mumbai
+ORD10836,C0001,Water Bottle,Home & Kitchen,1.0,349.0,349.0,2025-06-13,Cash on Delivery,Cancelled,Bengaluru
+ORD10946,C0277,Sneakers,Fashion,4.0,2499.0,9996.0,2025-05-25,Debit Card,Delivered,Chennai
+ORD10667,C0026,Badminton Racket,Sports,2.0,1199.0,2398.0,2025-11-26,Credit Card,Delivered,Pune
+ORD10886,C0156,Headphones,Electronics,1.0,1999.0,1999.0,2025-09-16,Credit Card,Delivered,Hyderabad
+ORD11273,C0078,Sneakers,Fashion,2.0,2499.0,4998.0,2025-05-06,,Cancelled,Pune
+ORD10333,C0337,Headphones,Electronics,2.0,1999.0,3998.0,2025-11-10,UPI,Delivered,Bengaluru
+ORD10153,C0099,Bedsheet,Home & Kitchen,2.0,899.0,1798.0,2025-12-25,Debit Card,Delivered,Delhi
+ORD10787,C0012,Power Bank,Electronics,1.0,1299.0,1299.0,2025-08-17,UPI,Delivered,Mumbai
+ORD10501,C0090,Badminton Racket,Sports,1.0,1199.0,1199.0,2025-02-03,Debit Card,Delivered,Delhi
+ORD10721,C0013,Mixer Grinder,Home & Kitchen,1.0,2999.0,2999.0,2025-11-05,Cash on Delivery,Delivered,Mumbai
+ORD10373,C0106,Badminton Racket,Sports,1.0,1199.0,1199.0,2025-04-20,UPI,Delivered,Delhi
+ORD10590,C0326,Mixer Grinder,Home & Kitchen,1.0,2999.0,2999.0,2025-11-02,UPI,Cancelled,Bengaluru
+ORD10312,C0093,Sneakers,Fashion,1.0,2499.0,2499.0,2025-11-03,Debit Card,CANCELLED,Hyderabad
+ORD10042,C0014,T-Shirt,fashion,1.0,499.0,499.0,2025-04-24,UPI,Delivered,Bengaluru
+ORD11180,C0178,T-Shirt,Fashion,2.0,499.0,998.0,2025-04-11,Debit Card,Delivered,Delhi
+ORD10645,C0245,Water Bottle,Home & Kitchen,2.0,349.0,698.0,2025-11-01,,Delivered,Chennai
+ORD11296,C0003,Water Bottle,Home & Kitchen,4.0,349.0,1396.0,2025-05-18,UPI,Delivered,Pune
+ORD10971,C0023,Yoga Mat,Sports,2.0,799.0,1598.0,2025-01-27,UPI,Pending,Mumbai
+ORD11333,C0051,Sneakers,fashion,1.0,2499.0,2499.0,2025-12-21,Credit Card,DELIVERED,Mumbai
+ORD10522,C0046,Headphones,Electronics,1.0,1999.0,1999.0,2025-08-02,Cash on Delivery,DELIVERED,Mumbai
+ORD11374,C0023,Mixer Grinder,Home & Kitchen,2.0,2999.0,5998.0,2025-11-01,UPI,Delivered,Mumbai
+ORD10762,C0376,Smartwatch,Electronics,-1.0,3499.0,10497.0,2025-02-09,Cash on Delivery,Returned,Mumbai
+ORD11290,C0236,Jeans,Fashion,1.0,1499.0,1499.0,2025-06-04,UPI,Delivered,Bengaluru
+ORD11140,C0077,T-Shirt,Fashion,3.0,499.0,1497.0,2025-07-12,Credit Card,Delivered,Delhi
+ORD10704,C0057,Jeans,Fashion,4.0,1499.0,5996.0,2025-10-17,UPI,Delivered,Bengaluru
+ORD11271,C0290,Football,Sports,1.0,699.0,699.0,2025-02-11,UPI,Delivered,Delhi
+ORD11368,C0061,Sneakers,Fashion,1.0,2499.0,2499.0,2025-06-16,Credit Card,Delivered,Pune
+ORD10944,C0067,Smartwatch,Electronics,1.0,3499.0,3499.0,2025-06-17,Cash on Delivery,Delivered,Hyderabad
+ORD10168,C0008,T-Shirt,Fashion,1.0,499.0,499.0,2025-11-19,Cash on Delivery,Delivered,Mumbai
+ORD10360,C0008,Headphones,Electronics,2.0,1999.0,3998.0,2025-12-05,Cash on Delivery,Delivered,Mumbai
+ORD11018,C0149,T-Shirt,Fashion,1.0,499.0,499.0,2025-11-16,Cash on Delivery,Delivered,Mumbai
+ORD11168,C0245,Mixer Grinder,Home & Kitchen,1.0,2999.0,2999.0,2025-01-28,Debit Card,Delivered,Delhi
+ORD10743,C0398,Power Bank,Electronics,1.0,1299.0,1299.0,2025-08-05,Cash on Delivery,Delivered,Bengaluru
+ORD10272,C0246,T-Shirt,Fashion,1.0,499.0,499.0,2025-11-11,UPI,Delivered,Mumbai
+ORD10519,C0094,Mixer Grinder,Home & Kitchen,2.0,2999.0,5998.0,2025-11-19,Debit Card,Delivered,Bengaluru
+ORD10814,C0074,T-Shirt,Fashion,1.0,499.0,499.0,2025-08-18,Cash on Delivery,Delivered,Mumbai
+ORD10818,C0309,Jeans,Fashion,1.0,1499.0,1499.0,2025-10-06,Cash on Delivery,Delivered,Delhi
+ORD10734,C0003,Headphones,Electronics,2.0,1999.0,3998.0,2025-01-06,Credit Card,Delivered,Bengaluru
+ORD11434,C0001,T-Shirt,Fashion,2.0,499.0,998.0,2025-11-28,UPI,Cancelled,Mumbai
+ORD11481,C0001,Sneakers,Fashion,1.0,2499.0,2499.0,2025-01-17,Debit Card,Pending,Mumbai
+ORD11184,C0126,Badminton Racket,sports,-1.0,1199.0,1199.0,2025-10-21,Cash on Delivery,Delivered,Hyderabad
+ORD10768,C0003,Bedsheet,Home & Kitchen,1.0,899.0,899.0,2025-09-19,UPI,Delivered,Bengaluru
+ORD11121,C0198,Headphones,Electronics,1.0,1999.0,1999.0,2025-09-22,Credit Card,Delivered,Pune
+ORD10128,C0001,Power Bank,Electronics,1.0,1299.0,1299.0,2025-11-08,UPI,Returned,Mumbai
+ORD10998,C0123,Badminton Racket,Sports,1.0,1199.0,1199.0,2025-10-16,Credit Card,Delivered,Delhi
+ORD11358,C0040,Sneakers,Fashion,2.0,2499.0,4998.0,2025-12-01,Debit Card,Delivered,Mumbai
+ORD10544,C0075,Water Bottle,Home & Kitchen,1.0,349.0,349.0,2025-02-16,Debit Card,Delivered,Delhi
+ORD10379,C0261,Badminton Racket,Sports,3.0,1199.0,3597.0,2025-03-18,Cash on Delivery,Delivered,Mumbai
+ORD10203,C0004,Smartwatch,Electronics,2.0,3499.0,6998.0,2025-10-13,Credit Card,Delivered,Mumbai
+ORD10343,C0005,Sneakers,Fashion,1.0,2499.0,2499.0,2025-10-16,UPI,Delivered,Pune
+ORD11304,C0028,Bedsheet,Home & Kitchen,3.0,899.0,2697.0,2025-11-10,Cash on Delivery,Delivered,Mumbai
+ORD11419,C0015,T-Shirt,Fashion,2.0,499.0,998.0,2025-09-01,Cash on Delivery,Delivered,Bengaluru
+ORD10518,C0107,Headphones,Electronics,1.0,1999.0,1999.0,2025-08-21,UPI,Delivered,Pune
+ORD10488,C0330,Badminton Racket,Sports,1.0,1199.0,1199.0,2025-11-09,Cash on Delivery,Delivered,Mumbai
+ORD10571,C0019,Smartwatch,Electronics,2.0,3499.0,6998.0,2025-11-04,UPI,Delivered,Mumbai
+ORD10917,C0004,Badminton Racket,Sports,2.0,1199.0,2398.0,2025-05-24,UPI,Delivered,Delhi
+ORD10232,C0050,Yoga Mat,Sports,1.0,799.0,799.0,2025-01-07,Cash on Delivery,Delivered,Chennai
+ORD10794,C0057,Power Bank,Electronics,1.0,1299.0,1299.0,2025-10-15,Cash on Delivery,Delivered,Pune
+ORD11431,C0084,Power Bank,Electronics,3.0,1299.0,3897.0,2025-06-20,Cash on Delivery,Delivered,Bengaluru
+ORD11122,C0029,Football,Sports,4.0,699.0,2796.0,2025-10-23,UPI,Delivered,Mumbai
+ORD10514,C0141,Mixer Grinder,Home & Kitchen,1.0,2999.0,2999.0,2025-05-27,UPI,Delivered,Mumbai
+ORD11123,C0400,Sneakers,Fashion,1.0,2499.0,2499.0,2025-09-06,Credit Card,Delivered,Bengaluru
+ORD10511,C0003,Mixer Grinder,Home & Kitchen,2.0,2999.0,5998.0,2025-04-25,UPI,Delivered,Pune
+ORD10112,C0024,Power Bank,Electronics,1.0,1299.0,1299.0,2025-04-10,Debit Card,Delivered,Hyderabad
+ORD11463,C0200,Headphones,electronics,1.0,1999.0,1999.0,2025-10-24,Cash on Delivery,Delivered,Bengaluru
+ORD10217,C0027,Bedsheet,Home & Kitchen,2.0,899.0,1798.0,2025-01-19,Credit Card,Delivered,Bengaluru
+ORD10499,C0002,Smartwatch,Electronics,1.0,3499.0,3499.0,2025-01-02,Credit Card,Delivered,Hyderabad
+ORD11497,C0231,Smartwatch,Electronics,1.0,3499.0,3499.0,2025-05-21,Credit Card,Delivered,Mumbai
+ORD10934,C0013,Power Bank,Electronics,1.0,1299.0,1299.0,2025-02-15,UPI,Delivered,Mumbai
+ORD10225,C0127,Smartwatch,Electronics,1.0,3499.0,3499.0,2025-03-10,UPI,Delivered,Delhi
+ORD11042,C0202,Headphones,Electronics,4.0,1999.0,7996.0,2025-10-15,UPI,CANCELLED,Mumbai
+ORD11450,C0080,Jeans,Fashion,1.0,1499.0,1499.0,2025-06-04,Cash on Delivery,Returned,Pune
+ORD11013,C0012,Power Bank,Electronics,1.0,1299.0,1299.0,2025-11-02,Credit Card,Delivered,Delhi
+ORD10397,C0192,Headphones,Electronics,1.0,1999.0,1999.0,2025-08-21,Cash on Delivery,Delivered,Bengaluru
+ORD10540,C0199,Badminton Racket,Sports,1.0,1199.0,1199.0,2025-01-16,Cash on Delivery,Returned,Pune
+ORD10328,C0284,Smartwatch,Electronics,2.0,3499.0,6998.0,2025-05-22,Cash on Delivery,Delivered,Bengaluru
+ORD10795,C0396,T-Shirt,Fashion,3.0,499.0,1497.0,2025-01-09,Cash on Delivery,Delivered,Bengaluru
+ORD10848,C0087,Bedsheet,Home & Kitchen,3.0,899.0,2697.0,2025-03-03,UPI,Delivered,Hyderabad
+ORD11473,C0131,Mixer Grinder,Home & Kitchen,2.0,2999.0,5998.0,2025-05-08,UPI,Delivered,Pune
+ORD10093,C0055,Sneakers,Fashion,3.0,2499.0,7497.0,2025-06-17,Debit Card,Delivered,Hyderabad
+ORD10213,C0370,Mixer Grinder,Home & Kitchen,4.0,2999.0,11996.0,2025-11-05,UPI,Delivered,Hyderabad
+ORD10770,C0010,Badminton Racket,Sports,1.0,1199.0,,2025-03-23,UPI,Delivered,Hyderabad
+ORD10337,C0033,Power Bank,Electronics,1.0,1299.0,1299.0,2025-11-05,Cash on Delivery,Delivered,
+ORD10803,C0189,Jeans,Fashion,,1499.0,2998.0,2025-11-27,UPI,Delivered,Bengaluru
+ORD10212,C0026,Smartwatch,Electronics,2.0,3499.0,6998.0,2025-10-28,UPI,Delivered,Chennai
+ORD10618,C0311,Bedsheet,Home & Kitchen,1.0,899.0,899.0,2025-09-09,Debit Card,Delivered,
+ORD11139,C0354,T-Shirt,Fashion,2.0,499.0,998.0,2025-01-09,Cash on Delivery,Delivered,
+ORD11182,C0428,Sneakers,Fashion,2.0,2499.0,4998.0,2025-07-15,Cash on Delivery,Delivered,Pune
+ORD11168,C0245,Mixer Grinder,Home & Kitchen,1.0,2999.0,2999.0,2025-01-28,Debit Card,Delivered,Delhi
+ORD11136,C0042,Headphones,Electronics,-1.0,1999.0,1999.0,2025-12-02,UPI,Returned,Delhi
+ORD10036,C0195,T-Shirt,Fashion,1.0,499.0,499.0,2025-11-05,UPI,Delivered,Delhi
+ORD10105,C0163,Sneakers,Fashion,1.0,2499.0,2499.0,2025-04-26,UPI,Delivered,Pune
+ORD10362,C0077,Smartwatch,Electronics,1.0,3499.0,3499.0,2025-12-22,UPI,Cancelled,Pune
+ORD10850,C0043,Yoga Mat,Sports,4.0,,3196.0,2025-01-28,Credit Card,Pending,Bengaluru
+ORD10756,C0068,Power Bank,Electronics,3.0,1299.0,3897.0,2025-12-22,,Cancelled,Mumbai
+ORD10758,C0008,Smartwatch,Electronics,4.0,3499.0,13996.0,2025-10-02,UPI,Delivered,Pune
+ORD10365,C0010,Jeans,Fashion,3.0,1499.0,4497.0,2025-11-14,UPI,Delivered,Hyderabad
+ORD10856,C0398,Water Bottle,Home & Kitchen,1.0,349.0,349.0,2025-10-08,UPI,Cancelled,Hyderabad
+ORD11281,C0060,Smartwatch,Electronics,2.0,3499.0,6998.0,2025-10-14,UPI,Delivered,Mumbai
+ORD11121,C0198,Headphones,Electronics,1.0,1999.0,1999.0,2025-09-22,Credit Card,Delivered,Pune
+ORD10565,C0325,Bedsheet,Home & Kitchen,2.0,899.0,1798.0,2025-08-28,Cash on Delivery,Delivered,Mumbai
+ORD10249,C0037,Jeans,Fashion,3.0,1499.0,4497.0,2025-11-07,Cash on Delivery,Delivered,Pune
+ORD10476,C0302,Bedsheet,Home & Kitchen,1.0,899.0,899.0,2025-11-11,UPI,Delivered,Pune
+ORD11188,C0162,Jeans,Fashion,1.0,1499.0,1499.0,2025-08-15,UPI,Delivered,Bengaluru
+ORD10781,C0107,Sneakers,Fashion,1.0,2499.0,2499.0,not available,Credit Card,Returned,Bengaluru
+ORD10454,C0264,Mixer Grinder,Home & Kitchen,4.0,2999.0,11996.0,2025-10-19,Credit Card,Delivered,Mumbai
+ORD11382,C0012,T-Shirt,Fashion,3.0,499.0,1497.0,2025-11-05,Cash on Delivery,Delivered,Delhi
+ORD11200,C0303,Smartwatch,Electronics,1.0,3499.0,3499.0,2025-09-19,UPI,Delivered,Pune
+ORD11107,C0140,Headphones,Electronics,1.0,1999.0,1999.0,2025-10-08,Cash on Delivery,Delivered,Delhi
+ORD10230,C0128,Jeans,Fashion,3.0,1499.0,4497.0,2025-10-12,UPI,Returned,Mumbai
+ORD10652,C0001,Bedsheet,Home & Kitchen,1.0,899.0,899.0,2025-10-06,Credit Card,Delivered,Delhi
+ORD10070,C0009,Water Bottle,Home & Kitchen,2.0,349.0,698.0,2025-02-12,UPI,Cancelled,Delhi
+ORD10610,C0006,Yoga Mat,Sports,2.0,799.0,1598.0,2025-04-25,Cash on Delivery,Returned,Delhi
+ORD11174,C0352,Football,Sports,2.0,699.0,1398.0,2025-01-18,,Delivered,Bengaluru
+ORD11469,C0007,T-Shirt,Fashion,3.0,499.0,1497.0,2025-03-11,Cash on Delivery,Delivered,Mumbai
+ORD11423,C0192,Water Bottle,Home & Kitchen,3.0,349.0,1047.0,2025-06-13,UPI,Delivered,Mumbai
+ORD11485,C0350,Power Bank,Electronics,1.0,1299.0,1299.0,2025-11-03,Credit Card,Delivered,Delhi
+ORD10410,C0003,Mixer Grinder,Home & Kitchen,2.0,2999.0,5998.0,2025-05-03,UPI,Delivered,Delhi
+ORD11409,C0162,Mixer Grinder,Home & Kitchen,1.0,2999.0,2999.0,2025-12-24,Debit Card,Delivered,Delhi
+ORD11151,C0037,T-Shirt,Fashion,1.0,499.0,499.0,2025-03-01,UPI,Delivered,Pune
+ORD10338,C0141,Sneakers,Fashion,3.0,2499.0,7497.0,2025-08-01,Cash on Delivery,Cancelled,Mumbai
+ORD11025,C0064,Smartwatch,Electronics,3.0,3499.0,10497.0,2025-01-27,UPI,Returned,Delhi
+ORD10043,C0128,Yoga Mat,sports,1.0,799.0,799.0,2025-12-13,Debit Card,Delivered,Pune
+ORD10539,C0050,Jeans,Fashion,2.0,1499.0,2998.0,2025-01-06,UPI,Delivered,Mumbai
+ORD10601,C0004,Bedsheet,Home & Kitchen,1.0,899.0,899.0,2025-07-23,UPI,Returned,
+ORD10965,C0105,Jeans,Fashion,2.0,1499.0,2998.0,2025-01-08,UPI,DELIVERED,Mumbai
+ORD11446,C0016,Smartwatch,Electronics,2.0,3499.0,6998.0,2025-12-19,UPI,Delivered,Mumbai
+ORD10171,C0001,Mixer Grinder,home & kitchen,2.0,2999.0,5998.0,2025-11-17,Credit Card,Delivered,Hyderabad
+ORD10417,C0306,T-Shirt,Fashion,1.0,499.0,499.0,2025-11-27,Debit Card,Delivered,Bengaluru
+ORD10837,C0001,Mixer Grinder,Home & Kitchen,1.0,2999.0,2999.0,2025-10-20,Cash on Delivery,Delivered,Bengaluru
+ORD11272,C0426,Water Bottle,Home & Kitchen,2.0,349.0,698.0,2025-11-05,Credit Card,Delivered,Delhi
+ORD10806,C0197,Yoga Mat,Sports,3.0,799.0,2397.0,2025-05-10,UPI,Delivered,Pune
+ORD10882,C0258,Smartwatch,Electronics,2.0,3499.0,6998.0,2025-08-18,UPI,Cancelled,Pune
+ORD11425,C0001,Badminton Racket,Sports,2.0,1199.0,2398.0,not available,UPI,Delivered,Bengaluru
+ORD10637,C0027,Water Bottle,Home & Kitchen,2.0,349.0,698.0,2025-10-12,Debit Card,Delivered,Mumbai
+ORD10423,C0125,Bedsheet,Home & Kitchen,1.0,899.0,899.0,2025-12-06,Cash on Delivery,Delivered,Mumbai
+ORD10727,C0014,Yoga Mat,Sports,2.0,799.0,1598.0,2025-11-03,Debit Card,Delivered,Hyderabad
+ORD10967,C0154,T-Shirt,Fashion,1.0,499.0,499.0,2025-11-06,Debit Card,Cancelled,Delhi
+ORD10376,C0250,Power Bank,Electronics,1.0,1299.0,1299.0,2025-11-16,Credit Card,Delivered,Mumbai
+ORD10524,C0010,Sneakers,Fashion,1.0,2499.0,2499.0,2025-08-28,Cash on Delivery,Delivered,Bengaluru
+ORD10438,C0012,T-Shirt,Fashion,4.0,499.0,1996.0,2025-02-23,Credit Card,Delivered,Chennai
+ORD11316,C0148,Sneakers,Fashion,1.0,2499.0,2499.0,2025-04-02,Cash on Delivery,Delivered,Delhi
+ORD10150,C0132,Smartwatch,Electronics,1.0,3499.0,3499.0,2025-03-13,Debit Card,Delivered,Hyderabad
+ORD10754,C0340,Headphones,Electronics,1.0,1999.0,,2025-12-05,Cash on Delivery,Delivered,Delhi
+ORD11387,C0293,Power Bank,Electronics,2.0,1299.0,2598.0,2025-11-13,Credit Card,Delivered,Delhi
+ORD10981,C0002,Mixer Grinder,Home & Kitchen,1.0,2999.0,2999.0,2025-03-24,Debit Card,Delivered,Hyderabad
+ORD10954,C0003,Mixer Grinder,Home & Kitchen,2.0,2999.0,5998.0,2025-04-08,Credit Card,Delivered,Mumbai
+ORD11378,C0017,Badminton Racket,Sports,2.0,1199.0,2398.0,2025-10-04,Debit Card,Delivered,Mumbai
+ORD10143,C0181,Football,Sports,1.0,699.0,699.0,2025-07-22,UPI,Delivered,Mumbai
+ORD10717,C0316,Jeans,Fashion,1.0,1499.0,1499.0,2025-08-21,UPI,Delivered,Bengaluru
+ORD10526,C0020,Power Bank,Electronics,1.0,1299.0,1299.0,2025-03-06,UPI,Delivered,Chennai
+ORD10583,C0082,Sneakers,Fashion,1.0,2499.0,2499.0,2025-12-01,Cash on Delivery,Delivered,Delhi
+ORD10975,C0434,Yoga Mat,Sports,4.0,799.0,3196.0,2025-11-08,Cash on Delivery,Delivered,Hyderabad
+ORD10566,C0028,Power Bank,Electronics,1.0,1299.0,1299.0,2025-07-24,UPI,Delivered,Delhi
+ORD11232,C0257,Smartwatch,Electronics,1.0,3499.0,3499.0,2025-03-25,Credit Card,Delivered,Bengaluru
+ORD10440,C0324,Jeans,Fashion,2.0,1499.0,2998.0,2025-02-22,,Pending,Pune
+ORD11155,C0180,Jeans,Fashion,3.0,1499.0,4497.0,2025-10-06,UPI,Cancelled,Bengaluru
+ORD10174,C0118,Smartwatch,Electronics,1.0,,3499.0,2025-09-11,UPI,Returned,Mumbai
+ORD11289,C0342,Sneakers,Fashion,1.0,2499.0,,2025-06-25,Credit Card,Delivered,Mumbai
+ORD10123,C0205,T-Shirt,Fashion,1.0,499.0,499.0,2025-10-28,Debit Card,Delivered,Chennai
+ORD10138,C0137,Jeans,Fashion,1.0,1499.0,1499.0,2025-12-10,Credit Card,Delivered,Mumbai
+ORD10879,C0299,Football,Sports,1.0,699.0,699.0,2025-01-06,Cash on Delivery,DELIVERED,Delhi
+ORD11075,C0316,Yoga Mat,Sports,2.0,799.0,1598.0,2025-03-09,UPI,Delivered,Mumbai
+ORD10732,C0076,Football,Sports,2.0,699.0,1398.0,2025-04-07,Credit Card,Delivered,Mumbai
+ORD10624,C0294,Water Bottle,Home & Kitchen,3.0,349.0,1047.0,2025-08-26,Cash on Delivery,Delivered,Bengaluru
+ORD10784,C0019,Water Bottle,Home & Kitchen,2.0,349.0,698.0,2025-07-15,Credit Card,Delivered,Chennai
+ORD10182,C0010,Football,Sports,1.0,699.0,699.0,2025-03-09,Cash on Delivery,Cancelled,Mumbai
+ORD10617,C0023,Power Bank,Electronics,1.0,1299.0,1299.0,2025-04-22,Debit Card,Delivered,Chennai
+ORD10690,C0004,Jeans,Fashion,1.0,1499.0,1499.0,2025-07-08,UPI,Delivered,Mumbai
+ORD11340,C0006,T-Shirt,Fashion,1.0,499.0,499.0,2025-02-23,Cash on Delivery,Returned,Chennai
+ORD10240,C0348,Sneakers,Fashion,2.0,2499.0,4998.0,2025-06-16,UPI,Delivered,Bengaluru
+ORD11254,C0175,Yoga Mat,Sports,2.0,799.0,1598.0,2025-07-27,Debit Card,Delivered,Hyderabad
+ORD10458,C0135,Water Bottle,Home & Kitchen,1.0,349.0,349.0,2025-03-13,UPI,Delivered,Delhi
+ORD10681,C0271,Jeans,Fashion,1.0,1499.0,1499.0,2025-06-08,Cash on Delivery,Delivered,Pune
+ORD10465,C0032,Jeans,Fashion,4.0,1499.0,,2025-05-02,UPI,Delivered,Pune
+ORD11187,C0011,Jeans,Fashion,1.0,1499.0,1499.0,2025-09-07,Debit Card,Delivered,Delhi
+ORD11191,C0366,Sneakers,Fashion,4.0,2499.0,9996.0,2025-04-28,Debit Card,Delivered,Mumbai
+ORD10145,C0014,Badminton Racket,Sports,1.0,1199.0,1199.0,2025-05-06,UPI,Returned,Hyderabad
+ORD10206,C0003,Bedsheet,Home & Kitchen,1.0,899.0,899.0,2025-12-10,Cash on Delivery,Delivered,Bengaluru
+ORD11212,C0276,Mixer Grinder,Home & Kitchen,2.0,2999.0,5998.0,2025-08-05,,Delivered,Bengaluru
+ORD11324,C0309,Mixer Grinder,Home & Kitchen,2.0,2999.0,5998.0,2025-10-17,UPI,Delivered,Pune
+ORD10324,C0020,Football,Sports,1.0,699.0,699.0,2025-12-19,UPI,Returned,Mumbai
+ORD10657,C0108,Headphones,Electronics,1.0,1999.0,1999.0,2025-11-15,Credit Card,Delivered,Pune
+ORD11397,C0224,Mixer Grinder,home & kitchen,1.0,2999.0,2999.0,2025-06-14,Cash on Delivery,Cancelled,Hyderabad
+ORD10714,C0013,Jeans,Fashion,1.0,1499.0,1499.0,2025-08-12,Debit Card,Delivered,Hyderabad
+ORD11412,C0002,Football,Sports,1.0,699.0,699.0,2025-12-28,UPI,Delivered,Mumbai
+ORD11448,C0027,Badminton Racket,Sports,2.0,1199.0,2398.0,2025-02-23,Cash on Delivery,Delivered,Bengaluru
+ORD10079,C0042,Headphones,Electronics,3.0,1999.0,5997.0,2025-08-13,Debit Card,Delivered,Pune
+ORD11438,C0411,T-Shirt,Fashion,1.0,499.0,499.0,2025-10-07,UPI,Delivered,Delhi
+ORD11459,C0150,Bedsheet,Home & Kitchen,1.0,899.0,899.0,2025-06-07,,Delivered,Bengaluru
+ORD10687,C0080,Sneakers,Fashion,1.0,2499.0,2499.0,2025-12-27,Cash on Delivery,Pending,Bengaluru
+ORD10166,C0001,Jeans,Fashion,4.0,1499.0,5996.0,2025-05-28,Cash on Delivery,Delivered,Bengaluru
+ORD10229,C0050,Bedsheet,Home & Kitchen,1.0,899.0,899.0,2025-10-10,Cash on Delivery,Cancelled,Mumbai
+ORD11482,C0002,Headphones,Electronics,2.0,1999.0,3998.0,2025-02-07,Debit Card,Delivered,Bengaluru
+ORD11353,C0446,Mixer Grinder,Home & Kitchen,2.0,2999.0,5998.0,2025-11-17,Cash on Delivery,Returned,Chennai
+ORD10740,C0038,Jeans,Fashion,1.0,1499.0,1499.0,2025-09-17,Cash on Delivery,Delivered,Delhi
+ORD10100,C0009,Football,Sports,1.0,699.0,699.0,2025-12-13,UPI,Delivered,Mumbai
+ORD10290,C0138,Headphones,Electronics,2.0,1999.0,3998.0,2025-10-28,Credit Card,Delivered,Mumbai
+ORD10444,C0003,Headphones,Electronics,1.0,1999.0,1999.0,2025-05-15,UPI,Delivered,Mumbai
+ORD10878,C0072,Power Bank,Electronics,1.0,1299.0,1299.0,2025-12-28,Cash on Delivery,Delivered,Mumbai
+ORD11077,C0169,Bedsheet,Home & Kitchen,2.0,899.0,1798.0,2025-02-17,Credit Card,Returned,Mumbai
+ORD10739,C0418,Headphones,Electronics,2.0,1999.0,3998.0,2025-02-18,UPI,Delivered,Delhi
+ORD10391,C0026,Yoga Mat,Sports,1.0,799.0,799.0,2025-04-03,Debit Card,Delivered,Hyderabad
+ORD10086,C0123,Jeans,Fashion,2.0,1499.0,2998.0,2025-05-24,UPI,Cancelled,Hyderabad
+ORD10030,C0338,Jeans,Fashion,2.0,1499.0,2998.0,2025-04-11,UPI,Delivered,Hyderabad
+ORD10666,C0061,Bedsheet,Home & Kitchen,1.0,899.0,899.0,2025-07-13,UPI,Delivered,Bengaluru
+ORD11275,C0327,T-Shirt,Fashion,1.0,499.0,499.0,2025-10-06,Credit Card,Delivered,Bengaluru
+ORD11376,C0039,Mixer Grinder,Home & Kitchen,4.0,2999.0,11996.0,2025-09-05,UPI,Delivered,Bengaluru
+ORD10475,C0316,Water Bottle,Home & Kitchen,3.0,349.0,1047.0,2025-10-25,Cash on Delivery,Delivered,Delhi
+ORD11295,C0444,Football,Sports,1.0,699.0,699.0,2025-05-10,Credit Card,Delivered,Bengaluru
+ORD10044,C0066,Bedsheet,Home & Kitchen,2.0,899.0,1798.0,2025-10-22,UPI,Delivered,Delhi
+ORD10788,C0035,Power Bank,Electronics,1.0,,1299.0,2025-11-18,Debit Card,Cancelled,Chennai
+ORD11002,C0360,Water Bottle,Home & Kitchen,3.0,349.0,1047.0,2025-11-27,Credit Card,Delivered,Mumbai
+ORD11137,C0010,Sneakers,Fashion,1.0,2499.0,2499.0,2025-09-09,Cash on Delivery,Delivered,Mumbai
+ORD10024,C0096,Headphones,Electronics,2.0,1999.0,3998.0,2025-10-02,UPI,Delivered,Chennai
+ORD11235,C0090,Smartwatch,Electronics,2.0,3499.0,6998.0,2025-02-06,Credit Card,Delivered,Delhi
+ORD10832,C0124,T-Shirt,Fashion,1.0,499.0,499.0,2025-12-22,UPI,DELIVERED,Bengaluru
+ORD11193,C0040,T-Shirt,Fashion,1.0,499.0,499.0,2025-11-27,Debit Card,Delivered,Chennai
+ORD10591,C0311,Jeans,Fashion,2.0,1499.0,2998.0,2025-10-20,Cash on Delivery,Delivered,Chennai
+ORD10691,C0166,Smartwatch,Electronics,2.0,3499.0,6998.0,2025-11-19,Debit Card,Delivered,Mumbai
+ORD10973,C0021,T-Shirt,Fashion,3.0,499.0,1497.0,2025-07-22,Cash on Delivery,Delivered,Mumbai
+ORD11056,C0049,Sneakers,Fashion,1.0,2499.0,2499.0,2025-05-01,UPI,Delivered,Pune
+ORD10109,C0173,Sneakers,Fashion,1.0,2499.0,2499.0,2025-03-17,UPI,Delivered,Bengaluru
+ORD11160,C0181,Mixer Grinder,Home & Kitchen,1.0,2999.0,2999.0,2025-01-24,Credit Card,Delivered,Pune
+ORD10222,C0107,T-Shirt,Fashion,3.0,499.0,1497.0,2025-11-05,,Delivered,Mumbai
+ORD11052,C0346,Water Bottle,Home & Kitchen,2.0,349.0,698.0,2025-03-21,Credit Card,Delivered,Mumbai
+ORD11311,C0020,Water Bottle,Home & Kitchen,1.0,349.0,349.0,2025-12-14,UPI,Delivered,Bengaluru
+ORD10722,C0402,Yoga Mat,Sports,2.0,799.0,1598.0,2025-01-13,UPI,Delivered,Bengaluru
+ORD10055,C0017,Power Bank,Electronics,2.0,1299.0,,2025-09-23,Credit Card,Pending,Hyderabad
+ORD10433,C0065,Sneakers,Fashion,2.0,2499.0,4998.0,2025-11-16,Cash on Delivery,Delivered,Mumbai
+ORD10253,C0133,Power Bank,Electronics,2.0,1299.0,2598.0,2025-04-18,Debit Card,Returned,Pune
+ORD11452,C0350,Power Bank,Electronics,1.0,1299.0,1299.0,2025-07-10,UPI,Delivered,Hyderabad
+ORD11072,C0069,Jeans,Fashion,1.0,1499.0,1499.0,2025-05-01,UPI,Delivered,Mumbai
+ORD10642,C0002,Mixer Grinder,Home & Kitchen,4.0,2999.0,11996.0,2025-02-09,UPI,Delivered,Mumbai
+ORD10545,C0182,Jeans,Fashion,1.0,1499.0,1499.0,2025-01-17,Credit Card,Delivered,Pune
+ORD10477,C0385,T-Shirt,Fashion,2.0,499.0,998.0,2025-02-06,Credit Card,Cancelled,Mumbai
+ORD10949,C0020,Water Bottle,Home & Kitchen,2.0,,698.0,2025-08-13,UPI,Delivered,Delhi
+ORD10843,C0022,Power Bank,Electronics,1.0,1299.0,1299.0,2025-04-03,Debit Card,Delivered,Chennai
+ORD10063,C0116,Smartwatch,Electronics,3.0,3499.0,10497.0,2025-04-16,UPI,Delivered,Bengaluru
+ORD10413,C0028,Jeans,Fashion,4.0,1499.0,5996.0,2025-11-24,UPI,Delivered,Bengaluru
+ORD10384,C0110,Power Bank,Electronics,1.0,1299.0,1299.0,2025-10-04,Cash on Delivery,Cancelled,Mumbai
+ORD11443,C0197,Sneakers,fashion,3.0,2499.0,7497.0,2025-11-16,Credit Card,Delivered,Mumbai
+ORD10974,C0165,Jeans,Fashion,1.0,1499.0,1499.0,2025-09-04,UPI,Delivered,Delhi
+ORD11346,C0055,Headphones,Electronics,1.0,1999.0,1999.0,2025-08-18,Credit Card,RETURNED,Delhi
+ORD10884,C0027,Headphones,Electronics,1.0,1999.0,1999.0,2025-09-25,,Delivered,Bengaluru
+ORD10451,C0014,Bedsheet,Home & Kitchen,3.0,899.0,2697.0,2025-10-16,UPI,Pending,Bengaluru
+ORD11258,C0122,Bedsheet,Home & Kitchen,2.0,899.0,1798.0,2025-12-18,,Delivered,Mumbai
+ORD10656,C0121,Sneakers,fashion,1.0,2499.0,,2025-02-12,UPI,Delivered,Bengaluru
+ORD11327,C0004,Power Bank,Electronics,,1299.0,1299.0,2025-10-18,Debit Card,Delivered,Mumbai
+ORD10369,C0233,Headphones,Electronics,,1999.0,1999.0,2025-04-11,Debit Card,Returned,Bengaluru
+ORD10689,C0030,Badminton Racket,Sports,1.0,1199.0,1199.0,2025-08-07,Cash on Delivery,Delivered,Hyderabad
+ORD10219,C0349,Mixer Grinder,Home & Kitchen,2.0,2999.0,5998.0,2025-07-15,Debit Card,Delivered,Delhi
+ORD11429,C0066,T-Shirt,Fashion,1.0,499.0,499.0,2025-11-12,Cash on Delivery,DELIVERED,Chennai
+ORD11320,C0011,Bedsheet,Home & Kitchen,1.0,899.0,899.0,2025-11-25,UPI,Delivered,Pune
+ORD10021,C0145,Headphones,Electronics,3.0,1999.0,5997.0,2025-01-17,Cash on Delivery,Cancelled,Mumbai
+ORD10760,C0045,Sneakers,Fashion,1.0,2499.0,2499.0,2025-09-16,Debit Card,Delivered,Mumbai
+ORD10869,C0229,Smartwatch,Electronics,1.0,3499.0,3499.0,2025-09-20,UPI,Delivered,Bengaluru
+ORD10420,C0344,T-Shirt,Fashion,4.0,499.0,1996.0,2025-06-10,Cash on Delivery,Delivered,Pune
+ORD11349,C0163,Bedsheet,Home & Kitchen,1.0,899.0,899.0,2025-11-05,UPI,Returned,Pune
+ORD10199,C0036,Jeans,Fashion,1.0,1499.0,1499.0,2025-11-25,UPI,CANCELLED,Bengaluru
+ORD10450,C0299,Sneakers,Fashion,1.0,2499.0,2499.0,2025-10-13,UPI,Delivered,Chennai
+ORD11161,C0348,T-Shirt,fashion,1.0,499.0,499.0,2025-10-04,UPI,Delivered,Pune
+ORD11019,C0368,Headphones,Electronics,2.0,1999.0,3998.0,2025-09-24,UPI,Delivered,Mumbai
+ORD10911,C0183,Mixer Grinder,Home & Kitchen,2.0,2999.0,5998.0,2025-04-07,UPI,DELIVERED,Delhi
+ORD10696,C0036,Yoga Mat,Sports,1.0,799.0,799.0,2025-06-06,Debit Card,Delivered,Chennai
+ORD10811,C0044,T-Shirt,Fashion,3.0,499.0,1497.0,2025-12-22,UPI,Delivered,Pune
+ORD11236,C0205,Yoga Mat,Sports,1.0,799.0,799.0,2025-08-28,Cash on Delivery,Delivered,Delhi
+ORD10010,C0001,Jeans,Fashion,2.0,1499.0,2998.0,2025-11-03,Debit Card,Delivered,Pune
+ORD10910,C0026,Mixer Grinder,Home & Kitchen,1.0,2999.0,2999.0,2025-12-16,Cash on Delivery,Delivered,Mumbai
+ORD11049,C0027,Sneakers,fashion,3.0,2499.0,7497.0,2025-05-15,Credit Card,Cancelled,Mumbai
+ORD10505,C0070,Jeans,Fashion,1.0,1499.0,1499.0,2025-04-18,UPI,Delivered,Pune
+ORD11384,C0010,Badminton Racket,Sports,2.0,1199.0,2398.0,2025-08-25,Cash on Delivery,Delivered,Bengaluru
+ORD11255,C0039,Power Bank,Electronics,1.0,1299.0,1299.0,2025-10-25,Credit Card,Delivered,Mumbai
+ORD10405,C0127,Yoga Mat,Sports,1.0,799.0,799.0,2025-10-23,Debit Card,Delivered,Bengaluru
+ORD10317,C0177,Sneakers,Fashion,4.0,2499.0,,2025-09-28,Cash on Delivery,Delivered,Delhi
+ORD10183,C0040,Jeans,Fashion,1.0,1499.0,1499.0,2025-07-04,Debit Card,Returned,Mumbai
+ORD11120,C0068,Bedsheet,Home & Kitchen,3.0,899.0,2697.0,2025-08-10,UPI,Delivered,Bengaluru
+ORD11499,C0434,Water Bottle,Home & Kitchen,2.0,0.0,698.0,2025-07-11,Credit Card,Delivered,Bengaluru
+ORD10609,C0001,Smartwatch,Electronics,2.0,3499.0,6998.0,2025-07-28,Debit Card,Delivered,Delhi
+ORD10626,C0068,Mixer Grinder,Home & Kitchen,1.0,2999.0,2999.0,2025-01-10,Cash on Delivery,Returned,Pune
+ORD10485,C0220,T-Shirt,Fashion,1.0,499.0,499.0,2025-07-10,Credit Card,Returned,Hyderabad
+ORD10278,C0427,Water Bottle,Home & Kitchen,1.0,349.0,349.0,2025-02-10,Credit Card,Cancelled,Pune
+ORD10630,C0171,Sneakers,Fashion,1.0,2499.0,2499.0,2025-01-21,UPI,Delivered,Pune
+ORD10020,C0020,Headphones,Electronics,1.0,1999.0,1999.0,2025-12-14,Credit Card,Delivered,Hyderabad
+ORD10170,C0176,T-Shirt,Fashion,1.0,499.0,499.0,2025-06-18,Credit Card,Delivered,Mumbai
+ORD10901,C0011,Sneakers,Fashion,4.0,2499.0,,2025-10-28,UPI,Delivered,Mumbai
+ORD11039,C0072,Smartwatch,Electronics,1.0,3499.0,3499.0,2025-10-26,UPI,Delivered,Pune
+ORD10176,C0042,Mixer Grinder,Home & Kitchen,1.0,2999.0,2999.0,2025-04-07,UPI,Cancelled,Delhi
+ORD10327,C0098,Football,Sports,2.0,699.0,1398.0,2025-09-09,UPI,Delivered,Chennai
+ORD10706,C0333,Jeans,Fashion,1.0,1499.0,1499.0,2025-12-20,Cash on Delivery,Delivered,Bengaluru
+ORD11222,C0003,Sneakers,Fashion,1.0,2499.0,2499.0,2025-08-27,UPI,Delivered,Mumbai
+ORD10470,C0398,Smartwatch,Electronics,3.0,3499.0,10497.0,2025-10-24,Credit Card,Delivered,Delhi
+ORD11408,C0039,Yoga Mat,Sports,1.0,799.0,799.0,2025-10-26,UPI,Returned,
+ORD10266,C0020,Football,Sports,1.0,699.0,699.0,2025-07-08,Debit Card,Delivered,Bengaluru
+ORD10615,C0362,Mixer Grinder,Home & Kitchen,1.0,2999.0,2999.0,2025-08-11,UPI,Delivered,Pune
+ORD10130,C0003,Football,Sports,1.0,699.0,699.0,2025-10-12,UPI,Delivered,Bengaluru
+ORD10865,C0158,Headphones,Electronics,3.0,1999.0,5997.0,2025-05-03,UPI,Delivered,Chennai
+ORD11472,C0011,Headphones,Electronics,,1999.0,3998.0,2025-05-26,UPI,Delivered,Bengaluru
+ORD11362,C0045,Mixer Grinder,Home & Kitchen,1.0,2999.0,2999.0,2025-12-22,Cash on Delivery,Delivered,Delhi
+ORD11413,C0021,Headphones,Electronics,3.0,1999.0,5997.0,2025-03-12,UPI,Delivered,Hyderabad
+ORD10489,C0002,Football,Sports,1.0,699.0,699.0,2025-07-03,Debit Card,Delivered,
+ORD10606,C0350,Sneakers,Fashion,1.0,2499.0,2499.0,2025-04-25,Credit Card,Delivered,Bengaluru
+ORD11217,C0244,Football,Sports,2.0,699.0,1398.0,2025-12-16,Cash on Delivery,Delivered,Delhi
+ORD11164,C0011,Headphones,Electronics,1.0,1999.0,1999.0,2025-04-18,UPI,Delivered,Chennai
+ORD10416,C0033,Yoga Mat,Sports,4.0,799.0,3196.0,2025-09-11,UPI,Delivered,Pune
+ORD10152,C0153,Bedsheet,Home & Kitchen,2.0,899.0,1798.0,2025-09-21,UPI,Delivered,Delhi
+ORD10889,C0276,Power Bank,Electronics,1.0,1299.0,1299.0,2025-06-08,Cash on Delivery,Delivered,Bengaluru
+ORD10849,C0109,Power Bank,Electronics,1.0,1299.0,1299.0,2025-12-28,UPI,Delivered,Delhi
+ORD10279,C0032,Yoga Mat,Sports,1.0,799.0,799.0,2025-10-09,UPI,Delivered,Pune
+ORD11034,C0165,Headphones,Electronics,3.0,1999.0,5997.0,2025-06-05,Debit Card,Delivered,Delhi
+ORD10269,C0047,Badminton Racket,Sports,1.0,,1199.0,2025-10-12,UPI,Delivered,Mumbai
+ORD10096,C0016,Smartwatch,Electronics,1.0,3499.0,3499.0,2025-11-18,UPI,Delivered,Pune
+ORD10210,C0216,Sneakers,Fashion,,2499.0,4998.0,2025-08-22,Credit Card,Delivered,Bengaluru
+ORD10569,C0016,Jeans,Fashion,4.0,1499.0,5996.0,2025-12-19,Debit Card,Delivered,Bengaluru
+ORD11479,C0031,Bedsheet,Home & Kitchen,3.0,899.0,2697.0,2025-12-20,Debit Card,Delivered,Pune
+ORD10871,C0031,Power Bank,Electronics,1.0,1299.0,1299.0,2025-01-18,UPI,Cancelled,Chennai
+ORD10532,C0349,Sneakers,Fashion,1.0,2499.0,2499.0,2025-09-05,Debit Card,Delivered,Bengaluru
+ORD11476,C0001,Sneakers,Fashion,1.0,2499.0,2499.0,2025-01-11,UPI,Delivered,Delhi
+ORD11356,C0287,Smartwatch,Electronics,1.0,3499.0,3499.0,2025-03-05,UPI,Delivered,Pune
+ORD11099,C0074,Headphones,Electronics,,1999.0,1999.0,2025-09-22,Credit Card,Delivered,Delhi
+ORD10712,C0033,Sneakers,Fashion,4.0,2499.0,9996.0,2025-06-18,UPI,DELIVERED,Bengaluru
+ORD10077,C0067,Football,Sports,1.0,699.0,699.0,2025-03-21,Cash on Delivery,Delivered,Mumbai
+ORD10263,C0222,Headphones,Electronics,2.0,1999.0,3998.0,2025-09-06,,Delivered,Hyderabad
+ORD11070,C0152,Sneakers,Fashion,3.0,2499.0,7497.0,2025-08-26,UPI,Delivered,Chennai
+ORD10149,C0081,Yoga Mat,Sports,1.0,799.0,799.0,2025-11-25,Credit Card,Returned,Delhi
+ORD10469,C0001,Bedsheet,Home & Kitchen,1.0,899.0,899.0,2025-11-23,Debit Card,DELIVERED,Chennai
+ORD10564,C0007,Power Bank,Electronics,2.0,1299.0,2598.0,2025-02-10,Debit Card,Delivered,Pune
+ORD10461,C0194,Water Bottle,Home & Kitchen,1.0,349.0,349.0,2025-07-08,Cash on Delivery,Delivered,Delhi
+ORD11277,C0353,Sneakers,Fashion,1.0,2499.0,2499.0,2025-08-28,Debit Card,Delivered,
+ORD10896,C0001,Water Bottle,Home & Kitchen,2.0,349.0,698.0,2025-06-27,UPI,Cancelled,Delhi
+ORD11393,C0052,Water Bottle,Home & Kitchen,1.0,349.0,349.0,2025-02-26,Debit Card,Pending,Pune
+ORD11345,C0121,Jeans,Fashion,2.0,1499.0,2998.0,2025-05-04,Cash on Delivery,Delivered,Pune
+ORD10695,C0043,Jeans,Fashion,1.0,1499.0,1499.0,2025-05-16,Cash on Delivery,Pending,Pune
+ORD11175,C0234,Sneakers,Fashion,1.0,2499.0,2499.0,2025-12-13,UPI,Delivered,Delhi
+ORD10928,C0395,Yoga Mat,Sports,,799.0,1598.0,2025-03-11,Cash on Delivery,Delivered,Pune
+ORD11326,C0088,Yoga Mat,Sports,1.0,799.0,799.0,2025-10-16,Debit Card,Cancelled,Delhi
+ORD11214,C0085,Badminton Racket,Sports,3.0,1199.0,3597.0,2025-11-19,UPI,Delivered,Mumbai
+ORD10586,C0221,Yoga Mat,Sports,1.0,799.0,799.0,2025-03-04,UPI,Returned,Mumbai
+ORD11372,C0004,Smartwatch,Electronics,2.0,3499.0,6998.0,2025-05-20,UPI,Delivered,Mumbai
+ORD10243,C0125,Water Bottle,Home & Kitchen,1.0,349.0,349.0,2025-07-26,UPI,Delivered,Chennai
+ORD11111,C0031,Jeans,Fashion,1.0,1499.0,1499.0,2025-12-11,UPI,Delivered,Delhi
+ORD10751,C0125,Water Bottle,Home & Kitchen,1.0,349.0,349.0,2025-11-13,Debit Card,Delivered,Bengaluru
+ORD11461,C0285,Sneakers,Fashion,2.0,2499.0,4998.0,2025-05-03,Credit Card,Cancelled,Pune
+ORD11442,C0232,Badminton Racket,Sports,,1199.0,1199.0,2025-08-19,UPI,Delivered,Delhi
+ORD11312,C0066,Power Bank,Electronics,1.0,1299.0,1299.0,2025-04-25,Credit Card,Delivered,Mumbai
+ORD10648,C0002,Headphones,Electronics,2.0,1999.0,3998.0,2025-01-27,Cash on Delivery,Delivered,Mumbai
+ORD11190,C0316,Smartwatch,Electronics,2.0,3499.0,6998.0,2025-06-26,Debit Card,Delivered,Delhi
+ORD10595,C0004,Jeans,Fashion,2.0,1499.0,2998.0,2025-10-03,UPI,Delivered,Pune
+ORD10313,C0030,Bedsheet,Home & Kitchen,1.0,899.0,899.0,2025-04-16,UPI,Delivered,Pune
+ORD10933,C0008,Sneakers,Fashion,2.0,2499.0,,2025-03-26,Credit Card,Delivered,Pune
+ORD10155,C0101,Football,Sports,1.0,699.0,699.0,2025-04-23,,Delivered,Pune
+ORD11380,C0010,Bedsheet,Home & Kitchen,1.0,899.0,899.0,2025-09-22,Debit Card,Delivered,Delhi
+ORD11405,C0181,Yoga Mat,Sports,1.0,799.0,799.0,2025-04-13,Cash on Delivery,Delivered,Mumbai
+ORD11303,C0318,Jeans,Fashion,2.0,1499.0,2998.0,2025-04-28,Debit Card,Delivered,Delhi
+ORD11150,C0177,Sneakers,Fashion,2.0,2499.0,4998.0,2025-11-21,Cash on Delivery,Delivered,Mumbai
+ORD10999,C0034,Headphones,Electronics,4.0,1999.0,,2025-05-26,UPI,Delivered,Chennai
+ORD11046,C0424,Headphones,Electronics,4.0,1999.0,7996.0,2025-05-23,Credit Card,DELIVERED,Bengaluru
+ORD11306,C0023,Headphones,Electronics,1.0,1999.0,1999.0,2025-07-07,Debit Card,Delivered,Pune
+ORD11391,C0159,Headphones,Electronics,1.0,,1999.0,2025-09-11,,Delivered,Delhi
+ORD10025,C0196,Jeans,Fashion,1.0,1499.0,1499.0,2025-10-18,UPI,Pending,Pune
+ORD10196,C0348,Smartwatch,Electronics,1.0,3499.0,3499.0,2025-07-15,UPI,Delivered,Mumbai
+ORD11088,C0018,Smartwatch,Electronics,,3499.0,3499.0,2025-03-11,UPI,Cancelled,Pune
+ORD10015,C0143,Jeans,Fashion,1.0,1499.0,1499.0,2025-02-11,UPI,Cancelled,Pune
+ORD11321,C0327,Jeans,Fashion,4.0,1499.0,5996.0,2025-09-14,Debit Card,Delivered,Bengaluru
+ORD10883,C0335,Jeans,Fashion,2.0,1499.0,2998.0,2025-03-19,UPI,Delivered,Hyderabad
+ORD10621,C0007,Smartwatch,Electronics,1.0,3499.0,3499.0,2025-09-05,UPI,Delivered,Bengaluru
+ORD11360,C0005,T-Shirt,Fashion,1.0,499.0,499.0,2025-09-04,Credit Card,Delivered,Hyderabad
+ORD11050,C0424,Power Bank,Electronics,1.0,1299.0,1299.0,2025-11-07,Credit Card,Delivered,Pune
+ORD11067,C0431,Power Bank,Electronics,3.0,1299.0,3897.0,2025-02-28,UPI,Delivered,Bengaluru
+ORD10497,C0084,T-Shirt,Fashion,1.0,499.0,499.0,2025-02-09,UPI,Delivered,Delhi
+ORD10792,C0149,Yoga Mat,Sports,2.0,799.0,1598.0,2025-05-27,Credit Card,Delivered,Bengaluru
+ORD10964,C0067,Smartwatch,Electronics,1.0,3499.0,3499.0,2025-10-14,UPI,Delivered,Pune
+ORD10515,C0340,T-Shirt,fashion,1.0,499.0,499.0,2025-05-19,Credit Card,Delivered,Bengaluru
+ORD11495,C0027,Water Bottle,Home & Kitchen,2.0,349.0,698.0,2025-06-26,Debit Card,Delivered,Chennai
+ORD11478,C0304,Yoga Mat,Sports,3.0,799.0,2397.0,2025-07-25,UPI,Delivered,Delhi
+ORD11411,C0308,Water Bottle,Home & Kitchen,1.0,349.0,349.0,2025-01-15,Credit Card,Delivered,Pune
+ORD11095,C0386,T-Shirt,Fashion,2.0,499.0,998.0,2025-06-22,Credit Card,Returned,Pune
+ORD10542,C0197,Mixer Grinder,Home & Kitchen,1.0,2999.0,2999.0,2025-09-13,UPI,Cancelled,Mumbai
+ORD10456,C0047,Jeans,Fashion,2.0,1499.0,2998.0,2025-04-12,Debit Card,Delivered,Hyderabad
+ORD10633,C0286,Smartwatch,Electronics,1.0,3499.0,3499.0,2025-10-21,UPI,Delivered,Mumbai
+ORD10431,C0023,Smartwatch,Electronics,2.0,3499.0,6998.0,2025-08-10,,Delivered,Chennai
+ORD10627,C0045,Headphones,Electronics,1.0,1999.0,,2025-05-09,Credit Card,Delivered,Mumbai
+ORD10728,C0145,Power Bank,Electronics,1.0,1299.0,1299.0,2025-03-21,Cash on Delivery,Delivered,Mumbai
+ORD11288,C0041,Yoga Mat,Sports,3.0,799.0,2397.0,2025-01-01,Credit Card,Delivered,Bengaluru
+ORD10209,C0027,Smartwatch,Electronics,3.0,3499.0,10497.0,2025-06-27,Credit Card,Delivered,Pune
+ORD10316,C0037,Yoga Mat,Sports,1.0,799.0,799.0,2025-11-18,UPI,Delivered,Delhi
+ORD10513,C0089,Bedsheet,Home & Kitchen,1.0,899.0,899.0,2025-09-20,UPI,Delivered,Mumbai
+ORD11337,C0374,Mixer Grinder,Home & Kitchen,1.0,2999.0,2999.0,2025-07-19,Credit Card,Returned,Bengaluru
+ORD10829,C0107,Jeans,Fashion,2.0,1499.0,2998.0,2025-03-12,UPI,Delivered,Pune
+ORD10319,C0114,Mixer Grinder,Home & Kitchen,1.0,2999.0,2999.0,2025-05-02,,Delivered,Chennai
+ORD11031,C0344,Badminton Racket,Sports,1.0,1199.0,1199.0,2025-07-15,Cash on Delivery,Delivered,Chennai
+ORD11417,C0416,Sneakers,Fashion,2.0,2499.0,4998.0,2025-06-21,Cash on Delivery,Delivered,Mumbai
+ORD10141,C0024,Sneakers,Fashion,1.0,2499.0,2499.0,2025-10-10,UPI,Delivered,Hyderabad
+ORD11110,C0379,Headphones,Electronics,1.0,1999.0,1999.0,2025-10-20,UPI,Returned,Bengaluru
+ORD10753,C0064,Smartwatch,Electronics,,3499.0,3499.0,2025-11-17,Credit Card,Delivered,Pune
+ORD11001,C0383,Yoga Mat,Sports,2.0,799.0,1598.0,2025-09-23,Credit Card,Pending,Pune
+ORD11239,C0223,Mixer Grinder,Home & Kitchen,1.0,2999.0,2999.0,2025-08-13,UPI,Delivered,Bengaluru
+ORD10580,C0029,Yoga Mat,Sports,1.0,799.0,799.0,2025-02-15,UPI,Delivered,Hyderabad
+ORD10562,C0188,Jeans,Fashion,1.0,1499.0,1499.0,2025-05-24,Credit Card,Delivered,Hyderabad
+ORD10398,C0147,Football,Sports,1.0,699.0,699.0,2025-07-26,Debit Card,Cancelled,Mumbai
+ORD10668,C0378,Headphones,Electronics,1.0,1999.0,1999.0,2025-04-28,UPI,Delivered,Pune
+ORD10252,C0111,Smartwatch,Electronics,3.0,3499.0,10497.0,2025-09-26,UPI,Delivered,Hyderabad
+ORD10907,C0327,Badminton Racket,Sports,1.0,1199.0,1199.0,2025-10-11,UPI,Delivered,Mumbai
+ORD10468,C0395,Jeans,Fashion,2.0,,2998.0,2025-07-15,UPI,Delivered,Mumbai
+ORD10914,C0223,Smartwatch,Electronics,,3499.0,3499.0,2025-05-16,Credit Card,Returned,Mumbai
+ORD10357,C0002,T-Shirt,Fashion,1.0,499.0,499.0,2025-12-12,Credit Card,Pending,Pune
+ORD11278,C0280,T-Shirt,Fashion,2.0,499.0,998.0,2025-03-07,Credit Card,Returned,Hyderabad
+ORD11300,C0317,T-Shirt,Fashion,1.0,499.0,499.0,2025-02-13,UPI,Pending,Pune
+ORD11202,C0245,Power Bank,Electronics,,1299.0,1299.0,2025-06-20,UPI,Delivered,Hyderabad
+ORD11305,C0201,Smartwatch,Electronics,3.0,3499.0,10497.0,2025-06-22,Debit Card,Delivered,Delhi
+ORD11414,C0039,Water Bottle,Home & Kitchen,1.0,349.0,349.0,2025-06-18,UPI,Delivered,Hyderabad
+ORD10508,C0007,Power Bank,Electronics,1.0,1299.0,1299.0,2025-11-20,UPI,Delivered,Delhi
+ORD10749,C0430,Power Bank,Electronics,1.0,1299.0,1299.0,2025-12-14,Debit Card,Delivered,Mumbai
+ORD10129,C0143,Jeans,Fashion,1.0,1499.0,1499.0,2025-11-19,UPI,Delivered,Chennai
+ORD10144,C0003,Sneakers,Fashion,2.0,2499.0,4998.0,2025-07-12,UPI,Delivered,Bengaluru
+ORD10960,C0017,Jeans,Fashion,4.0,1499.0,5996.0,2025-11-11,UPI,Delivered,Mumbai
+ORD10847,C0048,Smartwatch,Electronics,1.0,3499.0,3499.0,2025-01-25,UPI,Delivered,Bengaluru
+ORD10715,C0025,Headphones,Electronics,1.0,1999.0,1999.0,2025-01-13,Debit Card,Delivered,Pune
+ORD10905,C0070,Jeans,Fashion,1.0,1499.0,1499.0,2025-04-07,Cash on Delivery,Delivered,Mumbai
+ORD11096,C0031,Headphones,Electronics,2.0,1999.0,3998.0,2025-12-03,Cash on Delivery,Delivered,Bengaluru
+ORD10235,C0022,Smartwatch,electronics,1.0,3499.0,3499.0,2025-10-13,,Cancelled,Pune
+ORD11061,C0279,Power Bank,Electronics,2.0,1299.0,2598.0,2025-02-23,UPI,Returned,Pune
